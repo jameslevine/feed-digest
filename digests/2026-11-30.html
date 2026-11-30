@@ -1,0 +1,124 @@
+<div class="digest">
+<h2>Your stack</h2>
+
+<h3>Linters and type checkers</h3>
+<ul>
+<li>Astral shipped <a href="https://pypi.org/project/ty/0.0.113/">ty 0.0.113</a> and <a href="https://pypi.org/project/ty/0.0.114/">0.0.114</a>, two quick successive patches to its Rust-based Python type checker.</li>
+</ul>
+
+<h3>boto3</h3>
+<ul>
+<li>Two routine patch releases landed, <a href="https://pypi.org/project/boto3/1.44.13/">boto3 1.44.13</a> and <a href="https://pypi.org/project/boto3/1.44.14/">1.44.14</a>.</li>
+</ul>
+
+<h3>AWS Lambda</h3>
+<ul>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/systems-manager-cloud-extensions-ga/">AWS Systems Manager Cloud Extensions is now generally available</a>, running AWS-authored logic alongside your Lambda functions (or any OCI container) so calls to AWS services are answered from a local cache in microseconds instead of a network round trip.</li>
+<li><a href="https://ranthebuilder.cloud/blog/aws-pre-invent-2026-top-announcements-and-takeaways/">Ran the Builder's AWS pre:Invent 2026 roundup</a> is worth a skim for the serverless and agentic highlights, including Lambda Web Functions and the new AWS Emulator.</li>
+</ul>
+
+<h3>Amazon Bedrock</h3>
+<ul>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-runtime-x86-support/">Bedrock AgentCore Runtime now supports x86 agents alongside ARM64</a>, so agents depending on compiled libraries or vendor binaries no longer need cross-compiling.</li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-connections-preview/">AgentCore harness gets a simpler console flow for connecting agents to external tools</a> like GitHub and PagerDuty without handling credentials.</li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-files-mount-agents-outside-vpc/">Amazon S3 Files can now be mounted from agents running outside your VPC</a>, including AgentCore and Lambda MicroVMs, with no VPC configuration needed.</li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-guardrails-stateful-guardrails-preview/">Bedrock Guardrails added stateful guardrails in gated preview</a>, evaluating a request against the whole conversation instead of just the latest message, to cut false positives on things like a coding agent quoting an attack pattern.</li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/">AgentCore payments adds Stripe, PayPal and Amazon Pay checkout</a> so shopping agents can take payment without redirecting buyers to a separate page.</li>
+</ul>
+
+<h3>Terraform</h3>
+<ul>
+<li>AWS published <a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-acxd-terraform-provider/">an open-source Terraform provider for Amazon Connect's agentic CX designer</a>, covering 21 resource types so these flows go through normal code review instead of console clicking.</li>
+</ul>
+
+<h3>Microsoft Teams</h3>
+<ul>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payments-manager/">AWS Payments Manager ships as a Teams app</a> that reconciles AWS invoices against procurement systems like SAP Ariba or Coupa.</li>
+</ul>
+
+<h3>Source control practices</h3>
+<ul>
+<li><a href="https://platformengineering.org/blog/one-pull-request-two-walls-onboarding-teams-shared-eks-platform">Platform Engineering describes onboarding teams onto a shared EKS platform through a single pull request</a>, backed by an Argo CD allow-list and RBAC sync impersonation checks that CI proves every day.</li>
+</ul>
+
+<h3>MCP</h3>
+<ul>
+<li><a href="https://simonwillison.net/2026/Nov/27/datasette-mcp/">datasette-mcp 0.4</a> is a small compatibility fix for Datasette 1.0a44.</li>
+</ul>
+
+<h3>Claude</h3>
+<ul>
+<li>Latent Space's <a href="https://latent.space/p/ainews-inside-the-exploding-coding-data-market/">AI News roundup</a> flags "online drama around potential Claude sabotage" and trust in Anthropic, but is holding off on a full writeup pending more evidence.</li>
+</ul>
+
+<h3>AI-DLC and AI-assisted development practices</h3>
+<ul>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/">AWS Quick gained a deeper Kiro integration</a>, letting someone plan in Quick and hand straight off into a Kiro build session.</li>
+<li>Simon Willison's new appearance on <a href="https://simonwillison.net/2026/Nov/29/lennys-podcast/">Lenny's Podcast</a> digs into what coding agents have changed for experienced engineers this past year.</li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-mainframe-build-agent/">AWS Transform for mainframe previewed a modernization build agent</a> that builds a full application from approved requirements in one pass.</li>
+</ul>
+
+<h3>Snowflake</h3>
+<ul>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-third-party-catalog-integrations/">AWS Glue Data Catalog now integrates with Snowflake Horizon Catalog and Databricks Unity Catalog</a>, making those datasets queryable from AWS analytics engines without duplicating metadata.</li>
+</ul>
+
+<h3>Entra ID</h3>
+<ul>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/aws-simplifies-tip-iam-analytics-and-storage/">AWS extended trusted identity propagation to IAM federation across analytics and storage services</a> (SageMaker, Glue, EMR, Redshift, MWAA), so users signing in via Entra ID, Okta or Ping Identity get per-user audit trails.</li>
+<li>The new <a href="https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam-credential-broker-preview/">AWS IAM Credential Broker (public preview)</a> does the same for external systems like Snowflake and Salesforce, without rebuilding OAuth handling per app.</li>
+</ul>
+
+<h3>Security (AI and cloud)</h3>
+<ul>
+<li>A critical <a href="https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html">Erlang/OTP TLS client flaw (CVE-2026-124286, CVSS 9.1)</a> lets attackers impersonate a server and intercept traffic even with full server authentication configured.</li>
+<li>Hackers <a href="https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html">trojanized the official Q-Dir and DesktopOK downloads</a>, including their auto-updater — a reminder that update channels are a live supply-chain target.</li>
+</ul>
+
+<h2>React</h2>
+<ul>
+<li><a href="https://react.statuscode.com/issues/499">Ricky Hanlon, who helped grow React from 4 million to 250 million weekly downloads, is leaving Meta</a> but says he'll keep working on React now that it has its own foundation.</li>
+</ul>
+
+<h2>Rust</h2>
+<ul>
+<li><a href="https://users.rust-lang.org/t/ann-curvine-a-distributed-posix-file-system-and-cache-over-object-storage-written-in-rust/143995">Curvine, a new Apache-2.0 distributed POSIX file system over object storage aimed at AI training and agent workloads, joined the CNCF Sandbox</a>.</li>
+</ul>
+
+<h2>Go</h2>
+<ul>
+<li><a href="https://golangweekly.com/issues/626">Alex Edwards published a fully updated 2026 tour of Go's tooling</a>, covering testing, benchmarking, refactoring and AI coding assistant integration.</li>
+</ul>
+
+<h2>Java</h2>
+<ul>
+<li><a href="https://inside.java/2026/11/29/jvm-memory-debugging/">Inside Java walks through using LangChain4j-based AI agents alongside heap dumps, GC logs and NMT</a> to speed up JVM memory troubleshooting.</li>
+</ul>
+
+<h2>AWS</h2>
+<ul>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/">AWS Glue 6.1 is GA</a>, up to 35% faster at up to 40% lower cost by defaulting to Graviton workers, with built-in lineage and a Spark 4.1.3/Python 3.14 upgrade.</li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/">CloudFormation and CDK gained 88 new AWS-managed proactive controls</a> aimed at catching accidental data deletion and continuity breaks before deploy.</li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-tables-direct-streaming-ingestion/">Amazon S3 Tables added a PutRows API for direct streaming ingestion into Iceberg tables</a>, cutting streaming costs up to 80% versus self-managed ingestion infrastructure.</li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/opensearch-trillion-scale-vectors/">Amazon OpenSearch Service now handles trillion-scale vector search in a single domain</a> at more than 40x lower cost per vector.</li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-optimizer-agent-guided/">Amazon SageMaker AI optimizer is a new agent-guided flow</a> to evaluate, improve and keep monitoring production models against a quality/latency/cost bar.</li>
+<li>AWS Quick, the new workspace assistant, picked up <a href="https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-for-industry-preview/">industry plugins</a>, <a href="https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-legal-preview/">a legal module</a> and <a href="https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/">AI-native "Quick Docs"</a>, all in preview.</li>
+</ul>
+
+<h2>AI and agents</h2>
+<ul>
+<li>Simon Willison argues <a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/">code-driven AI illustrations are often more useful than pixels from dedicated image models</a>, now that frontier LLMs reason much better about visual design and the result stays editable.</li>
+</ul>
+
+<h2>Security</h2>
+<ul>
+<li>Bruce Schneier's <a href="https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html">Guardian piece argues this month's wave of unrelated outages</a> (Microsoft, the FAA, several banks, Apple) share an economic root cause, not a coordinated attack.</li>
+<li><a href="https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html">pCloud's password manager, pCloud Pass, confirmed a breach</a> exposing a subset of user emails after users spotted unrecognized devices on their accounts.</li>
+</ul>
+
+<h2>Feeds that failed</h2>
+<ul>
+<li>Microsoft Teams Blog (what's new) &mdash; malformed XML response.</li>
+<li>CISA advisories &mdash; HTTP 403 Forbidden.</li>
+</ul>
+</div>

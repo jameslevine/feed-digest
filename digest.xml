@@ -5,9 +5,141 @@
     <description>
 Daily AI summary of my RSS subscriptions
 </description>
-    <lastBuildDate>Fri, 27 Nov 2026 07:17:16 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:15:47 +0000</lastBuildDate>
     
-        <item>
+            <item>
+      <title>Digest for 2026-11-30</title>
+      <guid>Digest for 2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 07:15:47 +0000</pubDate>
+      <link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-30.html</link>
+      <description><![CDATA[
+<div class="digest">
+<h2>Your stack</h2>
+
+<h3>Linters and type checkers</h3>
+<ul>
+<li>Astral shipped <a href="https://pypi.org/project/ty/0.0.113/">ty 0.0.113</a> and <a href="https://pypi.org/project/ty/0.0.114/">0.0.114</a>, two quick successive patches to its Rust-based Python type checker.</li>
+</ul>
+
+<h3>boto3</h3>
+<ul>
+<li>Two routine patch releases landed, <a href="https://pypi.org/project/boto3/1.44.13/">boto3 1.44.13</a> and <a href="https://pypi.org/project/boto3/1.44.14/">1.44.14</a>.</li>
+</ul>
+
+<h3>AWS Lambda</h3>
+<ul>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/systems-manager-cloud-extensions-ga/">AWS Systems Manager Cloud Extensions is now generally available</a>, running AWS-authored logic alongside your Lambda functions (or any OCI container) so calls to AWS services are answered from a local cache in microseconds instead of a network round trip.</li>
+<li><a href="https://ranthebuilder.cloud/blog/aws-pre-invent-2026-top-announcements-and-takeaways/">Ran the Builder's AWS pre:Invent 2026 roundup</a> is worth a skim for the serverless and agentic highlights, including Lambda Web Functions and the new AWS Emulator.</li>
+</ul>
+
+<h3>Amazon Bedrock</h3>
+<ul>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-runtime-x86-support/">Bedrock AgentCore Runtime now supports x86 agents alongside ARM64</a>, so agents depending on compiled libraries or vendor binaries no longer need cross-compiling.</li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-connections-preview/">AgentCore harness gets a simpler console flow for connecting agents to external tools</a> like GitHub and PagerDuty without handling credentials.</li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-files-mount-agents-outside-vpc/">Amazon S3 Files can now be mounted from agents running outside your VPC</a>, including AgentCore and Lambda MicroVMs, with no VPC configuration needed.</li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-guardrails-stateful-guardrails-preview/">Bedrock Guardrails added stateful guardrails in gated preview</a>, evaluating a request against the whole conversation instead of just the latest message, to cut false positives on things like a coding agent quoting an attack pattern.</li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/">AgentCore payments adds Stripe, PayPal and Amazon Pay checkout</a> so shopping agents can take payment without redirecting buyers to a separate page.</li>
+</ul>
+
+<h3>Terraform</h3>
+<ul>
+<li>AWS published <a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-acxd-terraform-provider/">an open-source Terraform provider for Amazon Connect's agentic CX designer</a>, covering 21 resource types so these flows go through normal code review instead of console clicking.</li>
+</ul>
+
+<h3>Microsoft Teams</h3>
+<ul>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payments-manager/">AWS Payments Manager ships as a Teams app</a> that reconciles AWS invoices against procurement systems like SAP Ariba or Coupa.</li>
+</ul>
+
+<h3>Source control practices</h3>
+<ul>
+<li><a href="https://platformengineering.org/blog/one-pull-request-two-walls-onboarding-teams-shared-eks-platform">Platform Engineering describes onboarding teams onto a shared EKS platform through a single pull request</a>, backed by an Argo CD allow-list and RBAC sync impersonation checks that CI proves every day.</li>
+</ul>
+
+<h3>MCP</h3>
+<ul>
+<li><a href="https://simonwillison.net/2026/Nov/27/datasette-mcp/">datasette-mcp 0.4</a> is a small compatibility fix for Datasette 1.0a44.</li>
+</ul>
+
+<h3>Claude</h3>
+<ul>
+<li>Latent Space's <a href="https://latent.space/p/ainews-inside-the-exploding-coding-data-market/">AI News roundup</a> flags "online drama around potential Claude sabotage" and trust in Anthropic, but is holding off on a full writeup pending more evidence.</li>
+</ul>
+
+<h3>AI-DLC and AI-assisted development practices</h3>
+<ul>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/">AWS Quick gained a deeper Kiro integration</a>, letting someone plan in Quick and hand straight off into a Kiro build session.</li>
+<li>Simon Willison's new appearance on <a href="https://simonwillison.net/2026/Nov/29/lennys-podcast/">Lenny's Podcast</a> digs into what coding agents have changed for experienced engineers this past year.</li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-mainframe-build-agent/">AWS Transform for mainframe previewed a modernization build agent</a> that builds a full application from approved requirements in one pass.</li>
+</ul>
+
+<h3>Snowflake</h3>
+<ul>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-third-party-catalog-integrations/">AWS Glue Data Catalog now integrates with Snowflake Horizon Catalog and Databricks Unity Catalog</a>, making those datasets queryable from AWS analytics engines without duplicating metadata.</li>
+</ul>
+
+<h3>Entra ID</h3>
+<ul>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/aws-simplifies-tip-iam-analytics-and-storage/">AWS extended trusted identity propagation to IAM federation across analytics and storage services</a> (SageMaker, Glue, EMR, Redshift, MWAA), so users signing in via Entra ID, Okta or Ping Identity get per-user audit trails.</li>
+<li>The new <a href="https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam-credential-broker-preview/">AWS IAM Credential Broker (public preview)</a> does the same for external systems like Snowflake and Salesforce, without rebuilding OAuth handling per app.</li>
+</ul>
+
+<h3>Security (AI and cloud)</h3>
+<ul>
+<li>A critical <a href="https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html">Erlang/OTP TLS client flaw (CVE-2026-124286, CVSS 9.1)</a> lets attackers impersonate a server and intercept traffic even with full server authentication configured.</li>
+<li>Hackers <a href="https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html">trojanized the official Q-Dir and DesktopOK downloads</a>, including their auto-updater — a reminder that update channels are a live supply-chain target.</li>
+</ul>
+
+<h2>React</h2>
+<ul>
+<li><a href="https://react.statuscode.com/issues/499">Ricky Hanlon, who helped grow React from 4 million to 250 million weekly downloads, is leaving Meta</a> but says he'll keep working on React now that it has its own foundation.</li>
+</ul>
+
+<h2>Rust</h2>
+<ul>
+<li><a href="https://users.rust-lang.org/t/ann-curvine-a-distributed-posix-file-system-and-cache-over-object-storage-written-in-rust/143995">Curvine, a new Apache-2.0 distributed POSIX file system over object storage aimed at AI training and agent workloads, joined the CNCF Sandbox</a>.</li>
+</ul>
+
+<h2>Go</h2>
+<ul>
+<li><a href="https://golangweekly.com/issues/626">Alex Edwards published a fully updated 2026 tour of Go's tooling</a>, covering testing, benchmarking, refactoring and AI coding assistant integration.</li>
+</ul>
+
+<h2>Java</h2>
+<ul>
+<li><a href="https://inside.java/2026/11/29/jvm-memory-debugging/">Inside Java walks through using LangChain4j-based AI agents alongside heap dumps, GC logs and NMT</a> to speed up JVM memory troubleshooting.</li>
+</ul>
+
+<h2>AWS</h2>
+<ul>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/">AWS Glue 6.1 is GA</a>, up to 35% faster at up to 40% lower cost by defaulting to Graviton workers, with built-in lineage and a Spark 4.1.3/Python 3.14 upgrade.</li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/">CloudFormation and CDK gained 88 new AWS-managed proactive controls</a> aimed at catching accidental data deletion and continuity breaks before deploy.</li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-tables-direct-streaming-ingestion/">Amazon S3 Tables added a PutRows API for direct streaming ingestion into Iceberg tables</a>, cutting streaming costs up to 80% versus self-managed ingestion infrastructure.</li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/opensearch-trillion-scale-vectors/">Amazon OpenSearch Service now handles trillion-scale vector search in a single domain</a> at more than 40x lower cost per vector.</li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-optimizer-agent-guided/">Amazon SageMaker AI optimizer is a new agent-guided flow</a> to evaluate, improve and keep monitoring production models against a quality/latency/cost bar.</li>
+<li>AWS Quick, the new workspace assistant, picked up <a href="https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-for-industry-preview/">industry plugins</a>, <a href="https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-legal-preview/">a legal module</a> and <a href="https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/">AI-native "Quick Docs"</a>, all in preview.</li>
+</ul>
+
+<h2>AI and agents</h2>
+<ul>
+<li>Simon Willison argues <a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/">code-driven AI illustrations are often more useful than pixels from dedicated image models</a>, now that frontier LLMs reason much better about visual design and the result stays editable.</li>
+</ul>
+
+<h2>Security</h2>
+<ul>
+<li>Bruce Schneier's <a href="https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html">Guardian piece argues this month's wave of unrelated outages</a> (Microsoft, the FAA, several banks, Apple) share an economic root cause, not a coordinated attack.</li>
+<li><a href="https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html">pCloud's password manager, pCloud Pass, confirmed a breach</a> exposing a subset of user emails after users spotted unrecognized devices on their accounts.</li>
+</ul>
+
+<h2>Feeds that failed</h2>
+<ul>
+<li>Microsoft Teams Blog (what's new) &mdash; malformed XML response.</li>
+<li>CISA advisories &mdash; HTTP 403 Forbidden.</li>
+</ul>
+</div>
+]]></description>
+    </item>
+    <item>
       <title>Digest for 2026-11-27</title>
       <guid>Digest for 2026-11-27</guid>
       <pubDate>Fri, 27 Nov 2026 07:17:16 +0000</pubDate>
@@ -2979,116 +3111,6 @@ Daily AI summary of my RSS subscriptions
 <h2>Feeds that failed</h2>
 <ul>
 <li>CISA advisories (malformed XML: mismatched tag)</li>
-</ul>
-]]></description>
-    </item>
-    <item><title>Digest for 2026-10-19</title><guid>Digest for 2026-10-19</guid><pubDate>Mon, 19 Oct 2026 06:20:43 GMT</pubDate><link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-10-19.html</link><description><![CDATA[
-<h2>Your stack</h2>
-
-<p><strong>FastAPI</strong></p>
-<ul>
-<li><a href="https://pypi.org/project/fastapi/0.146.0/">FastAPI 0.146.0</a> is out, the latest of six point releases this week back to 0.143.3 &mdash; worth a changelog check if you're pinned to an older patch.</li>
-</ul>
-
-<p><strong>AWS Lambda</strong></p>
-<ul>
-<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/10/durablefunctions-govcloud/">AWS Lambda durable functions</a> are now available in AWS GovCloud (US) Regions, extending reliable multi-step/AI workflows to government-cloud deployments.</li>
-<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/10/aws-transform-azure-to-aws-code-conversion/">AWS Transform</a> can now auto-convert Azure-native code (e.g. Cosmos DB usage) into AWS equivalents such as a Lambda function backed by DynamoDB &mdash; relevant if any migration work touches your Lambda/DynamoDB stack.</li>
-</ul>
-
-<p><strong>Amazon Bedrock</strong></p>
-<ul>
-<li>AWS published a <a href="https://aws.amazon.com/blogs/machine-learning/building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock-agentcore/">production-ready evaluation framework for autonomous agents on Bedrock AgentCore</a>, aimed at catching agents that "fail softly" before users notice.</li>
-</ul>
-
-<p><strong>GitHub Actions</strong></p>
-<ul>
-<li>The <a href="https://github.blog/changelog/2026-10-15-xcode-27-runner-image-generally-available">Xcode 27 runner image</a> is now generally available for building and testing Apple apps in GitHub Actions, out of public preview.</li>
-</ul>
-
-<p><strong>GitHub Enterprise</strong></p>
-<ul>
-<li>GitHub's <a href="https://github.blog/changelog/2026-10-16-open-source-license-compliance-generally-available">open source license compliance</a> feature is now GA for GitHub Enterprise Cloud, surfacing license risk in your dependency graph.</li>
-</ul>
-
-<p><strong>Source control practices</strong></p>
-<ul>
-<li>Simon Willison shares how the Anthropic Claude Code team <a href="https://simonwillison.net/2026/Oct/16/code-review/">runs code review</a> internally &mdash; a useful comparison point for your own review process.</li>
-</ul>
-
-<p><strong>Claude</strong></p>
-<ul>
-<li>Simon Willison shares how the <a href="https://simonwillison.net/2026/Oct/16/code-review/">Claude Code team runs code review</a> internally.</li>
-<li>Simon Willison built a <a href="https://simonwillison.net/2026/Oct/15/latex/">LaTeX renderer</a> with Claude Code (Opus 5.5), storing documents entirely in the URL fragment so they're bookmarkable and shareable &mdash; the same trick used by Paul Ford's Tiny Little Office.</li>
-</ul>
-
-<p><strong>Claude Code</strong></p>
-<ul>
-<li>Simon Willison built a <a href="https://simonwillison.net/2026/Oct/15/latex/">LaTeX renderer tool</a> using Claude Code (Opus 5.5), inspired by Tiny Little Office's trick of storing document data in the URL fragment.</li>
-</ul>
-
-<p><strong>AI-DLC and AI-assisted development practices</strong></p>
-<ul>
-<li>Next.js explains how it combined <a href="https://nextjs.org/blog/improving-navigation-experience-in-v0-with-nextjs-16-4">partial prefetching with a coding agent</a> to speed up navigation in v0, Vercel's AI app builder.</li>
-<li>AWS introduced <a href="https://aws.amazon.com/blogs/machine-learning/introducing-reflection-beam-an-open-weight-model-for-agentic-coding-on-aws/">Reflection Beam</a>, a new open-weight model from Reflection AI tuned for agentic coding, now available on Bedrock/SageMaker.</li>
-</ul>
-
-<p><strong>Security (AI and cloud)</strong></p>
-<ul>
-<li>AWS disclosed <a href="https://aws.amazon.com/security/security-bulletins/rss/2026-139-aws/">CVE-2026-102551 &amp; -102552</a> in FreeRTOS-Plus-TCP and <a href="https://aws.amazon.com/security/security-bulletins/rss/2026-138-aws/">CVE-2026-109587 &amp; -109588</a> in FreeRTOS-Kernel &mdash; patch if you ship FreeRTOS on any embedded device.</li>
-<li>An npm package called <a href="https://thehackernews.com/2026/10/malfex-npm-package-imgdecode-hides.html">'imgdecode' was found hiding a Windows shellcode loader</a> as part of the MALFEX supply-chain campaign &mdash; worth a quick audit of transitive npm dependencies.</li>
-<li><a href="https://thehackernews.com/2026/10/china-linked-hackers-exploited.html">China-linked attackers exploited a BeyondTrust zero-day</a> to take over remote support servers; it was patched as of late August 2026.</li>
-</ul>
-
-<h2>Python</h2>
-<ul>
-<li>Real Python covers <a href="https://realpython.com/python-mutable-vs-immutable-types/">mutable vs. immutable types</a>, a core language distinction worth revisiting.</li>
-<li>A two-part series walks through <a href="https://realpython.com/django-migrations-a-primer/">Django migrations</a> from the basics to <a href="https://realpython.com/digging-deeper-into-migrations/">trickier edge cases</a>.</li>
-<li>Real Python also published a guide to <a href="https://realpython.com/asynchronous-tasks-with-django-and-celery/">async tasks with Django and Celery</a>.</li>
-</ul>
-
-<h2>Rust</h2>
-<ul>
-<li><a href="https://users.rust-lang.org/t/rstsr-v0-10-a-native-rust-n-dimensional-tensor-library-for-scientific-computing-fully-compatible-with-the-python-array-api-standard/143094">RSTSR v0.10</a> is a native Rust n-dimensional tensor library that's fully compatible with the Python Array API standard.</li>
-<li><a href="https://users.rust-lang.org/t/ferroprove-c-to-rust-lifter-emitting-forbid-unsafe-code-crates-with-a-differential-oracle/143107">FerroProve</a> is a new C-to-Rust lifter that emits forbid-unsafe-code crates verified with a differential oracle.</li>
-</ul>
-<h2>Go</h2>
-<ul>
-<li>The Go blog covers <a href="https://go.dev/blog/interactive-refactoring">interactive refactoring in gopls</a>.</li>
-</ul>
-<h2>Java</h2>
-<ul>
-<li><a href="https://inside.java/2026/10/16/jep545-target-jdk28/">JEP 545</a>, targeting faster startup and warmup with ZGC, is now slated for JDK 28.</li>
-<li><a href="https://www.infoq.com/news/2026/10/helidon-27-released/">Helidon 27</a> ships restructured programming models plus new messaging and data modules.</li>
-<li>Baeldung published a piece on <a href="https://feeds.feedblitz.com/~/971759387/0/baeldung">safeguarding LLM output in Spring AI</a>.</li>
-</ul>
-<h2>IaC and DevOps</h2>
-<ul>
-<li>Platform Engineering looks at how <a href="https://platformengineering.org/blog/agent-first-idp-how-big-tech-and-the-clouds-are-preparing-platforms-for-agents">Block, Uber, AWS, Azure and Google are preparing IDPs for agents</a>, with nine practices for evolving one into an "agent experience platform."</li>
-</ul>
-<h2>AWS</h2>
-<ul>
-<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/10/amazon-cloudwatch-centralization-region-expansion">Amazon CloudWatch log centralization</a> across AWS Organizations accounts is now available in GovCloud and additional commercial Regions.</li>
-</ul>
-<h2>AI and agents</h2>
-<ul>
-<li>A neat trick for <a href="https://simonwillison.net/2026/Oct/17/document-currentscript/">inline rendering with document.currentScript</a>: a tiny inline script that replaces itself on page load, enough to build a mini template language.</li>
-</ul>
-<h2>Security</h2>
-<ul>
-<li>Attackers used a <a href="https://thehackernews.com/2026/10/hackers-use-compromised-connectwise.html">compromised ConnectWise credential to sign into 173 Microsoft 365 tenants</a>, prompting ConnectWise to <a href="https://thehackernews.com/2026/10/connectwise-suspends-cloud-backup-after.html">suspend its cloud backup service</a> while it investigates.</li>
-<li>Researchers demonstrated an <a href="https://thehackernews.com/2026/10/researchers-demonstrate-openbsd-root.html">OpenBSD root exploit</a> chaining a 37-year-old shared-memory bug.</li>
-<li>Attackers briefly <a href="https://thehackernews.com/2026/10/attackers-tampered-with-aomei.html">tampered with AOMEI Backupper's update servers</a> to deliver a backdoor.</li>
-<li>Schneier writes on <a href="https://www.schneier.com/blog/archives/2026/10/backdooring-open-weight-ai-models.html">backdooring open-weight AI models</a>.</li>
-</ul>
-<h2>Engineering practice</h2>
-<ul>
-<li>Stripe announced <a href="https://stripe.com/blog/new-ways-for-fintechs-to-move-money-and-expand-globally">three updates for fintechs</a>: simpler global payouts, stablecoin card support in more countries, and unified APIs for global financial products.</li>
-</ul>
-<h2>Feeds that failed</h2>
-<ul>
-<li>CISA advisories (403 Forbidden)</li>
-<li>Microsoft Teams Blog (what's new) (malformed XML)</li>
 </ul>
 ]]></description>
     </item>

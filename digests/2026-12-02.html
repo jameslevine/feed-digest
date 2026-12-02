@@ -1,0 +1,133 @@
+<div class="digest">
+<h2>Your stack</h2>
+
+<h3>Linters and type checkers</h3>
+<ul>
+<li><a href="https://astral.sh/blog/ty-1.0">ty hit 1.0</a>: Astral's type checker is now stable for production and is already OpenAI's default, per <a href="https://simonwillison.net/2026/Dec/1/ty/">Simon Willison</a>.</li>
+</ul>
+
+<h3>boto3</h3>
+<ul>
+<li>Another patch: <a href="https://pypi.org/project/boto3/1.44.17/">boto3 1.44.17</a>.</li>
+</ul>
+
+<h3>Amazon Bedrock</h3>
+<ul>
+<li>re:Invent brought a wave of AgentCore news: <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/">the harness now supports Amazon Ergo</a> (AWS's own open-weight coding/agentic model, also <a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/">available directly on Bedrock</a>), the <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/">runtime gained Strands Box sandboxing</a>, and <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/">policy added third-party guardrails</a> (GA).</li>
+<li>Governance and cost followed: <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/">Agent Registry got a fleet view</a> with one-click quarantine, <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/">AgentCore added per-agent cost visibility</a>, and <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/ai-cost-governance/">AWS Billing shipped AI cost governance</a> across Bedrock, Quick and Kiro.</li>
+<li>OpenAI's <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock/">Daybreak Red/Blue (GPT-6 Cyber, Sol, Luna) models landed on Bedrock</a>, and <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/">Bedrock Gateway entered gated preview</a> for cross-provider access control and spend limits.</li>
+</ul>
+
+<h3>Terraform</h3>
+<ul>
+<li>Patch releases: <a href="https://discuss.hashicorp.com/t/terraform-enterprise-v2-0-10-is-now-available/78806">Terraform Enterprise 2.0.10</a> and <a href="https://discuss.hashicorp.com/t/terraform-enterprise-v2-1-2-is-available/78805">2.1.2</a>.</li>
+</ul>
+
+<h3>Checkmarx</h3>
+<ul>
+<li><a href="https://checkmarx.com/blog/a-wider-net-gpt-astra-now-in-checkmarx-fusion-sast/">GPT Astra joined Checkmarx Fusion SAST</a> as another model option on the same deterministic base.</li>
+</ul>
+
+<h3>MCP</h3>
+<ul>
+<li>Microsoft's <a href="https://devblogs.microsoft.com/microsoft365dev/accelerate-sharepoint-embedded-development-with-coding-agents/">SharePoint Embedded MCP server reached preview</a>, giving agents direct access to its document storage API.</li>
+</ul>
+
+<h3>Claude</h3>
+<ul>
+<li>GitHub <a href="https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/">deprecated Claude Opus 4.8 (fast)</a> across all Copilot surfaces, and the <a href="https://pypi.org/project/anthropic/2.16.0/">Anthropic Python SDK patched to 2.16.0</a>.</li>
+<li><a href="https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html">Google and Anthropic AI independently found an 18-year-old UEFI flaw</a> that could bypass Secure Boot, publishing their findings months after a coordinated October disclosure.</li>
+<li>A <a href="https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html">flaw in Docker Sandboxes let a third-party agent-kit update steal a developer's Anthropic, OpenAI or GitHub key</a> after a single approval, with no new prompt.</li>
+<li>Trail of Bits <a href="https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/">addressed questions on Anthropic's lattice-cryptography results</a>: they don't break lattice-based crypto, but raise questions worth studying further.</li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/">Claude Managed Agents for Bedrock entered preview</a>: AWS runs and bills the agents, IAM controls access.</li>
+</ul>
+
+<h3>AI-DLC and AI-assisted development practices</h3>
+<ul>
+<li><a href="https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/">Copilot for JetBrains gained automation and more model choices</a>, and GitHub published <a href="https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/">guidance on bounded legacy-app modernization with a Copilot agent skill</a>.</li>
+<li>Copilot code review got a <a href="https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/">look at how it combines independent AI reviewers</a>, and its <a href="https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/">billing will default to the organization from December 30</a> unless you opt out.</li>
+<li>Snyk's <a href="https://snyk.io/blog/evo-dependency-firewall-open-preview/">Evo Dependency Firewall opened to preview</a>, blocking malicious open-source packages before install-time, aimed partly at protecting AI coding agents.</li>
+</ul>
+
+<h3>Entra ID</h3>
+<ul>
+<li>Datadog mapped <a href="https://securitylabs.datadoghq.com/articles/entra-access-packages-part-2-escalations/">how Entra access packages and ID Governance roles can be escalated to privileged access</a>.</li>
+</ul>
+
+<h3>Security (AI and cloud)</h3>
+<ul>
+<li>re:Invent's security push: <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/">AWS Assurance reached GA</a> for continuous compliance, alongside <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/">AWS Continuum for software supply chain</a>, which now blocks malicious packages and MCP servers before install.</li>
+<li>IAM and EKS both <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/">previewed verifiable agent and workload identities</a>, paired with a <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-service-affiliated-mode/">new service-affiliated AWS Private CA mode</a> and a <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-credential-daemon/">preview of AWS Credential Daemon</a> for sealing on-host secrets.</li>
+<li>AWS disclosed <a href="https://aws.amazon.com/security/security-bulletins/rss/2026-206-aws/">five CVEs in Language Servers for AWS</a> &mdash; two in the MCP consent check, one in the code review tool, two in symlink workspace-boundary checks &mdash; fixed in 1.81.0; also <a href="https://aws.amazon.com/security/security-bulletins/rss/2026-205-aws/">CVE-2026-139820, a path-traversal bug in postgresql-logfdw</a>.</li>
+</ul>
+
+<h2>Python</h2>
+<ul>
+<li>The PSF opened its <a href="https://pyfound.blogspot.com/2026/12/psf-grants-program-funding-round-2027-1.html">next grants funding round</a>, covering May&ndash;September 2027.</li>
+</ul>
+
+<h2>React</h2>
+<ul>
+<li>Next.js flagged an <a href="https://nextjs.org/blog/upcoming-nextjs-security-release-december-2026">upcoming December security release</a>.</li>
+<li>Josh Comeau showed off the new <a href="https://www.joshwcomeau.com/css/bevel-corners/">CSS corner-shape property for beveled corners</a>.</li>
+</ul>
+
+<h2>Java</h2>
+<ul>
+<li>Spring introduced <a href="https://spring.io/blog/2026/12/01/stream-source-announcement">Stream-Source, a virtual-thread-friendly data streaming API</a>.</li>
+<li>OpenJDK's Devoxx talk <a href="https://inside.java/2026/12/01/devoxxbelgium-java-next/">toured Valhalla, Leyden, Babylon and Amber</a>, the projects reshaping Java's runtime and tooling.</li>
+</ul>
+
+<h2>Source control and GitHub</h2>
+<ul>
+<li>GitHub is <a href="https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/">retiring targeted organization model rules</a> and rolling out <a href="https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/">new platform rate limits</a>.</li>
+<li>The <a href="https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/">rebuilt command palette is now GA</a>.</li>
+<li>OAuth and GitHub Apps are <a href="https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/">deprecating redirect URI fragments</a>.</li>
+<li><a href="https://blog.github.com/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages/">npm batch approval shipped for staged package releases</a>.</li>
+</ul>
+
+<h2>Rust</h2>
+<ul>
+<li>A forum post on <a href="https://users.rust-lang.org/t/where-your-stack-lives-can-move-a-benchmark-by-50/144106">how stack placement can shift a benchmark by 50%</a> is a good reminder that microbenchmarks lie easily.</li>
+</ul>
+
+<h2>AWS</h2>
+<ul>
+<li>Amazon Athena and Redshift both leaned into DuckDB: <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb">Athena is now DuckDB-powered in preview</a>, and <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-redshift-duckdb-extension">Redshift gained a DuckDB extension</a> for local-scale SQL.</li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-serverless-express-configuration/">Redshift Serverless added a zero-setup express configuration</a>.</li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-omni-agent-observability-v2/">CloudWatch Omni added agent experiments, cost tracking and SLOs</a>.</li>
+</ul>
+
+<h2>AI and agents</h2>
+<ul>
+<li>Latent Space covered <a href="https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/">Amazon Ergo's 1.1T-A55B topping the US open-weights leaderboard</a> and talked to DeepMind about <a href="https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/">how Gemini 4 put it back at the frontier</a>.</li>
+<li>Simon Willison wrote up <a href="https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/">large CSV imports in Datasette</a> and noted the <a href="https://simonwillison.net/2026/Dec/1/at-protocol-spaces/">AT Protocol Spaces public beta going live</a>.</li>
+</ul>
+
+<h2>AI security</h2>
+<ul>
+<li>Daniel Miessler argued <a href="https://danielmiessler.com/blog/defenders-limited-by-organizations?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=website">defenders are structurally limited by their own organizations</a>, not just by attackers.</li>
+</ul>
+
+<h2>Security</h2>
+<ul>
+<li>NCSC UK warned that <a href="https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response">AI's offensive cyber capability has stepped up and needs a response</a>.</li>
+<li>Microsoft detailed <a href="https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html">an AI-assisted attack that compromised three ISP peer servers in 13 minutes</a>, and researchers reported a <a href="https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html">separate AI-assisted breach of Canada's military export permit system</a>.</li>
+<li>A <a href="https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html">Linux kernel flaw, USB2Shell, lets a malicious USB device gain root without login</a>.</li>
+<li><a href="https://www.wiz.io/blog/wiz-green-agent-generally-available">Wiz Green Agent reached GA</a> for AI-speed cloud risk remediation.</li>
+<li>NCSC UK <a href="https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research">weighed in on the recent post-quantum cryptography research</a> (the same results Trail of Bits addressed above).</li>
+<li>Schneier sketched <a href="https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html">a three-point plan for AI regulation</a>.</li>
+</ul>
+
+<h2>Engineering practice</h2>
+<ul>
+<li>The Pragmatic Engineer went <a href="https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation">inside Ramp's AI transformation</a>.</li>
+</ul>
+
+<h2>Feeds that failed</h2>
+<ul>
+<li>Microsoft Teams Blog (what's new) &mdash; malformed XML</li>
+<li>CISA advisories &mdash; HTTP 403 Forbidden</li>
+</ul>
+
+</div>

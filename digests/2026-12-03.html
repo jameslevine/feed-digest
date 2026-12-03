@@ -1,0 +1,112 @@
+<div class="digest">
+<h2>Your stack</h2>
+
+<h3>boto3</h3>
+<ul>
+<li><a href="https://pypi.org/project/boto3/1.44.18/">boto3 1.44.18</a> is out — a routine point release with nothing stack-relevant called out in the changelog.</li>
+</ul>
+
+<h3>Amazon Bedrock</h3>
+<ul>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/">AWS AI Factories</a> now serve Claude and OpenAI models through Bedrock's usual APIs with inference running inside your own data center, with Nitro enforcing zero operator access — useful if a Bedrock workload you own ever needs to satisfy data-sovereignty requirements.</li>
+</ul>
+
+<h3>Claude</h3>
+<ul>
+<li><a href="https://aws.amazon.com/security/security-bulletins/rss/2026-207-aws/">CVE-2026-141517</a>: a path-equivalence bug in Strands Box's macOS sandbox let a crafted filesystem grant reach the box's private state through an alternate path spelling, letting a sandboxed workload escape to run code as the invoking user — patch to 0.2.0 or later if you sandbox Strands agents on macOS.</li>
+</ul>
+
+<h3>Claude Code</h3>
+<ul>
+<li><a href="https://code.claude.com/docs/en/changelog#2-1-335">Claude Code 2.1.335</a> adds <code>claude mcp add --web</code> to wire a remote MCP server up as a claude.ai connector from the terminal, tab completion for <code>/model</code>, <code>/effort</code>, <code>/mcp</code> and friends, and a new <code>/claude-api harness-audit</code> command that flags agent-harness code written for older models.</li>
+</ul>
+
+<h3>AI-DLC and AI-assisted development practices</h3>
+<ul>
+<li><a href="https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai">How Ramp builds with AI</a>: the fintech's CTO and head of applied AI describe building their own coding agent and automated code review, and turning those internal tools into shipped products.</li>
+</ul>
+
+<h3>Entra ID</h3>
+<ul>
+<li>Datadog Security Labs' <a href="https://securitylabs.datadoghq.com/articles/entra-access-packages-part-2-escalations/">Age of Entitlement</a> shows how an attacker with certain Entra access-package or ID Governance roles can escalate to privileged roles.</li>
+</ul>
+
+<h2>Python</h2>
+<ul>
+<li><a href="https://realpython.com/python-microservices-grpc/">Python Microservices With gRPC</a>: a practical walkthrough adding interceptors, integration tests and TLS to gRPC-based Python services.</li>
+<li><a href="https://realpython.com/quizzes/agentic-loop/">Quiz: Build an AI Agent From Scratch in Python</a> tests understanding of the agentic loop — the harness, conversation context, and tool calls.</li>
+</ul>
+
+<h2>JavaScript and TypeScript</h2>
+<ul>
+<li>Node.js has scheduled <a href="https://nodejs.org/en/blog/vulnerability/december-2026-security-releases">security releases for Wednesday, December 9, 2026</a>.</li>
+</ul>
+
+<h2>React</h2>
+<ul>
+<li><a href="https://nextjs.org/blog/next-16-5">Next.js 16.5</a> brings faster Turbopack builds, cross-deployment caching, and Go-based route handlers; a <a href="https://nextjs.org/blog/native-languages-in-nextjs">companion post</a> covers the first phase of rewriting the next start server in Go.</li>
+</ul>
+
+<h2>Java</h2>
+<ul>
+<li>Datadog's <a href="https://www.infoq.com/news/2026/12/datadog-java-report-2026/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=Java">State of Java report</a> uses directly observed usage data rather than self-reported surveys for its ecosystem trends.</li>
+</ul>
+
+<h2>IaC and DevOps</h2>
+<ul>
+<li><a href="https://platformengineering.org/blog/introducing-agent-substrate-running-millions-of-agents-on-kubernetes">Agent Substrate</a> maps many AI agents onto a small pool of warm Kubernetes pods, with a security model platform teams can offer as a golden path.</li>
+<li><a href="https://platformengineering.org/blog/will-ai-sre-agents-replace-sre-engineers">Will AI SRE agents replace SRE engineers?</a> A hands-on evaluation of Ciroos Teammate's cross-domain root-cause analysis, and what still needs a human at 3 a.m.</li>
+</ul>
+
+<h2>Source control and GitHub</h2>
+<ul>
+<li>GitHub's AI usage REST API now returns a <a href="https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/">per-model token breakdown</a> for your AI credit usage.</li>
+<li>The billing usage report API will <a href="https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/">return only the past 24 months</a> of data starting January 1, 2027.</li>
+<li>Usage reports <a href="https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/">now include a user ID column</a> alongside username, including for bot accounts.</li>
+</ul>
+
+<h2>Microsoft (Azure DevOps, Teams, WSL)</h2>
+<ul>
+<li><a href="https://devblogs.microsoft.com/commandline/intelligent-terminal-v0-3-33-quality-improvements-across-agents-sidebar-and-sessions/">Intelligent Terminal v0.3.33</a> adds OSC 7501 support and quality improvements across agent status, sidebar and sessions.</li>
+</ul>
+
+<h2>Code quality (linters, pre-commit, SAST)</h2>
+<ul>
+<li><a href="https://pypi.org/project/semgrep/1.188.0/">semgrep 1.188.0</a> is out on PyPI.</li>
+</ul>
+
+<h2>AWS</h2>
+<ul>
+<li>AWS rebranded DevOps Agent to <a href="https://aws.amazon.com/blogs/mt/aws-ops-agent-evolution-of-aws-devops-agent/">AWS Ops Agent</a> and shipped a wave of upgrades: GA code-change risk analysis, new networking/FinOps expertise, cross-team "constellations" for incident response, directed mitigation plans, and Well-Architected integration.</li>
+<li>Amazon Aurora picked up <a href="https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/">database branching, cluster groups, multi-tenant data groups, and S3 Tables integration</a> — aimed partly at letting AI coding agents test schema changes safely against production-like data.</li>
+<li>Amazon SES added <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/">Global Shared Delivery</a>, using warmed shared IPs across regions to improve deliverability.</li>
+</ul>
+
+<h2>AI and agents</h2>
+<ul>
+<li>Simon Willison's Datasette Advent continues with <a href="https://simonwillison.net/2026/Dec/2/datasette-charts/">Datasette Charts</a>, a plugin that suggests charts automatically from your data's shape, alongside the <a href="https://simonwillison.net/2026/Dec/2/datasette/">1.0a47</a> alpha release.</li>
+<li>Latent Space talks with Octant's Sri Kosuri about <a href="https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/">why LLMs may master the scientific method before biology</a>.</li>
+<li><a href="https://pypi.org/project/strands-agents/1.69.0/">Strands Agents 1.69.0</a> is out on PyPI.</li>
+</ul>
+
+<h2>Security</h2>
+<ul>
+<li>NSA-led guidance pushed <a href="https://aws.amazon.com/blogs/security/accelerating-the-adoption-of-post-quantum-cryptography/">post-quantum cryptography adoption</a> to the top of the agenda, with Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle all backing the transition and the <a href="https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography">NCSC urging urgent action</a>.</li>
+<li>GitHub on <a href="https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/">building securely when AI writes more of the code</a>: pairing static and AI-powered security analysis in the workflow, not replacing review judgment.</li>
+<li>CISA warned that <a href="https://snyk.io/blog/agentic-offensive-frameworks-ai-pentester-safety/">agentic offensive frameworks</a> are speeding up attackers; Snyk covers what it takes to run AI pentests safely.</li>
+<li>Wiz extended its Security Graph to SaaS platforms with <a href="https://www.wiz.io/blog/introducing-wiz-for-saas-security">Wiz for SaaS</a>, covering the AI agents those platforms now run with access to sensitive data.</li>
+<li>A pro-Iranian group is running a <a href="https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html">sustained campaign against U.S. and U.K. water and energy ICS systems</a>.</li>
+<li>Django shipped <a href="https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html">emergency patches</a> (6.1.4, 6.0.11, 5.2.20) for "Django4Shell" (CVE-2026-124827), a critical GeoDjango RCE; <a href="https://snyk.io/blog/django4shell-cve-2026-124827-geodjango-rasterfield/">Snyk notes</a> apps patched for earlier raster flaws in August still need this update.</li>
+</ul>
+
+<h2>AI security</h2>
+<ul>
+<li>Daniel Miessler on why <a href="https://danielmiessler.com/blog/attackers-tech-limited-defenders-organization-limited?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=website">attackers are tech-limited and defenders are organization-limited</a>.</li>
+</ul>
+
+<h2>Feeds that failed</h2>
+<ul>
+<li>Microsoft Teams Blog (what's new) — feed is not well-formed XML.</li>
+<li>CISA advisories — HTTP 403 Forbidden.</li>
+</ul>
+</div>

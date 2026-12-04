@@ -1,0 +1,166 @@
+<div class="digest">
+<h2>Your stack</h2>
+
+<h3>Linters and type checkers</h3>
+<ul>
+<li><a href="https://pypi.org/project/ty/1.1.0/">ty 1.1.0</a> is out; PyPI gives no changelog, so check Astral's release notes before bumping it in CI.</li>
+</ul>
+
+<h3>FastAPI</h3>
+<ul>
+<li><a href="https://pypi.org/project/fastapi/0.165.1/">FastAPI 0.165.1</a> — a routine point release, nothing stack-relevant called out.</li>
+</ul>
+
+<h3>Dependabot and supply chain</h3>
+<ul>
+<li><a href="https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html">8 malicious PyPI packages</a> use "DevGating": a victim's own dependencies become the key that unlocks hidden malware.</li>
+</ul>
+
+<h3>Checkmarx</h3>
+<ul>
+<li><a href="https://checkmarx.com/blog/read-before-you-expand-your-appsec-harness/">Read Before You Expand Your AppSec Harness</a>: an AI agent wired into your scanner-and-ticketing pipeline can shrink the vulnerability queue on a chart while the fixes that matter still don't land.</li>
+</ul>
+
+<h3>Azure DevOps</h3>
+<ul>
+<li>GitHub Copilot can now <a href="https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/">connect to Azure DevOps</a> and 16 other services as MCP connectors, in public preview.</li>
+</ul>
+
+<h3>GitHub Enterprise</h3>
+<ul>
+<li><a href="https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/">SHA-256 Git repositories</a> are in public preview on github.com and GHEC, a safer alternative to SHA-1 for new repos.</li>
+<li><a href="https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/">Pull request Overview</a> gained branch updates, merge-queue control and easier review scanning.</li>
+</ul>
+
+<h3>Source control practices</h3>
+<ul>
+<li>PR Overview's merge-queue control (above) streamlines the review flow.</li>
+<li><a href="https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/">Copilot code review</a> can now flag a risky dependency or license problem on the PR that adds it.</li>
+</ul>
+
+<h3>Microsoft Teams</h3>
+<ul>
+<li><a href="https://devblogs.microsoft.com/microsoft365dev/html-widgets-in-teams-give-your-agent-a-canvas-not-just-a-reply/">HTML widgets in Teams</a> (preview) let a bot render an interactive UI inside a Teams chat instead of replying in text.</li>
+</ul>
+
+<h3>MCP</h3>
+<ul>
+<li>Copilot's 17 new connectors (above) are GitHub-verified MCP servers.</li>
+<li><a href="https://tldrsec.com/p/tldr-sec-356">tl;dr sec #356</a> covers testing MCP servers with Burp Suite.</li>
+<li><a href="https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html">Fake MCP servers on GitHub</a>, posing as crypto-exchange tools, run a stealer the moment Claude, Cursor or Cline starts them — vet before you point an agent at one.</li>
+<li>Claude Code 2.1.336 (below) adds an MCP tool-call indicator to VS Code.</li>
+</ul>
+
+<h3>Claude</h3>
+<ul>
+<li><a href="https://code.claude.com/docs/en/changelog#2-1-336">Claude Code 2.1.336</a>: org base-URL support for Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry.</li>
+<li><a href="https://platform.claude.com/docs/en/release-notes/overview#terraform-provider">Claude Platform release notes</a>: a beta Terraform provider manages workspaces, service accounts and Managed Agents resources.</li>
+<li><a href="https://pypi.org/project/anthropic/2.17.0/">Anthropic Python SDK 2.17.0</a> released.</li>
+<li>The fake-MCP-server campaign above specifically targets people pointing Claude at a cloned server.</li>
+</ul>
+
+<h3>Claude Code</h3>
+<ul>
+<li><a href="https://code.claude.com/docs/en/changelog#2-1-336">2.1.336</a> adds org-level hooks/status line from the Enterprise Admin Console, the Bedrock/Mantle/Google Cloud/Foundry base-URL support above, and the VS Code MCP indicator.</li>
+</ul>
+
+<h3>AI-DLC and AI-assisted development practices</h3>
+<ul>
+<li><a href="https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/">Copilot server-to-server auth</a> is GA, letting Copilot-SDK agents use short-lived tokens instead of a human's credentials.</li>
+<li>Copilot's 17 new MCP connectors (above) count here too.</li>
+<li><a href="https://aws.amazon.com/security/security-bulletins/rss/2026-209-aws/">CVE-2026-144226</a>: Kiro Crew before 0.9.0 left local session transcripts and memory readable by any local user on macOS/Linux.</li>
+<li>The fake-MCP-server campaign above targets AI coding agents generally.</li>
+</ul>
+
+<h3>Amazon Bedrock</h3>
+<ul>
+<li>Claude Code 2.1.336 (above) adds Bedrock base-URL and identity-provider sign-in for managed orgs.</li>
+<li>Claude's new Terraform provider (above) also manages Claude Managed Agents on Bedrock.</li>
+</ul>
+
+<h3>Terraform</h3>
+<ul>
+<li>Claude's beta Terraform provider (above) covers workspaces, service accounts, WIF issuers and Managed Agents.</li>
+</ul>
+
+<h3>Security (AI and cloud)</h3>
+<ul>
+<li>Copilot's new dependency-vulnerability scan (above) runs right in code review.</li>
+<li>The Kiro Crew CVE (above) exposed AI-agent session data to other local users.</li>
+<li>tl;dr sec #356 (above) covers testing MCP servers with Burp Suite.</li>
+<li>The fake-MCP-server campaign (above) steals crypto from AI coding agent users.</li>
+<li><a href="https://pypi.org/project/garak/0.18.0/">garak 0.18.0</a>, the LLM vulnerability scanner, released.</li>
+<li><a href="https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html">Perplexity disclosed</a> a failed attack by an autonomous LLM-driven agent trying to harvest cloud and AI-service credentials, plus two other breaches elsewhere.</li>
+<li>Checkmarx's AppSec-harness warning (above) is really about trusting an AI agent's own metrics.</li>
+</ul>
+
+<h2>Python</h2>
+<ul>
+<li><a href="https://realpython.com/python-async-features/">Async Programming in Python</a>: async/await and running slow I/O concurrently.</li>
+<li><a href="https://realpython.com/python-iterators-iterables/">Iterators and Iterables</a>: writing your own for more efficient data processing.</li>
+<li><a href="https://realpython.com/manage-users-in-django-admin/">Managing Users in Django Admin</a>: avoiding permission-escalation mistakes with groups.</li>
+<li><a href="https://realpython.com/introducing-realjs/">Introducing RealJS</a>: Real Python launched a JavaScript-focused sibling site.</li>
+</ul>
+
+<h2>JavaScript and TypeScript</h2>
+<ul>
+<li><a href="https://nodeweekly.com/issues/650">Node Weekly #650</a>: <code>monitorEventLoopDelay()</code> can silently miss multi-second stalls, and npm end-of-lifed security fixes for tar 7.x in favor of tar 8.</li>
+</ul>
+
+<h2>React</h2>
+<ul>
+<li><a href="https://tanstack.com/blog/introducing-tanstack-oracles">TanStack Oracles</a>: an early preview framework for testing implementations against behavior specs.</li>
+</ul>
+
+<h2>Rust</h2>
+<ul>
+<li><a href="https://users.rust-lang.org/t/mcut-lexf-zero-alloc-cjk-thai-tokenizer-and-search-expander/144168">mcut &amp; lexf</a>: two zero-allocation crates for CJK/Thai tokenization in full-text search.</li>
+</ul>
+
+<h2>Java</h2>
+<ul>
+<li><a href="https://spring.io/blog/2026/12/03/spring-ai-agent-announcement">Spring AI Agent</a>: a type-safe agent framework for Java and Kotlin, built on the same graph model as JetBrains' Koog.</li>
+<li><a href="https://inside.java/2026/12/03/irreducibility-in-jit/">Handling Irreducibility in a JIT Compiler</a>: a thesis on irreducible control flow in the JVM's C2 compiler.</li>
+</ul>
+
+<h2>Source control and GitHub</h2>
+<ul>
+<li><a href="https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview/">Focused issue timeline</a> (preview) cuts down on scrolling and repeated "Load more" clicks.</li>
+</ul>
+
+<h2>Code quality (linters, pre-commit, SAST)</h2>
+<ul>
+<li><a href="https://checkmarx.com/blog/why-critical-vulnerabilities-stay-open-after-everyone-agrees-they-matter/">Why Critical Vulnerabilities Stay Open</a>: agreement at a release meeting rarely means a ticket gets fixed by Friday.</li>
+</ul>
+
+<h2>AWS</h2>
+<ul>
+<li>Werner Vogels: <a href="https://www.allthingsdistributed.com/2026/12/continuous-reinvention-volumes-that-fit.html">Volumes that fit</a>, a guest post revisiting EBS volume design decisions.</li>
+</ul>
+
+<h2>AI and agents</h2>
+<ul>
+<li><a href="https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/">Deep Dive on Grok Bot 1.0</a>: a Cursor engineer's onboarding experiment giving an early agent access to the team's knowledge bases.</li>
+<li><a href="https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/">AINews</a>: Cognition (Devin) raised at a $78B valuation, inference provider Baseten at $30B.</li>
+</ul>
+
+<h2>Security</h2>
+<ul>
+<li><a href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html">NSA urges immediate transition to post-quantum cryptography</a> for national security systems, citing undisclosed frontier-AI cryptography discoveries.</li>
+<li>The UK government <a href="https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html">was forced to admit</a> it served Apple a secret decryption order under the Investigatory Powers Act.</li>
+<li>A <a href="https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html">21-year-old Linux kernel flaw</a> (CVSS 9.1) lets crafted IPv6 packets bypass stateful firewall rules.</li>
+<li>A <a href="https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html">public exploit</a> now exists for an unauthenticated RCE in vBulletin, patched November 19.</li>
+<li>A <a href="https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html">critical TeamCity flaw</a> (CVSS 9.1) lets an attacker hijack on-prem build agents without authentication.</li>
+</ul>
+
+<h2>Engineering practice</h2>
+<ul>
+<li><a href="https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150">The Pulse</a>: gigs paying devs $150–250/hr to train AI models, and Google banning a dev's account over Antigravity use.</li>
+<li><a href="https://stripe.com/blog/pqc">Stripe</a> is rolling out post-quantum key exchange across its dashboard and API by December 31, 2026.</li>
+</ul>
+
+<h2>Feeds that failed</h2>
+<ul>
+<li>CISA advisories (https://www.cisa.gov/cybersecurity-advisories/all.xml): HTTP 403 Forbidden.</li>
+</ul>
+</div>

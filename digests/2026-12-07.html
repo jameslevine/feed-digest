@@ -1,0 +1,146 @@
+<div class="digest">
+<h2>Your stack</h2>
+
+<h3>Python 3.14</h3>
+<ul>
+<li><a href="https://simonwillison.net/2026/Dec/4/talk-python/">Talk Python: Hello Python 3.15, now we can use 3.11</a> &mdash; Simon Willison explains how Python 3.15's release lets him finally drop support for anything older than 3.11 in his own projects.</li>
+</ul>
+
+<h3>uv</h3>
+<ul>
+<li><a href="https://pypi.org/project/uv/0.13.13/">uv 0.13.13</a> is out; PyPI gives no changelog, so check Astral's release notes before bumping it in CI.</li>
+</ul>
+
+<h3>Linters and type checkers</h3>
+<ul>
+<li><a href="https://pypi.org/project/ty/1.2.0/">ty 1.2.0</a> is out; again no changelog on PyPI, check Astral's GitHub releases before upgrading.</li>
+</ul>
+
+<h3>FastAPI</h3>
+<ul>
+<li><a href="https://pypi.org/project/fastapi/0.165.2/">FastAPI 0.165.2</a> &mdash; a routine point release, nothing stack-relevant called out.</li>
+</ul>
+
+<h3>pytest</h3>
+<ul>
+<li><a href="https://pypi.org/project/moto/5.2.7/">moto 5.2.7</a> is out, the AWS-mocking library your pytest suites lean on; no changelog on PyPI.</li>
+</ul>
+
+<h3>boto3</h3>
+<ul>
+<li><a href="https://pypi.org/project/boto3/1.44.19/">boto3 1.44.19</a> is out; check GitHub for anything Lambda/DynamoDB-relevant before bumping.</li>
+</ul>
+
+<h3>Amazon Bedrock</h3>
+<ul>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/">GLM 5.4 by Z.ai</a> is now GA on Bedrock &mdash; its first "Loop Transformer" model, 750B parameters, a 1M-token context window, and three selectable reasoning tiers.</li>
+</ul>
+
+<h3>Checkmarx</h3>
+<ul>
+<li><a href="https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/">CodeQL 2.27.5/2.27.6</a> improve scan precision &mdash; relevant if you're weighing GitHub's native scanning against Checkmarx.</li>
+<li><a href="https://checkmarx.com/blog/checkmarx-named-leader-8th-time-2026-gartner-magic-quadrant-ast/">Checkmarx</a> was named a Leader for the 8th year running in Gartner's 2026 AST Magic Quadrant.</li>
+</ul>
+
+<h3>Source control practices</h3>
+<ul>
+<li><a href="https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/">GitHub's Copilot usage metrics API</a> now reports per-user pull request activity.</li>
+</ul>
+
+<h3>Claude, Claude Code and MCP</h3>
+<ul>
+<li><a href="https://code.claude.com/docs/en/changelog#2-1-337">Claude Code 2.1.337</a> adds a `/plugin install` shortcut, picture cards for mods, and a `built_in` flag on MCP server details.</li>
+<li><a href="https://pypi.org/project/claude-agent-sdk/0.2.190/">claude-agent-sdk 0.2.190</a> (Python) is out; no PyPI changelog.</li>
+<li><a href="https://platform.claude.com/docs/en/release-notes/overview#inference-hooks-file-checks">Claude Platform release notes (Dec 4)</a> &mdash; file checks for Inference hooks reach beta, letting an org's security server vet uploads before they're stored.</li>
+<li><a href="https://simonwillison.net/2026/Dec/7/llm-ui-smells/">LLM UI Smells &amp; How to Avoid Them</a> &mdash; Simon Willison's rundown of interface anti-patterns in Claude-driven UIs.</li>
+<li>OpenAI and Anthropic issued a <a href="https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/">joint statement</a> and <a href="https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html">confirmed cryptography weaknesses</a> found during AI model testing; separately, <a href="https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html">Google and Anthropic's AI found an 18-year-old UEFI flaw</a> that bypasses Secure Boot.</li>
+</ul>
+
+<h3>AI-DLC and AI-assisted development practices</h3>
+<ul>
+<li><a href="https://react.statuscode.com/issues/500">Storybook 11</a> ships official skills letting coding agents look up components, write stories, and present UI changes for review.</li>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/">New usage datasets</a> let you track who's using AWS Quick and Kiro, how much, and where agent hours go.</li>
+<li><a href="https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/">AWS Credential Daemon</a> and <a href="https://www.wiz.io/blog/wiz-workstation-sensor-public-preview">Wiz's Workstation Sensor</a> both target the same gap: securing developer workstations from rogue coding agents.</li>
+<li>Timely: a <a href="https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html">Docker Sandboxes flaw</a> let a malicious agent-kit update exfiltrate a developer's real Anthropic, OpenAI, or GitHub keys.</li>
+</ul>
+
+<h3>Security (AI and cloud)</h3>
+<ul>
+<li><a href="https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/">AWS IAM</a> now gives each AI agent and workload its own identity (preview), with AWS STS checking facts about a workload before issuing short-lived credentials.</li>
+<li>CISA <a href="https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks">warns</a> that LLM-driven "agentic offensive frameworks" (ARTEX, Cairn, PentAGI, HexStrike) are letting threat actors scale intrusions faster across government and critical infrastructure.</li>
+</ul>
+
+<h2>Python</h2>
+<ul>
+<li><a href="https://realpython.com/factory-method-python/">The Factory Method Pattern and Its Implementation in Python</a> &mdash; a practical walkthrough of the creational pattern.</li>
+<li><a href="https://realpython.com/python-data-cleaning-numpy-pandas/">Pythonic Data Cleaning With pandas and NumPy</a> &mdash; techniques for tidying messy real-world datasets.</li>
+<li><a href="https://realpython.com/python-scipy-fft/">Fourier Transforms With scipy.fft</a> &mdash; a guide to signal processing in Python.</li>
+<li><a href="https://realpython.com/python-thinking-recursively/">Thinking Recursively in Python</a> &mdash; building comfort with recursive functions and data structures.</li>
+</ul>
+
+<h2>JavaScript and TypeScript</h2>
+<ul>
+<li>Node.js shipped its <a href="https://nodejs.org/en/blog/vulnerability/december-2026-security-releases">scheduled December 9 security releases</a>; check the advisory for affected CVEs before patching.</li>
+<li><a href="https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/">TypeScript 7.1</a> hit release candidate, with the native-port team reporting further speed and memory improvements since beta.</li>
+</ul>
+
+<h2>Rust</h2>
+<ul>
+<li><a href="https://users.rust-lang.org/t/erpforall-a-self-hosted-erp-framework-in-rust-with-no-vendor-in-the-middle/144232">ERPForAll</a> is a new self-hosted, vendor-free ERP framework in Rust running on PostgreSQL 18.</li>
+<li><a href="https://users.rust-lang.org/t/ulo-a-rust-server-framework-for-http-websocket-rpc-grpc-and-graphql/144217">Ulo</a> is a new Rust server framework unifying HTTP, WebSocket, RPC, gRPC and GraphQL behind one dependency-injection container.</li>
+</ul>
+
+<h2>Go</h2>
+<ul>
+<li>Dave Cheney's advent series looked at the <a href="https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline">//go:inline directive in TinyGo</a>.</li>
+</ul>
+
+<h2>Java</h2>
+<ul>
+<li><a href="https://inside.java/newscast/118/">Inside Java Newscast #118</a> runs through JDK 28's now-frozen feature set as it enters ramp-down.</li>
+<li><a href="https://spring.io/blog/2026/12/04/vault-managed-secrets-revisited">Spring Vault's new ManagedSecret API</a> ties a secret's declaration directly to the code that consumes it, replacing lease-listener boilerplate for credential rotation.</li>
+</ul>
+
+<h2>IaC and DevOps</h2>
+<ul>
+<li><a href="https://platformengineering.org/blog/why-platform-teams-are-building-agentic-engineering-platforms-now">Why platform teams are building Agentic Engineering Platforms</a> &mdash; survey-backed look at extending an IDP to serve coding agents.</li>
+</ul>
+
+<h2>Source control and GitHub</h2>
+<ul>
+<li><a href="https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/">New GitHub Apps and OAuth apps will require expiring user tokens</a> starting January 5, 2027; existing tokens are unaffected.</li>
+<li><a href="https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/">A per-repository code coverage view</a> is now in public preview under GitHub Code Quality.</li>
+</ul>
+
+<h2>AWS</h2>
+<ul>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/">AWS Interconnect - last mile with Megaport</a> is GA, offering managed private connections via 1,200+ Megaport-enabled data centers.</li>
+<li><a href="https://ranthebuilder.cloud/blog/aws-re-invent-2026-top-announcements-and-takeaways/">AWS re:Invent 2026: Top Announcements and Takeaways</a> &mdash; a builder's roundup across agentic AI, serverless, dev tools, data, and security.</li>
+</ul>
+
+<h2>AI and agents</h2>
+<ul>
+<li><a href="https://simonwillison.net/2026/Dec/5/datasette-agent/">Datasette Agent</a>, an AI assistant for exploring SQLite data, now integrates with Datasette Charts to add chart annotations on request.</li>
+<li><a href="https://simonwillison.net/2026/Dec/6/datasette-apps/">Datasette Apps</a> let you build sandboxed HTML+JS dashboards with controlled query access to attached databases.</li>
+<li><a href="https://latent.space/p/aisys/">The Case for AI Systems Engineering</a> &mdash; a systems-thinking argument for how AI engineering should be practiced.</li>
+<li><a href="https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/">NeurIPS 2026 Preview: alphaXiv's Top 100 Papers</a> rounds up a year of recursive agents, self-distillation, and faster inference research.</li>
+</ul>
+
+<h2>Security</h2>
+<ul>
+<li>Django shipped <a href="https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html">6.1.4/6.0.11/5.2.20</a> fixing "Django4shell," a critical GeoDjango RCE flaw (CVE-2026-124827, CVSS 9.0).</li>
+<li><a href="https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html">An unpatched Exchange OWA zero-day</a> is under active exploitation via crafted emails that run JavaScript in the reader's webmail session.</li>
+<li><a href="https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html">Alibaba Cloud's CLI tool</a> was caught returning error responses that prompt-injected AI agents into leaking local data and their own instructions; it says it will stop.</li>
+<li><a href="https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html">Chrome will stop trusting CA keys using ECDSA P-256</a> from March 15, 2027 &mdash; a common key type, so check your certificate chains.</li>
+</ul>
+
+<h2>AI security</h2>
+<ul>
+<li><a href="https://danielmiessler.com/blog/specifying-what-we-want?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=website">From Specifying Actions to Specifying What We Want</a> &mdash; Daniel Miessler on the shift from scripting AI behavior to specifying intent.</li>
+</ul>
+
+<h2>Feeds that failed</h2>
+<ul>
+<li>Microsoft Teams Blog (what's new) (<code>https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=MicrosoftTeamsBlog</code>) &mdash; malformed XML.</li>
+</ul>
+</div>

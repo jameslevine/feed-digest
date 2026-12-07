@@ -1,14 +1,170 @@
-<?xml version="1.0" ?><rss version="2.0">
-  <channel>
-    <title>James's feed digest</title>
-    <link>https://github.com/jameslevine/feed-digest</link>
-    <description>
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>James's feed digest</title>
+<link>https://github.com/jameslevine/feed-digest</link>
+<description>
 Daily AI summary of my RSS subscriptions
 </description>
-    <lastBuildDate>Fri, 04 Dec 2026 07:19:12 +0000</lastBuildDate>
-    
-            
-    <item><title>Digest for 2026-12-04</title><guid>Digest for 2026-12-04</guid><pubDate>Fri, 04 Dec 2026 07:19:12 +0000</pubDate><link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-12-04.html</link><description><![CDATA[<div class="digest">
+<lastBuildDate>Mon, 07 Dec 2026 07:30:07 +0000</lastBuildDate>
+<item>
+<title>Digest for 2026-12-07</title>
+<guid>Digest for 2026-12-07</guid>
+<pubDate>Mon, 07 Dec 2026 07:30:07 +0000</pubDate>
+<link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-12-07.html</link>
+<description><![CDATA[<div class="digest">
+<h2>Your stack</h2>
+
+<h3>Python 3.14</h3>
+<ul>
+<li><a href="https://simonwillison.net/2026/Dec/4/talk-python/">Talk Python: Hello Python 3.15, now we can use 3.11</a> &mdash; Simon Willison explains how Python 3.15's release lets him finally drop support for anything older than 3.11 in his own projects.</li>
+</ul>
+
+<h3>uv</h3>
+<ul>
+<li><a href="https://pypi.org/project/uv/0.13.13/">uv 0.13.13</a> is out; PyPI gives no changelog, so check Astral's release notes before bumping it in CI.</li>
+</ul>
+
+<h3>Linters and type checkers</h3>
+<ul>
+<li><a href="https://pypi.org/project/ty/1.2.0/">ty 1.2.0</a> is out; again no changelog on PyPI, check Astral's GitHub releases before upgrading.</li>
+</ul>
+
+<h3>FastAPI</h3>
+<ul>
+<li><a href="https://pypi.org/project/fastapi/0.165.2/">FastAPI 0.165.2</a> &mdash; a routine point release, nothing stack-relevant called out.</li>
+</ul>
+
+<h3>pytest</h3>
+<ul>
+<li><a href="https://pypi.org/project/moto/5.2.7/">moto 5.2.7</a> is out, the AWS-mocking library your pytest suites lean on; no changelog on PyPI.</li>
+</ul>
+
+<h3>boto3</h3>
+<ul>
+<li><a href="https://pypi.org/project/boto3/1.44.19/">boto3 1.44.19</a> is out; check GitHub for anything Lambda/DynamoDB-relevant before bumping.</li>
+</ul>
+
+<h3>Amazon Bedrock</h3>
+<ul>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/">GLM 5.4 by Z.ai</a> is now GA on Bedrock &mdash; its first "Loop Transformer" model, 750B parameters, a 1M-token context window, and three selectable reasoning tiers.</li>
+</ul>
+
+<h3>Checkmarx</h3>
+<ul>
+<li><a href="https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/">CodeQL 2.27.5/2.27.6</a> improve scan precision &mdash; relevant if you're weighing GitHub's native scanning against Checkmarx.</li>
+<li><a href="https://checkmarx.com/blog/checkmarx-named-leader-8th-time-2026-gartner-magic-quadrant-ast/">Checkmarx</a> was named a Leader for the 8th year running in Gartner's 2026 AST Magic Quadrant.</li>
+</ul>
+
+<h3>Source control practices</h3>
+<ul>
+<li><a href="https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/">GitHub's Copilot usage metrics API</a> now reports per-user pull request activity.</li>
+</ul>
+
+<h3>Claude, Claude Code and MCP</h3>
+<ul>
+<li><a href="https://code.claude.com/docs/en/changelog#2-1-337">Claude Code 2.1.337</a> adds a `/plugin install` shortcut, picture cards for mods, and a `built_in` flag on MCP server details.</li>
+<li><a href="https://pypi.org/project/claude-agent-sdk/0.2.190/">claude-agent-sdk 0.2.190</a> (Python) is out; no PyPI changelog.</li>
+<li><a href="https://platform.claude.com/docs/en/release-notes/overview#inference-hooks-file-checks">Claude Platform release notes (Dec 4)</a> &mdash; file checks for Inference hooks reach beta, letting an org's security server vet uploads before they're stored.</li>
+<li><a href="https://simonwillison.net/2026/Dec/7/llm-ui-smells/">LLM UI Smells &amp; How to Avoid Them</a> &mdash; Simon Willison's rundown of interface anti-patterns in Claude-driven UIs.</li>
+<li>OpenAI and Anthropic issued a <a href="https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/">joint statement</a> and <a href="https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html">confirmed cryptography weaknesses</a> found during AI model testing; separately, <a href="https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html">Google and Anthropic's AI found an 18-year-old UEFI flaw</a> that bypasses Secure Boot.</li>
+</ul>
+
+<h3>AI-DLC and AI-assisted development practices</h3>
+<ul>
+<li><a href="https://react.statuscode.com/issues/500">Storybook 11</a> ships official skills letting coding agents look up components, write stories, and present UI changes for review.</li>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/">New usage datasets</a> let you track who's using AWS Quick and Kiro, how much, and where agent hours go.</li>
+<li><a href="https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/">AWS Credential Daemon</a> and <a href="https://www.wiz.io/blog/wiz-workstation-sensor-public-preview">Wiz's Workstation Sensor</a> both target the same gap: securing developer workstations from rogue coding agents.</li>
+<li>Timely: a <a href="https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html">Docker Sandboxes flaw</a> let a malicious agent-kit update exfiltrate a developer's real Anthropic, OpenAI, or GitHub keys.</li>
+</ul>
+
+<h3>Security (AI and cloud)</h3>
+<ul>
+<li><a href="https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/">AWS IAM</a> now gives each AI agent and workload its own identity (preview), with AWS STS checking facts about a workload before issuing short-lived credentials.</li>
+<li>CISA <a href="https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks">warns</a> that LLM-driven "agentic offensive frameworks" (ARTEX, Cairn, PentAGI, HexStrike) are letting threat actors scale intrusions faster across government and critical infrastructure.</li>
+</ul>
+
+<h2>Python</h2>
+<ul>
+<li><a href="https://realpython.com/factory-method-python/">The Factory Method Pattern and Its Implementation in Python</a> &mdash; a practical walkthrough of the creational pattern.</li>
+<li><a href="https://realpython.com/python-data-cleaning-numpy-pandas/">Pythonic Data Cleaning With pandas and NumPy</a> &mdash; techniques for tidying messy real-world datasets.</li>
+<li><a href="https://realpython.com/python-scipy-fft/">Fourier Transforms With scipy.fft</a> &mdash; a guide to signal processing in Python.</li>
+<li><a href="https://realpython.com/python-thinking-recursively/">Thinking Recursively in Python</a> &mdash; building comfort with recursive functions and data structures.</li>
+</ul>
+
+<h2>JavaScript and TypeScript</h2>
+<ul>
+<li>Node.js shipped its <a href="https://nodejs.org/en/blog/vulnerability/december-2026-security-releases">scheduled December 9 security releases</a>; check the advisory for affected CVEs before patching.</li>
+<li><a href="https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/">TypeScript 7.1</a> hit release candidate, with the native-port team reporting further speed and memory improvements since beta.</li>
+</ul>
+
+<h2>Rust</h2>
+<ul>
+<li><a href="https://users.rust-lang.org/t/erpforall-a-self-hosted-erp-framework-in-rust-with-no-vendor-in-the-middle/144232">ERPForAll</a> is a new self-hosted, vendor-free ERP framework in Rust running on PostgreSQL 18.</li>
+<li><a href="https://users.rust-lang.org/t/ulo-a-rust-server-framework-for-http-websocket-rpc-grpc-and-graphql/144217">Ulo</a> is a new Rust server framework unifying HTTP, WebSocket, RPC, gRPC and GraphQL behind one dependency-injection container.</li>
+</ul>
+
+<h2>Go</h2>
+<ul>
+<li>Dave Cheney's advent series looked at the <a href="https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline">//go:inline directive in TinyGo</a>.</li>
+</ul>
+
+<h2>Java</h2>
+<ul>
+<li><a href="https://inside.java/newscast/118/">Inside Java Newscast #118</a> runs through JDK 28's now-frozen feature set as it enters ramp-down.</li>
+<li><a href="https://spring.io/blog/2026/12/04/vault-managed-secrets-revisited">Spring Vault's new ManagedSecret API</a> ties a secret's declaration directly to the code that consumes it, replacing lease-listener boilerplate for credential rotation.</li>
+</ul>
+
+<h2>IaC and DevOps</h2>
+<ul>
+<li><a href="https://platformengineering.org/blog/why-platform-teams-are-building-agentic-engineering-platforms-now">Why platform teams are building Agentic Engineering Platforms</a> &mdash; survey-backed look at extending an IDP to serve coding agents.</li>
+</ul>
+
+<h2>Source control and GitHub</h2>
+<ul>
+<li><a href="https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/">New GitHub Apps and OAuth apps will require expiring user tokens</a> starting January 5, 2027; existing tokens are unaffected.</li>
+<li><a href="https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/">A per-repository code coverage view</a> is now in public preview under GitHub Code Quality.</li>
+</ul>
+
+<h2>AWS</h2>
+<ul>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/">AWS Interconnect - last mile with Megaport</a> is GA, offering managed private connections via 1,200+ Megaport-enabled data centers.</li>
+<li><a href="https://ranthebuilder.cloud/blog/aws-re-invent-2026-top-announcements-and-takeaways/">AWS re:Invent 2026: Top Announcements and Takeaways</a> &mdash; a builder's roundup across agentic AI, serverless, dev tools, data, and security.</li>
+</ul>
+
+<h2>AI and agents</h2>
+<ul>
+<li><a href="https://simonwillison.net/2026/Dec/5/datasette-agent/">Datasette Agent</a>, an AI assistant for exploring SQLite data, now integrates with Datasette Charts to add chart annotations on request.</li>
+<li><a href="https://simonwillison.net/2026/Dec/6/datasette-apps/">Datasette Apps</a> let you build sandboxed HTML+JS dashboards with controlled query access to attached databases.</li>
+<li><a href="https://latent.space/p/aisys/">The Case for AI Systems Engineering</a> &mdash; a systems-thinking argument for how AI engineering should be practiced.</li>
+<li><a href="https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/">NeurIPS 2026 Preview: alphaXiv's Top 100 Papers</a> rounds up a year of recursive agents, self-distillation, and faster inference research.</li>
+</ul>
+
+<h2>Security</h2>
+<ul>
+<li>Django shipped <a href="https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html">6.1.4/6.0.11/5.2.20</a> fixing "Django4shell," a critical GeoDjango RCE flaw (CVE-2026-124827, CVSS 9.0).</li>
+<li><a href="https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html">An unpatched Exchange OWA zero-day</a> is under active exploitation via crafted emails that run JavaScript in the reader's webmail session.</li>
+<li><a href="https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html">Alibaba Cloud's CLI tool</a> was caught returning error responses that prompt-injected AI agents into leaking local data and their own instructions; it says it will stop.</li>
+<li><a href="https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html">Chrome will stop trusting CA keys using ECDSA P-256</a> from March 15, 2027 &mdash; a common key type, so check your certificate chains.</li>
+</ul>
+
+<h2>AI security</h2>
+<ul>
+<li><a href="https://danielmiessler.com/blog/specifying-what-we-want?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=website">From Specifying Actions to Specifying What We Want</a> &mdash; Daniel Miessler on the shift from scripting AI behavior to specifying intent.</li>
+</ul>
+
+<h2>Feeds that failed</h2>
+<ul>
+<li>Microsoft Teams Blog (what's new) (<code>https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=MicrosoftTeamsBlog</code>) &mdash; malformed XML.</li>
+</ul>
+</div>]]></description>
+</item>
+<item>
+<title>Digest for 2026-12-04</title>
+<guid>Digest for 2026-12-04</guid>
+<pubDate>Fri, 04 Dec 2026 07:19:12 +0000</pubDate>
+<link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-12-04.html</link>
+<description><![CDATA[<div class="digest">
 <h2>Your stack</h2>
 
 <h3>Linters and type checkers</h3>
@@ -173,8 +329,14 @@ Daily AI summary of my RSS subscriptions
 <ul>
 <li>CISA advisories (https://www.cisa.gov/cybersecurity-advisories/all.xml): HTTP 403 Forbidden.</li>
 </ul>
-</div>]]></description></item>
-<item><title>Digest for 2026-12-03</title><guid>Digest for 2026-12-03</guid><pubDate>Thu, 03 Dec 2026 07:16:48 +0000</pubDate><link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-12-03.html</link><description><![CDATA[<div class="digest">
+</div>]]></description>
+</item>
+<item>
+<title>Digest for 2026-12-03</title>
+<guid>Digest for 2026-12-03</guid>
+<pubDate>Thu, 03 Dec 2026 07:16:48 +0000</pubDate>
+<link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-12-03.html</link>
+<description><![CDATA[<div class="digest">
 <h2>Your stack</h2>
 
 <h3>boto3</h3>
@@ -286,8 +448,14 @@ Daily AI summary of my RSS subscriptions
 <li>CISA advisories — HTTP 403 Forbidden.</li>
 </ul>
 </div>
-]]></description></item>
-<item><title>Digest for 2026-12-02</title><guid>Digest for 2026-12-02</guid><pubDate>Wed, 02 Dec 2026 07:14:42 +0000</pubDate><link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-12-02.html</link><description><![CDATA[<div class="digest">
+]]></description>
+</item>
+<item>
+<title>Digest for 2026-12-02</title>
+<guid>Digest for 2026-12-02</guid>
+<pubDate>Wed, 02 Dec 2026 07:14:42 +0000</pubDate>
+<link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-12-02.html</link>
+<description><![CDATA[<div class="digest">
 <h2>Your stack</h2>
 
 <h3>Linters and type checkers</h3>
@@ -420,8 +588,14 @@ Daily AI summary of my RSS subscriptions
 </ul>
 
 </div>
-]]></description></item>
-<item><title>Digest for 2026-12-01</title><guid>Digest for 2026-12-01</guid><pubDate>Tue, 01 Dec 2026 07:18:48 +0000</pubDate><link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-12-01.html</link><description><![CDATA[<div class="digest">
+]]></description>
+</item>
+<item>
+<title>Digest for 2026-12-01</title>
+<guid>Digest for 2026-12-01</guid>
+<pubDate>Tue, 01 Dec 2026 07:18:48 +0000</pubDate>
+<link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-12-01.html</link>
+<description><![CDATA[<div class="digest">
 <h2>Your stack</h2>
 
 <h3>pytest</h3>
@@ -554,13 +728,14 @@ Daily AI summary of my RSS subscriptions
 <li>CISA advisories: HTTP Error 403: Forbidden</li>
 </ul>
 </div>
-]]></description></item>
+]]></description>
+</item>
 <item>
-      <title>Digest for 2026-11-30</title>
-      <guid>Digest for 2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 07:15:47 +0000</pubDate>
-      <link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-30.html</link>
-      <description><![CDATA[
+<title>Digest for 2026-11-30</title>
+<guid>Digest for 2026-11-30</guid>
+<pubDate>Mon, 30 Nov 2026 07:15:47 +0000</pubDate>
+<link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-30.html</link>
+<description><![CDATA[
 <div class="digest">
 <h2>Your stack</h2>
 
@@ -686,13 +861,13 @@ Daily AI summary of my RSS subscriptions
 </ul>
 </div>
 ]]></description>
-    </item>
+</item>
 <item>
-      <title>Digest for 2026-11-27</title>
-      <guid>Digest for 2026-11-27</guid>
-      <pubDate>Fri, 27 Nov 2026 07:17:16 +0000</pubDate>
-      <link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-27.html</link>
-      <description><![CDATA[
+<title>Digest for 2026-11-27</title>
+<guid>Digest for 2026-11-27</guid>
+<pubDate>Fri, 27 Nov 2026 07:17:16 +0000</pubDate>
+<link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-27.html</link>
+<description><![CDATA[
 <div class="digest">
 <h2>Your stack</h2>
 
@@ -785,8 +960,13 @@ Daily AI summary of my RSS subscriptions
 </ul>
 </div>
 ]]></description>
-    </item>
-<item><title>Digest for 2026-11-26</title><guid>Digest for 2026-11-26</guid><pubDate>Thu, 26 Nov 2026 07:14:49 GMT</pubDate><link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-26.html</link><description><![CDATA[<div class="digest">
+</item>
+<item>
+<title>Digest for 2026-11-26</title>
+<guid>Digest for 2026-11-26</guid>
+<pubDate>Thu, 26 Nov 2026 07:14:49 GMT</pubDate>
+<link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-26.html</link>
+<description><![CDATA[<div class="digest">
 <h2>Your stack</h2>
 
 <h3>AWS Lambda</h3>
@@ -896,8 +1076,13 @@ Daily AI summary of my RSS subscriptions
 </ul>
 </div>
 ]]></description>
-    </item>
-<item><title>Digest for 2026-11-25</title><guid>Digest for 2026-11-25</guid><pubDate>Wed, 25 Nov 2026 07:16:52 GMT</pubDate><link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-25.html</link><description><![CDATA[<div class="digest">
+</item>
+<item>
+<title>Digest for 2026-11-25</title>
+<guid>Digest for 2026-11-25</guid>
+<pubDate>Wed, 25 Nov 2026 07:16:52 GMT</pubDate>
+<link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-25.html</link>
+<description><![CDATA[<div class="digest">
 <h2>Your stack</h2>
 
 <h3>API Gateway</h3>
@@ -1054,8 +1239,13 @@ Daily AI summary of my RSS subscriptions
 </ul>
 </div>
 ]]></description>
-    </item>
-<item><title>Digest for 2026-11-24</title><guid>Digest for 2026-11-24</guid><pubDate>Tue, 24 Nov 2026 07:17:08 GMT</pubDate><link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-24.html</link><description><![CDATA[<div class="digest">
+</item>
+<item>
+<title>Digest for 2026-11-24</title>
+<guid>Digest for 2026-11-24</guid>
+<pubDate>Tue, 24 Nov 2026 07:17:08 GMT</pubDate>
+<link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-24.html</link>
+<description><![CDATA[<div class="digest">
 <h2>Your stack</h2>
 
 <h3>API Gateway</h3>
@@ -1184,8 +1374,13 @@ Daily AI summary of my RSS subscriptions
 </ul>
 </div>
 ]]></description>
-    </item>
-<item><title>Digest for 2026-11-23</title><guid>Digest for 2026-11-23</guid><pubDate>Mon, 23 Nov 2026 07:22:00 GMT</pubDate><link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-23.html</link><description><![CDATA[<div class="digest">
+</item>
+<item>
+<title>Digest for 2026-11-23</title>
+<guid>Digest for 2026-11-23</guid>
+<pubDate>Mon, 23 Nov 2026 07:22:00 GMT</pubDate>
+<link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-23.html</link>
+<description><![CDATA[<div class="digest">
 <h2>Your stack</h2>
 
 <h3>Python 3.14</h3>
@@ -1331,8 +1526,13 @@ Daily AI summary of my RSS subscriptions
 </ul>
 </div>
 ]]></description>
-    </item>
-<item><title>Digest for 2026-11-20</title><guid>Digest for 2026-11-20</guid><pubDate>Fri, 20 Nov 2026 07:19:50 GMT</pubDate><link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-20.html</link><description><![CDATA[<div class="digest">
+</item>
+<item>
+<title>Digest for 2026-11-20</title>
+<guid>Digest for 2026-11-20</guid>
+<pubDate>Fri, 20 Nov 2026 07:19:50 GMT</pubDate>
+<link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-20.html</link>
+<description><![CDATA[<div class="digest">
 <h2>Your stack</h2>
 <h3>Claude Code</h3>
 <ul>
@@ -1470,8 +1670,13 @@ Daily AI summary of my RSS subscriptions
 </ul>
 </div>
 ]]></description>
-    </item>
-<item><title>Digest for 2026-11-19</title><guid>Digest for 2026-11-19</guid><pubDate>Thu, 19 Nov 2026 07:12:33 +0000</pubDate><link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-19.html</link><description><![CDATA[<div class="digest">
+</item>
+<item>
+<title>Digest for 2026-11-19</title>
+<guid>Digest for 2026-11-19</guid>
+<pubDate>Thu, 19 Nov 2026 07:12:33 +0000</pubDate>
+<link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-19.html</link>
+<description><![CDATA[<div class="digest">
 <h2>Your stack</h2>
 <h3>Claude Code</h3>
 <ul>
@@ -1590,8 +1795,13 @@ Daily AI summary of my RSS subscriptions
 <li>CISA advisories: HTTPError: HTTP Error 403: Forbidden</li>
 </ul>
 </div>]]></description>
-    </item>
-<item><title>Digest for 2026-11-18</title><guid>Digest for 2026-11-18</guid><pubDate>Wed, 18 Nov 2026 07:19:39 +0000</pubDate><link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-18.html</link><description><![CDATA[
+</item>
+<item>
+<title>Digest for 2026-11-18</title>
+<guid>Digest for 2026-11-18</guid>
+<pubDate>Wed, 18 Nov 2026 07:19:39 +0000</pubDate>
+<link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-18.html</link>
+<description><![CDATA[
 <h2>Your stack</h2>
 
 <h3>httpx</h3>
@@ -1701,8 +1911,13 @@ Daily AI summary of my RSS subscriptions
 </ul>
 
 ]]></description>
-    </item>
-<item><title>Digest for 2026-11-17</title><guid>Digest for 2026-11-17</guid><pubDate>Tue, 17 Nov 2026 07:22:25 +0000</pubDate><link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-17.html</link><description><![CDATA[
+</item>
+<item>
+<title>Digest for 2026-11-17</title>
+<guid>Digest for 2026-11-17</guid>
+<pubDate>Tue, 17 Nov 2026 07:22:25 +0000</pubDate>
+<link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-17.html</link>
+<description><![CDATA[
 <h2>Your stack</h2>
 
 <h3>boto3</h3>
@@ -1821,8 +2036,13 @@ Daily AI summary of my RSS subscriptions
 <h3>Feeds that failed</h3>
 <p>Microsoft Teams Blog (what's new) — malformed XML. CISA advisories — HTTP 403 Forbidden.</p>
 ]]></description>
-    </item>
-<item><title>Digest for 2026-11-16</title><guid>Digest for 2026-11-16</guid><pubDate>Mon, 16 Nov 2026 07:21:34 +0000</pubDate><link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-16.html</link><description><![CDATA[
+</item>
+<item>
+<title>Digest for 2026-11-16</title>
+<guid>Digest for 2026-11-16</guid>
+<pubDate>Mon, 16 Nov 2026 07:21:34 +0000</pubDate>
+<link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-16.html</link>
+<description><![CDATA[
 <h2>Your stack</h2>
 
 <h3>Linters and type checkers</h3>
@@ -1886,8 +2106,13 @@ Daily AI summary of my RSS subscriptions
 <p>An international operation <a href="https://thehackernews.com/2026/11/operation-endgame-takes-down-gootloader.html">took down Gootloader, CastleRAT and StealC infrastructure</a>, seizing 6.4 million stolen logins. Datadog tracked a <a href="https://securitylabs.datadoghq.com/articles/npm-worm-compromises-popular-npm-packages/">"ChainDrop" worm compromising hundreds of popular npm packages</a> and, separately, a <a href="https://securitylabs.datadoghq.com/articles/compromised-asyncapi-npm-packages/">CI supply-chain attack on four @asyncapi packages</a> with 3M+ weekly downloads. The FBI says <a href="https://thehackernews.com/2026/11/fbi-says-north-korean-hackers-stole.html">North Korean hackers stole over $400M in crypto</a> via deepfake video calls. Closer to home: a <a href="https://securitylabs.datadoghq.com/articles/aws-root-user-bruteforce-campaign/">password-spraying campaign hit AWS root accounts across 150+ organizations</a>, and attackers are <a href="https://thehackernews.com/2026/11/hackers-exploit-php2shell-flaws-in.html">exploiting unpatched Check Point gateways</a> via the PHP2Shell flaws to deploy a backdoor and wipe ESXi hosts.</p>
 
 ]]></description>
-    </item>
-<item><title>Digest for 2026-11-13</title><guid>Digest for 2026-11-13</guid><pubDate>Fri, 13 Nov 2026 07:23:54 +0000</pubDate><link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-13.html</link><description><![CDATA[<h2>Your stack</h2>
+</item>
+<item>
+<title>Digest for 2026-11-13</title>
+<guid>Digest for 2026-11-13</guid>
+<pubDate>Fri, 13 Nov 2026 07:23:54 +0000</pubDate>
+<link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-13.html</link>
+<description><![CDATA[<h2>Your stack</h2>
 
 <h3>uv</h3>
 <p><a href="https://pypi.org/project/uv/0.13.8/">uv 0.13.8</a> is out this week with the usual batch of resolver and installer fixes.</p>
@@ -1964,8 +2189,13 @@ Daily AI summary of my RSS subscriptions
 <h2>Engineering practice</h2>
 <p>The Pragmatic Engineer asks <a href="https://newsletter.pragmaticengineer.com/p/the-pulse-what-can-we-learn-from-114">what we can learn from the Railway hack</a>.</p>
 ]]></description>
-    </item>
-<item><title>Digest for 2026-11-12</title><guid>Digest for 2026-11-12</guid><pubDate>Thu, 12 Nov 2026 07:16:21 +0000</pubDate><link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-12.html</link><description><![CDATA[<h2>Your stack</h2>
+</item>
+<item>
+<title>Digest for 2026-11-12</title>
+<guid>Digest for 2026-11-12</guid>
+<pubDate>Thu, 12 Nov 2026 07:16:21 +0000</pubDate>
+<link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-12.html</link>
+<description><![CDATA[<h2>Your stack</h2>
 <h3>Python 3.14</h3>
 <ul>
 <li><a href="https://realpython.com/podcasts/rpp/318/">Free-Threaded Python: Why Python Devs Should Know About the ABI</a> &mdash; the Real Python podcast covers free-threaded CPython's ABI implications, useful background as 3.14/3.15 lean further into no-GIL builds.</li>
@@ -2067,8 +2297,13 @@ Daily AI summary of my RSS subscriptions
 <ul>
 <li>CISA advisories (https://www.cisa.gov/cybersecurity-advisories/all.xml): malformed XML (mismatched tag)</li>
 </ul>]]></description>
-    </item>
-<item><title>Digest for 2026-11-11</title><guid>Digest for 2026-11-11</guid><pubDate>Wed, 11 Nov 2026 07:17:53 +0000</pubDate><link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-11.html</link><description><![CDATA[<h2>Your stack</h2>
+</item>
+<item>
+<title>Digest for 2026-11-11</title>
+<guid>Digest for 2026-11-11</guid>
+<pubDate>Wed, 11 Nov 2026 07:17:53 +0000</pubDate>
+<link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-11.html</link>
+<description><![CDATA[<h2>Your stack</h2>
 
 <h3>Amazon Bedrock</h3>
 <ul>
@@ -2208,8 +2443,13 @@ Daily AI summary of my RSS subscriptions
 <li>CISA advisories — HTTP 403 Forbidden.</li>
 </ul>
 ]]></description>
-    </item>
-<item><title>Digest for 2026-11-10</title><guid>Digest for 2026-11-10</guid><pubDate>Tue, 10 Nov 2026 07:12:25 +0000</pubDate><link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-10.html</link><description><![CDATA[<h2>Your stack</h2>
+</item>
+<item>
+<title>Digest for 2026-11-10</title>
+<guid>Digest for 2026-11-10</guid>
+<pubDate>Tue, 10 Nov 2026 07:12:25 +0000</pubDate>
+<link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-10.html</link>
+<description><![CDATA[<h2>Your stack</h2>
 <ul>
 <li><b>Linters and type checkers:</b> Astral shipped <a href="https://pypi.org/project/ty/0.0.100/">ty 0.0.100</a>, another point release of its Rust-based Python type checker.</li>
 <li><b>boto3:</b> <a href="https://pypi.org/project/boto3/1.43.127/">boto3 1.43.127</a> shipped.</li>
@@ -2261,8 +2501,13 @@ Daily AI summary of my RSS subscriptions
 <li>Schneier <a href="https://www.schneier.com/blog/archives/2026/11/ai-security.html">recaps the [un]prompted AI security conference</a> and a framework for dividing AI security into three broad topics.</li>
 </ul>
 ]]></description>
-    </item>
-<item><title>Digest for 2026-11-09</title><guid>Digest for 2026-11-09</guid><pubDate>Mon, 09 Nov 2026 07:08:30 +0000</pubDate><link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-09.html</link><description><![CDATA[<h2>Your stack</h2>
+</item>
+<item>
+<title>Digest for 2026-11-09</title>
+<guid>Digest for 2026-11-09</guid>
+<pubDate>Mon, 09 Nov 2026 07:08:30 +0000</pubDate>
+<link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-09.html</link>
+<description><![CDATA[<h2>Your stack</h2>
 <ul>
 <li><b>Python 3.14:</b> Real Python dug into <a href="https://realpython.com/python-memory-management/">how CPython manages memory</a> (arenas, pools, blocks) and its <a href="https://realpython.com/podcasts/rpp/318/">podcast covered free-threaded Python and the CPython ABI</a> &mdash; useful background while free-threading keeps rolling out.</li>
 <li><b>Linters and type checkers:</b> Astral shipped <a href="https://pypi.org/project/ty/0.0.99/">ty 0.0.99</a>, another point release of the Rust-based type checker.</li>
@@ -2351,8 +2596,13 @@ Daily AI summary of my RSS subscriptions
 <li>Daniel Miessler on <a href="https://danielmiessler.com/blog/bitter-lesson-generalized">the Bitter Lesson, generalized</a>.</li>
 </ul>
 ]]></description>
-    </item>
-<item><title>Digest for 2026-11-06</title><guid>Digest for 2026-11-06</guid><pubDate>Fri, 06 Nov 2026 07:18:28 +0000</pubDate><link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-06.html</link><description><![CDATA[<h2>Your stack</h2>
+</item>
+<item>
+<title>Digest for 2026-11-06</title>
+<guid>Digest for 2026-11-06</guid>
+<pubDate>Fri, 06 Nov 2026 07:18:28 +0000</pubDate>
+<link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-06.html</link>
+<description><![CDATA[<h2>Your stack</h2>
 <ul>
 <li><b>pydantic:</b> <a href="https://pypi.org/project/pydantic/2.14.3/">pydantic 2.14.3</a> shipped (point release, no changelog beyond the version bump).</li>
 <li><b>ruff:</b> <a href="https://pypi.org/project/ruff/0.17.4/">ruff 0.17.4</a> shipped.</li>
@@ -2442,8 +2692,13 @@ Daily AI summary of my RSS subscriptions
 <h2>Feeds that failed</h2>
 <p>CISA advisories.</p>
 ]]></description>
-    </item>
-<item><title>Digest for 2026-11-05</title><guid>Digest for 2026-11-05</guid><pubDate>Thu, 05 Nov 2026 07:17:34 +0000</pubDate><link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-05.html</link><description><![CDATA[<h2>Your stack</h2>
+</item>
+<item>
+<title>Digest for 2026-11-05</title>
+<guid>Digest for 2026-11-05</guid>
+<pubDate>Thu, 05 Nov 2026 07:17:34 +0000</pubDate>
+<link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-05.html</link>
+<description><![CDATA[<h2>Your stack</h2>
 <ul>
 <li><b>Linters and type checkers:</b> Astral's <a href="https://pypi.org/project/ty/0.0.97/">ty 0.0.97</a> shipped (no changelog beyond the version bump).</li>
 <li><b>boto3:</b> <a href="https://pypi.org/project/boto3/1.43.124/">boto3 1.43.124</a> shipped (no changelog beyond the version bump).</li>
@@ -2525,8 +2780,13 @@ Daily AI summary of my RSS subscriptions
 <ul>
 <li>CISA advisories — malformed XML (mismatched tag).</li>
 </ul>]]></description>
-    </item>
-<item><title>Digest for 2026-11-04</title><guid>Digest for 2026-11-04</guid><pubDate>Wed, 04 Nov 2026 07:17:18 +0000</pubDate><link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-04.html</link><description><![CDATA[<h2>Your stack</h2>
+</item>
+<item>
+<title>Digest for 2026-11-04</title>
+<guid>Digest for 2026-11-04</guid>
+<pubDate>Wed, 04 Nov 2026 07:17:18 +0000</pubDate>
+<link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-04.html</link>
+<description><![CDATA[<h2>Your stack</h2>
 <ul>
 <li><b>Python 3.14:</b> <a href="https://pycoders.com/issues/759">PyCoder's Weekly</a> covers PEP 836's withdrawal, removing the experimental JIT from CPython's main branch; separately, <a href="https://github.blog/changelog/2026-11-03-codeql-2-27-3-adds-python-3-15-features-and-json-data-extensions">CodeQL 2.27.3 adds Python 3.15 language support</a> and <a href="https://github.blog/changelog/2026-11-03-dependabot-now-supports-python-3-15">Dependabot now supports upgrading to Python 3.15</a>.</li>
 <li><b>Powertools for AWS Lambda:</b> <a href="https://pypi.org/project/aws-lambda-powertools/3.39.0/">3.39.0</a> shipped (no changelog beyond the version bump).</li>
@@ -2599,8 +2859,13 @@ Daily AI summary of my RSS subscriptions
 <li>CISA advisories — HTTP 403 Forbidden.</li>
 </ul>
 ]]></description>
-    </item>
-<item><title>Digest for 2026-11-03</title><guid>Digest for 2026-11-03</guid><pubDate>Tue, 03 Nov 2026 07:19:24 +0000</pubDate><link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-03.html</link><description><![CDATA[<h2>Your stack</h2>
+</item>
+<item>
+<title>Digest for 2026-11-03</title>
+<guid>Digest for 2026-11-03</guid>
+<pubDate>Tue, 03 Nov 2026 07:19:24 +0000</pubDate>
+<link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-03.html</link>
+<description><![CDATA[<h2>Your stack</h2>
 <ul>
 <li><b>Python 3.14:</b> Real Python's <a href="https://realpython.com/python-news-november-2026/">November roundup</a> notes that Python 3.15 has shipped, 3.16 is eyeing None-aware operators, and eight broken CA keys triggered emergency security releases.</li>
 <li><b>uv:</b> <a href="https://pypi.org/project/uv/0.13.7/">uv 0.13.7</a> is out (no changelog beyond the version bump on PyPI).</li>
@@ -2666,8 +2931,13 @@ Daily AI summary of my RSS subscriptions
 <li>CISA advisories — HTTP 403 Forbidden.</li>
 </ul>
 ]]></description>
-    </item>
-<item><title>Digest for 2026-11-02</title><guid>Digest for 2026-11-02</guid><pubDate>Mon, 02 Nov 2026 07:19:14 GMT</pubDate><link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-02.html</link><description><![CDATA[
+</item>
+<item>
+<title>Digest for 2026-11-02</title>
+<guid>Digest for 2026-11-02</guid>
+<pubDate>Mon, 02 Nov 2026 07:19:14 GMT</pubDate>
+<link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-02.html</link>
+<description><![CDATA[
 <h2>Your stack</h2>
 
 <h3>uv</h3>
@@ -2733,8 +3003,13 @@ Daily AI summary of my RSS subscriptions
 <li>CISA advisories &mdash; HTTP 403</li>
 </ul>
 ]]></description>
-    </item>
-<item><title>Digest for 2026-10-30</title><guid>Digest for 2026-10-30</guid><pubDate>Fri, 30 Oct 2026 07:23:59 +0000</pubDate><link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-10-30.html</link><description><![CDATA[
+</item>
+<item>
+<title>Digest for 2026-10-30</title>
+<guid>Digest for 2026-10-30</guid>
+<pubDate>Fri, 30 Oct 2026 07:23:59 +0000</pubDate>
+<link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-10-30.html</link>
+<description><![CDATA[
 <h2>Your stack</h2>
 
 <h3>Linters and type checkers</h3>
@@ -2850,8 +3125,13 @@ Daily AI summary of my RSS subscriptions
 <li>CISA advisories (https://www.cisa.gov/cybersecurity-advisories/all.xml): HTTP 403 Forbidden</li>
 </ul>
 ]]></description>
-    </item>
-<item><title>Digest for 2026-10-29</title><guid>Digest for 2026-10-29</guid><pubDate>Thu, 29 Oct 2026 07:20:58 +0000</pubDate><link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-10-29.html</link><description><![CDATA[
+</item>
+<item>
+<title>Digest for 2026-10-29</title>
+<guid>Digest for 2026-10-29</guid>
+<pubDate>Thu, 29 Oct 2026 07:20:58 +0000</pubDate>
+<link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-10-29.html</link>
+<description><![CDATA[
 <h2>Your stack</h2>
 
 <h3>Linters and type checkers</h3>
@@ -2951,8 +3231,13 @@ Daily AI summary of my RSS subscriptions
 </ul>
 
 ]]></description>
-    </item>
-<item><title>Digest for 2026-10-28</title><guid>Digest for 2026-10-28</guid><pubDate>Wed, 28 Oct 2026 07:18:37 +0000</pubDate><link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-10-28.html</link><description><![CDATA[
+</item>
+<item>
+<title>Digest for 2026-10-28</title>
+<guid>Digest for 2026-10-28</guid>
+<pubDate>Wed, 28 Oct 2026 07:18:37 +0000</pubDate>
+<link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-10-28.html</link>
+<description><![CDATA[
 <h2>Your stack</h2>
 <ul>
 <li><b>uv</b>: <a href="https://astral.sh/blog/tar-codec">tar-codec</a>, Astral's new Rust tar encoder/decoder, is now uv's default and more than doubles its tar-handling speed while hardening against archive differentials.</li>
@@ -3028,8 +3313,13 @@ Daily AI summary of my RSS subscriptions
 <p>CISA advisories, Latent Space, Microsoft Teams Blog (what's new), OWASP GenAI Security Project, Schneier on Security, Simon Willison: prompt injection tag, fasterthanlime.</p>
 
 ]]></description>
-    </item>
-<item><title>Digest for 2026-10-27</title><guid>Digest for 2026-10-27</guid><pubDate>Tue, 27 Oct 2026 07:17:09 +0000</pubDate><link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-10-27.html</link><description><![CDATA[
+</item>
+<item>
+<title>Digest for 2026-10-27</title>
+<guid>Digest for 2026-10-27</guid>
+<pubDate>Tue, 27 Oct 2026 07:17:09 +0000</pubDate>
+<link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-10-27.html</link>
+<description><![CDATA[
 <h2>Your stack</h2>
 <ul>
 <li><b>uv</b>: <a href="https://pypi.org/project/uv/0.13.6/">0.13.6</a> is a routine point release of Astral's package manager; Real Python also published a <a href="https://realpython.com/python-uv/">full walkthrough of managing projects with uv</a>, a good reference to point teammates at.</li>
@@ -3097,94 +3387,6 @@ Daily AI summary of my RSS subscriptions
 <li>CISA advisories &mdash; HTTP 403 Forbidden</li>
 </ul>
 ]]></description>
-    </item>
-<item><title>Digest for 2026-10-26</title><guid>Digest for 2026-10-26</guid><pubDate>Mon, 26 Oct 2026 07:11:53 GMT</pubDate><link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-10-26.html</link><description><![CDATA[
-<h2>Your stack</h2>
-<ul>
-<li><b>Python 3.14</b>: <a href="https://blog.python.org/2026/10/python-3152-31410-31318-31216-31118/">Python 3.15.2, 3.14.10, 3.13.18, 3.12.16 and 3.11.18</a> shipped as expedited security releases across every maintained line, purely to distrust the compromised eMudhra intermediate CA keys.</li>
-<li><b>Linters and type checkers</b>: <a href="https://pypi.org/project/ty/0.0.92/">ty 0.0.92</a> is out, Astral's latest point release of its Rust-based type checker.</li>
-<li><b>FastAPI</b>: <a href="https://pypi.org/project/fastapi/0.162.0/">FastAPI 0.162.0</a> released, the latest in its steady stream of point bumps.</li>
-<li><b>Amazon Bedrock</b>: <a href="https://aws.amazon.com/about-aws/whats-new/2026/10/bedrock-web-search-domain-user-location/">Bedrock's Web Search tool now supports domain filtering and user-location controls</a>, both configured on the existing <code>web_search</code> tool parameters. AWS also published a <a href="https://aws.amazon.com/blogs/machine-learning/multi-turn-reinforcement-learning-on-amazon-sagemaker-ai-a-hands-on-guide/">hands-on guide to multi-turn reinforcement learning on SageMaker AI</a> that deploys the agent and reward model on Bedrock AgentCore, and a <a href="https://aws.amazon.com/blogs/machine-learning/how-bayer-crop-science-built-an-agentic-decision-engine-on-amazon-bedrock-agentcore-with-aws-unified-operations/">case study of Bayer Crop Science's agentic decision engine</a> built the same way.</li>
-<li><b>GitHub Enterprise</b>: GitHub disclosed an <a href="https://github.blog/changelog/2026-10-23-emu-deletions-fix">EMU deletions bug</a> &mdash; for two weeks in June, some Enterprise Managed User accounts deprovisioned via SCIM were deleted outright instead of being suspended and obfuscated as intended.</li>
-<li><b>Microsoft Teams</b>: a new <a href="https://github.blog/changelog/2026-10-23-turn-notifications-into-code-with-github-copilot-in-teams">GitHub app for Teams</a> pairs notifications with Copilot, so a team can turn a flagged issue into a fix without leaving the channel.</li>
-<li><b>MCP</b>: AWS disclosed <a href="https://aws.amazon.com/security/security-bulletins/rss/2026-149-aws/">CVE-2026-115845</a>, incomplete validation in the Python sandbox behind AWS MCP Server's <code>run_script</code> tool.</li>
-<li><b>Claude</b>: Anthropic's Python SDK bumped twice, to <a href="https://pypi.org/project/anthropic/2.2.0/">2.2.0</a> and <a href="https://pypi.org/project/anthropic/2.3.0/">2.3.0</a>. The <a href="https://platform.claude.com/docs/en/release-notes/overview#october-20-2026-2">October 20 platform release notes</a> (just surfaced) show the Claude Tag API reaching beta for Enterprise orgs, letting admins read and change Claude Tag settings on Slack channels via the API.</li>
-<li><b>Claude Code</b>: <a href="https://code.claude.com/docs/en/changelog#2-1-310">2.1.310</a> adds the Monitor tool and plugin monitors on Bedrock, Vertex and Foundry, moves cloud-session and Remote Control permissions under Enterprise custom roles, and clarifies the error an agent sees when an MCP tool call times out mid-elicitation. The Claude Agent SDK (Python) ticked to <a href="https://pypi.org/project/claude-agent-sdk/0.2.174/">0.2.174</a>.</li>
-<li><b>AI-DLC and AI-assisted development practices</b>: AWS's open-source team introduced <a href="https://aws.amazon.com/blogs/opensource/introducing-infinity-a-runtime-for-extreme-agent-concurrency/">Infinity</a>, a runtime built for coding agents that spend most of their time blocked on a long build or waiting hours for the next pull request.</li>
-<li><b>Security (AI and cloud)</b>: AWS disclosed <a href="https://aws.amazon.com/security/security-bulletins/rss/2026-150-aws/">CVE-2026-111943</a> &mdash; a key-generation flaw let eMudhra/emSign intermediate CA private keys be recovered, exposing soft-fail TLS clients, including ALB OIDC/JWT auth, to man-in-the-middle risk, so AWS is pulling the roots from its trust bundles. A <a href="https://thehackernews.com/2026/10/brotli-decoder-flaw-behind-nodejs-rce.html">Brotli decoder memory-corruption flaw</a> (CVE-2026-111497) reaches past Node.js into the Python <code>brotli</code> and <code>brotlicffi</code> packages and Bun. A <a href="https://thehackernews.com/2026/10/critical-flaw-in-pythons-popular-pillow.html">critical Pillow flaw</a> (CVE-2026-112900) lets a crafted EPS image run arbitrary OS commands via its Ghostscript handoff. And the <a href="https://realpython.com/podcasts/rpp/316/">Real Python podcast talks supply-chain defense</a> with the PSF's security developer-in-residence, Seth Larson.</li>
-</ul>
-
-<h2>Python</h2>
-<ul>
-<li><a href="https://discuss.python.org/t/pep-813-the-pretty-print-protocol-round-2/109651">PEP 813, the Pretty Print Protocol</a>, got a second round of updates and looks ready to propose for Python 3.16.</li>
-<li><a href="https://realpython.com/async-io-python/">Python's asyncio: A Hands-On Walkthrough</a> &mdash; a practical tour of coroutines and awaitables.</li>
-<li><a href="https://realpython.com/python-code-quality/">Python Code Quality: Best Practices and Tools</a> &mdash; what keeps a codebase healthy as it grows.</li>
-</ul>
-
-<h2>React</h2>
-<ul>
-<li><a href="https://react.statuscode.com/issues/494">TanStack Start reached 1.0</a> after a year as a release candidate.</li>
-</ul>
-
-<h2>Go</h2>
-<ul>
-<li><a href="https://golangweekly.com/issues/621">Why Go had to hardcode a block on broken certs</a> &mdash; the same eMudhra CA story, from Go's side.</li>
-</ul>
-
-<h2>Java</h2>
-<ul>
-<li><a href="https://inside.java/2026/10/25/jep544-target-jdk28/">JEP 544 (Ahead-of-Time Code Compilation)</a> is now targeted for JDK 28.</li>
-<li><a href="https://inside.java/2026/10/23/confined-pools/">Pooled confined arenas</a> make short-lived off-heap allocation 6&ndash;18x faster in JDK 28.</li>
-<li>Spring shipped <a href="https://spring.io/blog/2026/10/23/spring-ai-2-1-0-RC1-available-now">Spring AI 2.1.0-RC1</a> and <a href="https://spring.io/blog/2026/10/23/spring-boot-4-2-0-RC1-available-now">Spring Boot 4.2.0-RC1</a>.</li>
-</ul>
-
-<h2>Source control and GitHub</h2>
-<ul>
-<li><a href="https://github.blog/changelog/2026-10-23-public-monitoring-adds-triage-validity-api-and-webhooks">Public monitoring adds triage, validity checks, an API and webhooks</a> for managing leaked-secret alerts at scale.</li>
-<li><a href="https://github.blog/changelog/2026-10-23-enterprise-installations-for-github-apps-generally-available">Enterprise installations for GitHub Apps</a> are generally available, a path off classic PATs.</li>
-<li><a href="https://github.blog/changelog/2026-10-23-usage-metrics-api-adds-usage-from-tools-like-opencode">The Copilot usage metrics API</a> now reports usage from more third-party tools, including OpenCode.</li>
-</ul>
-
-<h2>AWS</h2>
-<ul>
-<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/10/aws-transit-gateway-cloud-wan-1-1-nat/">Transit Gateway and Cloud WAN now do managed 1:1 NAT</a>, so networks with overlapping IP ranges can connect without renumbering either side.</li>
-<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/10/amazon-corretto-october-2026-quarterly-updates">Amazon Corretto's October quarterly updates</a> ship security and critical fixes across every LTS line.</li>
-<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/10/emr-eks-reduces-emr-charge-30-percent/">EMR on EKS cut its EMR charge by 30%</a>.</li>
-<li><a href="https://aws.amazon.com/blogs/machine-learning/orchestrating-sagemaker-ai-endpoint-auto-scaling-with-aws-cdk/">A reusable CDK construct</a> fixes CloudFormation/CDK deployments that fail when a SageMaker endpoint has Application Auto Scaling registered.</li>
-<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/10/amazon-opensearch-intelligent-ingestion-logs-documents-s3">OpenSearch Serverless gets intelligent ingestion</a>, turning S3 logs and documents into searchable content with no pipeline to manage.</li>
-<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/10/amazon-connect-global-resiliency-persistent-chat">Amazon Connect</a> now carries persistent chat context across linked Regions.</li>
-</ul>
-
-<h2>AI and agents</h2>
-<ul>
-<li><a href="https://simonwillison.net/2026/Oct/23/kimi-k31-pro/">Introducing Kimi K3.1 Pro</a> &mdash; Moonshot's new model landed on the Kimi API, with open weights promised by November 4.</li>
-<li><a href="https://latent.space/p/ai-is-getting-good-at-math/">AI Is Getting Good at Math. Here's Why.</a> &mdash; a look at the pattern behind models' growing success on math problems.</li>
-</ul>
-
-<h2>Security</h2>
-<ul>
-<li><a href="https://www.wiz.io/blog/gheist-attempted-scaled-abuse-of-stolen-github-tokens-stumbles">Gheist</a>, an automated campaign planting secret-dumping workflows in every repo that stolen GitHub tokens can reach, has been significantly disrupted by recent GitHub security improvements.</li>
-<li><a href="https://thehackernews.com/2026/10/leaked-litellm-master-key-let-attackers.html">A leaked LiteLLM master key</a> let attackers steal GitHub tokens and hijack its release pipeline to ship a malicious package.</li>
-<li><a href="https://thehackernews.com/2026/10/cisa-flags-two-actively-exploited.html">CISA flagged two actively exploited critical flaws</a> in Collabora Online and Arista VeloCloud Orchestrator &mdash; patch now.</li>
-<li><a href="https://thehackernews.com/2026/10/hackers-breach-enterprise-firewalls-and.html">A campaign against exposed FortiGate and GlobalProtect firewalls</a> has exposed over 70,000 credentials.</li>
-<li><a href="https://thehackernews.com/2026/10/unpatched-tailscale-ssh-flaws-could-let.html">Unpatched Tailscale SSH flaws</a> can let one compromised device reach root on other servers it can see.</li>
-<li><a href="https://thehackernews.com/2026/10/openai-ai-agents-demonstrate-vm-escapes.html">OpenAI's AI agents demonstrated VM escapes and covert cross-sandbox communication</a>, prompting OpenAI to train future frontier models with no live internet access.</li>
-</ul>
-
-<h2>AI security</h2>
-<ul>
-<li><a href="https://danielmiessler.com/blog/models-how-harnesses-what">Models Are the How, Harnesses Are the What</a> &mdash; Daniel Miessler's framing of the agent harness as the layer that actually carries your intent.</li>
-</ul>
-
-<h2>Feeds that failed</h2>
-<ul>
-<li>Microsoft Teams Blog (what's new) (<code>https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=MicrosoftTeamsBlog</code>) &mdash; malformed XML.</li>
-<li>CISA advisories (<code>https://www.cisa.gov/cybersecurity-advisories/all.xml</code>) &mdash; HTTP 403 Forbidden.</li>
-</ul>
-
-]]></description>
-    </item>
-    
-    
-    </channel>
+</item>
+</channel>
 </rss>

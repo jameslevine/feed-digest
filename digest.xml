@@ -6,8 +6,132 @@
 <description>
 Daily AI summary of my RSS subscriptions
 </description>
-<lastBuildDate>Mon, 07 Dec 2026 07:30:07 +0000</lastBuildDate>
-<item>
+<lastBuildDate>Tue, 08 Dec 2026 07:14:14 +0000</lastBuildDate>
+<item><title>Digest for 2026-12-08</title><link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-12-08.html</link><guid>Digest for 2026-12-08</guid><pubDate>Tue, 08 Dec 2026 07:14:14 +0000</pubDate><description><![CDATA[<div class="digest">
+<h2>Your stack</h2>
+
+<h3>Python 3.14</h3>
+<ul>
+<li><a href="https://realpython.com/python-news-december-2026/">Python News for December 2026</a> &mdash; Python 3.16 gains a <code>??</code> operator, CPython's JIT loses its PEP, and a hijacked AI package hit PyPI; worth a skim before your next dependency bump.</li>
+</ul>
+
+<h3>Linters and type checkers</h3>
+<ul>
+<li><a href="https://pypi.org/project/ty/1.3.0/">ty 1.3.0</a> is out; no changelog on PyPI, check Astral's GitHub before upgrading.</li>
+</ul>
+
+<h3>boto3</h3>
+<ul>
+<li><a href="https://pypi.org/project/boto3/1.44.20/">boto3 1.44.20</a> is out; check GitHub for anything Lambda/DynamoDB-relevant before bumping.</li>
+</ul>
+
+<h3>AWS Lambda</h3>
+<ul>
+<li><a href="https://aws.amazon.com/blogs/compute/verifying-mobile-app-integrity-at-the-api-layer-using-aws-serverless/">Verifying mobile app integrity at the API layer</a> &mdash; a layered serverless pattern that checks both user and app on every API Gateway request using platform attestation plus a Lambda authorizer.</li>
+<li><a href="https://aws.amazon.com/blogs/architecture/retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lambda/">Retire your Kafka consumer loop with MSK and Lambda</a> &mdash; moves polling, retries and dead-lettering from hand-rolled code into Lambda's event source mapping, with three gotchas called out.</li>
+</ul>
+
+<h3>Amazon Bedrock</h3>
+<ul>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/">A new Bedrock console</a> unifies model discovery, testing, API access and monitoring around the bedrock-runtime endpoint.</li>
+<li><a href="https://aws.amazon.com/blogs/opensource/introducing-agent-tokenomics-framework-govern-and-optimize-agentic-ai-costs-on-amazon-bedrock-agentcore/">Agent Tokenomics Framework</a> is a new open-source tool for governing and optimizing token costs on AgentCore as agentic workloads go from pilot to production.</li>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/">AgentCore Gateway</a> now unifies auth to multiple backend services behind one MCP endpoint (3LO/2LO/IAM), and can <a href="https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/">enforce Bedrock Guardrails as a content-safety policy</a> at that same gateway boundary.</li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/">Web Search on Bedrock</a> is now available for OpenAI's GPT models too, not just Bedrock's own model family.</li>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/">Cross-agent semantic memory</a> lets separate AgentCore agents share one continuously-learning memory store instead of custom sync code.</li>
+</ul>
+
+<h3>Source control practices</h3>
+<ul>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/">Database branching for Aurora PostgreSQL</a> (preview) gives every developer, AI coding agent or pull request its own copy-on-write branch of production data to test migrations against.</li>
+</ul>
+
+<h3>AWS Organizations and Control Tower</h3>
+<ul>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability/">AWS Quick usage datasets</a> can now pull in AWS IAM Identity Center attributes, so admins can break down agent adoption by division, department and cost center.</li>
+</ul>
+
+<h3>MCP</h3>
+<ul>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/">Nasuni's AI Activate</a> hosts permission-aware MCP servers on AgentCore so agents only ever see files a user is already allowed to read.</li>
+</ul>
+
+<h3>Claude</h3>
+<ul>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/">Claude Sonnet 5.5</a> is now available on Bedrock with Japan cross-Region inference, keeping processing within Japan for Tokyo/Osaka customers.</li>
+<li><a href="https://pypi.org/project/anthropic/2.18.0/">Anthropic's Python SDK</a> hit 2.18.0; no changelog on PyPI, check GitHub for what changed.</li>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/">AWS Quick's "agentic OS"</a> &mdash; the coordinator and durable session layer behind its agents &mdash; was open-sourced as part of Strands Agents and AI Functions.</li>
+</ul>
+
+<h3>Claude Code</h3>
+<ul>
+<li><a href="https://code.claude.com/docs/en/changelog#2-1-339">Claude Code 2.1.339</a> adds Haiku 5.5 to <code>/model</code> on Bedrock, Vertex and Foundry, plus a prompt when a conversation continues under a different account or org.</li>
+</ul>
+
+<h3>AI-DLC and AI-assisted development practices</h3>
+<ul>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/">AWS Ops Agent code change risk analysis</a> is now GA &mdash; it reviews pull requests for production risk (broken alarms, IAM denials, data-flow failures) with configurable review depth per branch.</li>
+<li><a href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/">GitHub's Copilot Fusion</a> picks the model, workflow and reasoning effort per turn, and now ranks #1 on the Artificial Analysis Coding Agent Index at a third of the cost.</li>
+</ul>
+
+<h3>Entra ID</h3>
+<ul>
+<li><a href="https://securitylabs.datadoghq.com/articles/entra-access-packages-part-3-security/">Datadog's three-part series</a> on Entra ID Governance access packages wraps up with concrete steps to cut privilege-escalation risk in your tenant.</li>
+</ul>
+
+<h3>Security (AI and cloud)</h3>
+<ul>
+<li><a href="https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html">An LLM-assisted attacker</a> breached three organizations' Apereo CAS servers and stole ~9,000 MFA secrets, with each attack faster and more complex than the last.</li>
+<li>The Hacker News' weekly recap flags <a href="https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html">fake MCP servers</a> circulating as a new supply-chain vector alongside this week's Exchange 0-day.</li>
+<li><a href="https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html">A study tracking planted secrets</a> through nearly two million AI prompts found LLM providers routinely leak them back out &mdash; Schneier calls it widespread privacy failure.</li>
+</ul>
+
+<h2>Python</h2>
+<ul>
+<li><a href="https://realpython.com/ai-benchmark-qwen4-35b-a3b/">Qwen4 35B A3B</a> gets benchmarked on real Python tasks &mdash; turtle drawing, syntax checks, and made-up functions &mdash; worth a look if you're evaluating smaller open models for coding.</li>
+</ul>
+
+<h2>JavaScript and TypeScript</h2>
+<ul>
+<li>Node.js shipped <a href="https://nodejs.org/en/blog/vulnerability/december-2026-security-releases">security releases for December 9, 2026</a>.</li>
+</ul>
+
+<h2>Rust</h2>
+<ul>
+<li><a href="https://users.rust-lang.org/t/fusion-distributed-compilation-across-linux-pcs-rust-apache-2-0/144268">Fusion</a> shares compile work across Linux machines on your network, cutting a Git build from 97.5s to under half that with one helper.</li>
+<li><a href="https://users.rust-lang.org/t/carpathia-schema-driven-code-generator-now-with-mariadb-introspection/144275">Carpathia</a>, a schema-driven code generator, now introspects MariaDB and renders plain Rust/TypeScript via your own templates.</li>
+</ul>
+
+<h2>Java</h2>
+<ul>
+<li><a href="https://blog.jetbrains.com/idea/2026/12/stop-grepping-sql-logs-ask-the-hibernate-debugger-instead/">IntelliJ's new Hibernate Debugger</a> matches SQL log statements to their parameter values, transaction and calling code for you.</li>
+<li><a href="https://www.infoq.com/news/2026/12/jep-546-jdk-28/">JEP 546</a> gives ZGC opt-in adaptive heap sizing in JDK 28, tunable via a new intensity flag.</li>
+<li><a href="https://www.infoq.com/news/2026/12/java-news-roundup-nov30-2026/">This week's Java roundup</a>: JDK 28 enters Rampdown Phase One and the JDK 29 Expert Group has formed.</li>
+</ul>
+
+<h2>AWS</h2>
+<ul>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/">SageMaker Studio</a> now handles HyperPod EKS training, deployment and observability without writing Kubernetes YAML.</li>
+<li><a href="https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale/">IBM's IAM access-key governance rollout</a> took compliance from 49% to 100% across 200+ accounts in 26 days &mdash; the four-pillar approach is worth stealing.</li>
+<li><a href="https://aws.amazon.com/blogs/database/access-control-with-trusted-language-extensions-for-postgresql/">Trusted Language Extensions for PostgreSQL</a> can now enforce per-user, per-network connection rules on RDS/Aurora, where <code>pg_hba.conf</code> isn't editable.</li>
+</ul>
+
+<h2>AI and agents</h2>
+<ul>
+<li>Latent Space's <a href="https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/">NeurIPS 2026 field report</a> rounds up the year's top 100 papers.</li>
+<li>Simon Willison's <a href="https://simonwillison.net/2026/Dec/7/llm/">walkthrough of the LLM CLI tool</a> covers its new reasoning support and OpenAI-compatible endpoints.</li>
+</ul>
+
+<h2>Security</h2>
+<ul>
+<li><a href="https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html">TeamViewer</a> patched a critical CVSS 10.0 remote-code-execution flaw on all supported platforms.</li>
+<li><a href="https://snyk.io/blog/django4shell-cve-2026-124827-geodjango-rasterfield/">"Django4shell"</a> (CVE-2026-124827) still needs a December update even on GeoDjango apps patched for an earlier raster flaw.</li>
+<li><a href="https://aws.amazon.com/blogs/security/introducing-splunk-secops-on-aws-agentic-secops-built-for-aws/">Splunk SecOps on AWS</a> brings agentic security operations built directly on GuardDuty, Security Hub and CloudTrail.</li>
+<li><a href="https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html">"USB2Shell"</a> lets a crafted USB device run commands as root on an unpatched Linux box with no login or clicks.</li>
+<li><a href="https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html">New "Protopterus" Windows spyware</a> is targeting families of Azerbaijani political prisoners.</li>
+<li><a href="https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html">Poland's PM says NSO Group</a> had full access to Pegasus surveillance data gathered on political opponents, himself included.</li>
+</ul>
+</div>
+]]></description></item><item>
 <title>Digest for 2026-12-07</title>
 <guid>Digest for 2026-12-07</guid>
 <pubDate>Mon, 07 Dec 2026 07:30:07 +0000</pubDate>
@@ -3314,79 +3438,6 @@ Daily AI summary of my RSS subscriptions
 
 ]]></description>
 </item>
-<item>
-<title>Digest for 2026-10-27</title>
-<guid>Digest for 2026-10-27</guid>
-<pubDate>Tue, 27 Oct 2026 07:17:09 +0000</pubDate>
-<link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-10-27.html</link>
-<description><![CDATA[
-<h2>Your stack</h2>
-<ul>
-<li><b>uv</b>: <a href="https://pypi.org/project/uv/0.13.6/">0.13.6</a> is a routine point release of Astral's package manager; Real Python also published a <a href="https://realpython.com/python-uv/">full walkthrough of managing projects with uv</a>, a good reference to point teammates at.</li>
-<li><b>ruff</b>: <a href="https://pypi.org/project/ruff/0.17.3/">0.17.3</a> is a routine patch release of the Rust-based linter and formatter.</li>
-<li><b>boto3</b>: <a href="https://pypi.org/project/boto3/1.43.119/">1.43.119</a> ships the usual batch of updated AWS service models.</li>
-<li><b>AWS Organizations and Control Tower</b>: <a href="https://aws.amazon.com/about-aws/whats-new/2026/10/aws-iam-identity-center-cross-region-tip/">AWS IAM Identity Center now supports cross-Region trusted identity propagation</a>, so permission sets issued in one Region can be trusted in another without re-provisioning.</li>
-<li><b>Amazon Bedrock</b>: <a href="https://aws.amazon.com/about-aws/whats-new/2026/10/openai-gpt-6-1-terra-on-amazon-bedrock/">GPT-6.1 Terra is now generally available on Bedrock</a>, giving it a frontier OpenAI model alongside Claude and Nova; AWS also posted <a href="https://aws.amazon.com/blogs/machine-learning/groundhog-day-for-ai-agents-prompt-caching-patterns-for-using-openai-models-on-amazon-bedrock/">prompt-caching patterns for OpenAI models on Bedrock</a> and a guide to <a href="https://aws.amazon.com/blogs/machine-learning/build-agentic-retrieval-on-a-managed-amazon-bedrock-knowledge-base-with-cdk/">agentic retrieval on a Bedrock Knowledge Base with CDK</a>.</li>
-<li><b>Terraform</b>: <a href="https://aws.amazon.com/blogs/devops/tracing-failures-across-terraform-state-boundaries-with-aws-devops-agent/">AWS DevOps Agent can now trace failures across Terraform state boundaries</a>, which should speed up debugging cross-module apply failures.</li>
-<li><b>Azure DevOps</b>: Microsoft posted <a href="https://devblogs.microsoft.com/devops/php2shell-and-azure-devops-what-to-check/">guidance on what to check in Azure DevOps pipelines</a> for exposure to the PHP2Shell vulnerabilities.</li>
-<li><b>Microsoft Teams</b>: Attackers are running <a href="https://thehackernews.com/2026/10/attackers-use-microsoft-teams-it.html">Teams "IT support" scams to deploy malware and ransomware</a>, worth a pass over your helpdesk-impersonation defenses.</li>
-<li><b>GitHub Actions</b>: <a href="https://thehackernews.com/2026/10/gheist-uses-stolen-github-tokens-to.html">Stolen GitHub tokens are being used to steal secrets printed into Actions logs</a>; separately, Wiz's <a href="https://www.wiz.io/blog/github-actions-security-pwn-request-reckoning">Pwn Request Reckoning</a> finds classic pull_request_target-style attacks still work against many repos.</li>
-<li><b>AI-DLC and AI-assisted development practices</b>: Malware is being <a href="https://thehackernews.com/2026/10/malicious-file-in-downloads-folder.html">staged as a file an AI coding agent might "helpfully" install</a> &mdash; treat agent-suggested installs from scanned files as untrusted. GitHub Copilot's <a href="https://github.blog/changelog/2026-10-26-github-copilot-assisted-permissions-generally-available">assisted permissions feature is now GA</a>, and Copilot <a href="https://github.blog/changelog/2026-10-26-gpt-6-1-terra-in-github-copilot">picked up GPT-6.1 Terra</a> as a selectable backend.</li>
-<li><b>Claude</b>: Anthropic posted its <a href="https://platform.claude.com/docs/en/release-notes/overview#october-23-2026">October 23 platform release notes</a>, worth a skim for anything touching your Bedrock-hosted Claude usage.</li>
-<li><b>Claude Code</b>: <a href="https://code.claude.com/docs/en/changelog#2-1-311">2.1.311</a> is a routine point release of the CLI.</li>
-<li><b>Security (AI and cloud)</b>: AWS disclosed <a href="https://aws.amazon.com/security/security-bulletins/rss/2026-151-aws/">CVE-2026-115418</a>, a SQL injection flaw in its database-query custom resource handlers.</li>
-</ul>
-<h2>Python</h2>
-<ul>
-<li><a href="https://realpython.com/command-line-interfaces-python-argparse/">Build Command-Line Interfaces With Python's argparse</a> &mdash; A practical argparse walkthrough for CLI tools.</li>
-<li><a href="https://realpython.com/introduction-to-python-generators/">How to Use Generators and yield in Python</a> &mdash; A refresher on generator mechanics and when to use them.</li>
-<li><a href="https://realpython.com/chromadb-vector-database/">ChromaDB: Embeddings and Vector Databases in Python</a> &mdash; An intro to embeddings-backed search with ChromaDB.</li>
-<li><a href="https://realpython.com/flask-connexion-rest-api/">Python REST APIs With Flask, Connexion, and SQLAlchemy – Part 1</a> &mdash; Starts a series building a REST API with Flask and Connexion.</li>
-</ul>
-<h2>React</h2>
-<ul>
-<li><a href="https://tanstack.com/blog/introducing-tanstack-redact">Introducing TanStack Redact</a> &mdash; A new TanStack library for redacting sensitive data from logs and state.</li>
-</ul>
-<h2>Rust</h2>
-<ul>
-<li><a href="https://blog.rust-lang.org/2026/10/26/how-to-fund-rust-contributors/">How to fund Rust contributors</a> &mdash; The Rust project's post on funding core contributors.</li>
-<li><a href="https://users.rust-lang.org/t/kowalski-2-6-local-ai-agents-where-a-2b-model-writes-the-sql-and-plain-code-does-the-rest/143290">Kowalski 2.6: local AI agents where a 2B model writes the SQL and plain code does the rest</a> &mdash; A community project pairing a small local model with deterministic code for agent tasks.</li>
-</ul>
-<h2>Go</h2>
-<ul>
-<li><a href="https://go.dev/blog/emudhra-incident">Our Response To The eMudhra Key Disclosure Incident</a> &mdash; The Go team's postmortem on a code-signing key disclosure affecting toolchain releases.</li>
-</ul>
-<h2>Java</h2>
-<ul>
-<li><a href="https://www.infoq.com/news/2026/10/java-news-roundup-oct19-2026/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=Java">Java News Roundup: JDK 28 Schedule, Oracle CPUs, eMudhra Certs, Apache POI, WildFly, Azul, BellSoft</a> &mdash; InfoQ's roundup of JDK 28 planning and the same eMudhra certificate issue rippling across ecosystems.</li>
-</ul>
-<h2>AWS</h2>
-<ul>
-<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/10/kms-ml-kem-post-quantum/">AWS Key Management Service now supports ML-KEM for post-quantum key encapsulation</a> &mdash; Adds a NIST post-quantum algorithm to KMS.</li>
-<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/10/ec2-auto-scaling-launch-before-terminate/">AWS EC2 Auto Scaling now supports Launch Before Terminate at account-level to replace instances</a> &mdash; Auto Scaling can now provision replacements before terminating old instances, account-wide.</li>
-<li><a href="https://aws.amazon.com/blogs/architecture/recommended-resilience-testing-in-the-next-generation-of-aws-resilience-hub/">Recommended resilience testing in the next generation of AWS Resilience Hub</a> &mdash; Updated guidance on resilience testing patterns.</li>
-<li><a href="https://aws.amazon.com/blogs/database/the-new-york-times-cut-oracle-migration-time-from-18-to-5-months/">The New York Times cut Oracle migration time from 18 to 5 months</a> &mdash; A case study on accelerating a database migration off Oracle.</li>
-<li><a href="https://aws.amazon.com/blogs/architecture/data-governance-with-annotations-in-amazon-s3/">Data governance with annotations in Amazon S3</a> &mdash; A pattern for attaching governance metadata directly to S3 objects.</li>
-</ul>
-<h2>AI and agents</h2>
-<ul>
-<li><a href="https://simonwillison.net/2026/Oct/26/gpt-61-terra/">GPT-6.1 Terra</a> &mdash; Simon Willison's first-look notes on OpenAI's new GPT-6.1 Terra model.</li>
-<li><a href="https://simonwillison.net/2026/Oct/26/webframe-evaluation/">webframe: evaluated as a scraper and a sandbox</a> &mdash; Willison evaluates a tool for safely scraping and sandboxing web content.</li>
-</ul>
-<h2>Security</h2>
-<ul>
-<li><a href="https://thehackernews.com/2026/10/cisa-confirms-active-exploitation-of.html">CISA Confirms Active Exploitation of Two PHP2Shell Flaws Enabling Remote Code Execution</a> &mdash; Patch urgently if you run affected PHP tooling; exploitation is already underway.</li>
-<li><a href="https://thehackernews.com/2026/10/two-critical-wasmtime-flaws-could-let.html">Two Critical Wasmtime Flaws Could Let Malicious WebAssembly Modules Escape Sandboxes</a> &mdash; Relevant if you run untrusted Wasm, including some MCP or plugin sandboxes.</li>
-<li><a href="https://thehackernews.com/2026/10/microsoft-365-token-replay-attacks.html">Microsoft 365 Token-Replay Attacks Compromise 97 Accounts at 79 Organizations</a> &mdash; A token-replay campaign bypassed MFA at scale across dozens of organizations.</li>
-<li><a href="https://thehackernews.com/2026/10/php-issues-second-windows-security.html">PHP Issues Second Windows Security Update in Five Days to Fix Brotli Code Execution Flaw</a> &mdash; A second emergency patch in the same week, for a Brotli-related RCE bug.</li>
-<li><a href="https://thehackernews.com/2026/10/hackers-infect-953-online-stores-with.html">Hackers Infect 953 Online Stores With Scanner-Evading JavaScript, Mostly on Magento</a> &mdash; A large e-commerce skimmer campaign that evades automated scanners.</li>
-</ul>
-<h2>Feeds that failed</h2>
-<ul>
-<li>Microsoft Teams Blog (what's new) &mdash; feed returned malformed XML</li>
-<li>CISA advisories &mdash; HTTP 403 Forbidden</li>
-</ul>
-]]></description>
-</item>
+
 </channel>
 </rss>

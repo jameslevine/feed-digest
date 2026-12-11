@@ -1,0 +1,150 @@
+<div class="digest">
+<h2>Your stack</h2>
+
+<h3>ruff</h3>
+<ul>
+<li><a href="https://pypi.org/project/ruff/0.17.7/">ruff 0.17.7</a> is out on PyPI.</li>
+</ul>
+
+<h3>Linters and type checkers</h3>
+<ul>
+<li>Astral's <a href="https://pypi.org/project/ty/1.4.0/">ty 1.4.0</a> type checker is out on PyPI.</li>
+</ul>
+
+<h3>FastAPI</h3>
+<ul>
+<li><a href="https://pypi.org/project/fastapi/0.167.0/">FastAPI 0.167.0</a> is out on PyPI.</li>
+</ul>
+
+<h3>boto3</h3>
+<ul>
+<li><a href="https://pypi.org/project/boto3/1.44.23/">boto3 1.44.23</a> is out on PyPI.</li>
+</ul>
+
+<h3>Amazon Bedrock</h3>
+<ul>
+<li>Jamf's <a href="https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/">IT assistant on Bedrock AgentCore</a> pairs a FastAPI app with MCP, RAG and Claude, with Guardrails screening for prompt injection.</li>
+<li>Databox's <a href="https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/">Genie personalization</a> runs on AgentCore Memory and Knowledge Bases, calling Claude via the Anthropic API.</li>
+<li>Bedrock AgentCore now <a href="https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/">tracks agent failures with continuous insights</a>, for Lambda-based agents on Claude Sonnet 4.6 and Haiku, managed via the boto3 CLI.</li>
+<li>Hyland's <a href="https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/">AI agent governance on AgentCore</a> enforces IAM deny-policies against risky actions, built on Lambda, Step Functions, DynamoDB, EventBridge and MCP.</li>
+<li>Guess <a href="https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/">generates shoppable looks with Bedrock</a>, orchestrated through Lambda, API Gateway and DynamoDB.</li>
+<li>Amazon SES now offers <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/">Autonomous Replies</a>, letting Bedrock AgentCore agents answer inbound email via Lambda.</li>
+</ul>
+
+<h3>Terraform</h3>
+<ul>
+<li>HashiCorp posted a <a href="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78875">security update on its CI systems</a> (HCSEC-2026-64), affecting some HCP Terraform workspaces.</li>
+</ul>
+
+<h3>Source control practices</h3>
+<ul>
+<li><a href="https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/">GitHub Desktop 4.0</a> adds per-account commit identity and lets Copilot group your changes into focused commits.</li>
+</ul>
+
+<h3>MCP</h3>
+<ul>
+<li>AWS's new <a href="https://aws.amazon.com/blogs/security/introducing-security-architect-agent-for-aws-an-mcp-server-for-aws-sra-alignment/">Security Architect Agent (SA3)</a> is an MCP server that checks designs against the AWS Security Reference Architecture, usable from Kiro or Claude Code.</li>
+<li>Amazon Neptune's <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/">NeptuneMemory</a> is an open-source persistent-memory MCP server for agents, working with Claude Code, Kiro, Codex and Cursor.</li>
+</ul>
+
+<h3>Claude</h3>
+<ul>
+<li><a href="https://pypi.org/project/anthropic/2.20.0/">anthropic 2.20.0</a> (Python SDK) is out on PyPI.</li>
+<li>Simon Willison is <a href="https://simonwillison.net/2026/Dec/10/claude-model-4/">quoting on Claude Model 4</a>.</li>
+<li>The <a href="https://platform.claude.com/docs/en/release-notes/overview#admin-api-project-tags">Claude Platform release notes (Dec 10)</a> add Admin API support for project tags and OpenTelemetry spans on message-batch requests.</li>
+<li>The Pragmatic Engineer reports <a href="https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft">Anthropic and Microsoft may be teaming up</a> to slow capable open models.</li>
+<li>Stripe is <a href="https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet">expanding into Claude Duet</a> to help businesses launch and grow faster.</li>
+</ul>
+
+<h3>Claude Code</h3>
+<ul>
+<li><a href="https://pypi.org/project/claude-agent-sdk/0.2.191/">claude-agent-sdk 0.2.191</a> (Python) is out on PyPI.</li>
+<li><a href="https://code.claude.com/docs/en/changelog#2-1-345">Claude Code 2.1.345</a> can resume failed workflows, warns on Bedrock/Vertex region mismatches, and adds Entra ID (Foundry) sign-in.</li>
+<li>Wiz's <a href="https://www.wiz.io/blog/introducing-wiz-dev-companion">Dev Companion</a> scans agent-written code for risk before it reaches a PR, now in public preview for Claude Code, Cursor and Copilot.</li>
+</ul>
+
+<h3>AI-DLC and AI-assisted development practices</h3>
+<ul>
+<li>GitHub Copilot adds <a href="https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/">programmatic tool calling</a> (preview) and <a href="https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/">in-chat image generation</a> (GA).</li>
+<li>Latent Space goes <a href="https://latent.space/p/lovable/">inside Lovable</a>, the $13B vibe-coding platform.</li>
+<li>Attackers are <a href="https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html">turning the OpenCode coding agent into an attack tool</a> using fake CAPTCHAs.</li>
+</ul>
+
+<h3>Entra ID</h3>
+<ul>
+<li>tl;dr sec flags research reaching <a href="https://tldrsec.com/p/tldr-sec-357">Entra ID Global Admin in just over two hours</a>.</li>
+</ul>
+
+<h3>Security (AI and cloud)</h3>
+<ul>
+<li>GitHub posted an <a href="https://blog.github.com/security/update-on-the-may-2026-github-security-incident/">update on its May 2026 security incident</a>, including compromise of a GitHub Enterprise Server update-signing key.</li>
+<li>CISA <a href="https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog">added four known-exploited vulnerabilities</a> to its catalog.</li>
+<li>A critical unauthenticated-RCE flaw in ASP.NET/IIS, <a href="https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching">"NemesIIS" (CVE-2026-142748)</a>, is under <a href="https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html">mass exploitation, hitting 2,200+ hosts</a>.</li>
+<li>Microsoft shipped an <a href="https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html">emergency patch</a> for another actively exploited IIS RCE flaw.</li>
+<li><a href="https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html">A critical Fortinet flaw</a> (CVE-2026-147577) allowing unauthenticated code execution is under active exploitation.</li>
+<li>Palo Alto Networks <a href="https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html">warns of an exploited PAN-OS SAML flaw</a> that can disrupt firewalls.</li>
+<li>F5 <a href="https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html">warns of two actively exploited flaws</a>, one critical, in BIG-IP/APM.</li>
+<li>Trail of Bits and OpenAI disclosed <a href="https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/">unpatched code-execution flaws in orjson</a>, a Python JSON library with 238M monthly downloads.</li>
+<li>Google Project Zero is <a href="https://projectzero.google/2026/12/ubiquitous-binary-zlib.html">testing ubiquitous binary formats</a>, starting with zlib.</li>
+</ul>
+
+<h2>Python</h2>
+<ul>
+<li>Real Python looks at <a href="https://realpython.com/nicegui/">NiceGUI</a>, a FastAPI-based framework for giving scripts a browser frontend.</li>
+</ul>
+
+<h2>Rust</h2>
+<ul>
+<li>The Rust project posted its <a href="https://blog.rust-lang.org/inside-rust/2026/12/10/leadership-council-update/">Leadership Council update for December</a>.</li>
+</ul>
+
+<h2>Java</h2>
+<ul>
+<li>Inside Java argues <a href="https://inside.java/2026/12/10/devoxxbelgium-big-runtimes-efficient-program/">big runtimes make efficient programs</a>, from a DevoxxBelgium talk.</li>
+</ul>
+
+<h2>React</h2>
+<ul>
+<li>Next.js recaps <a href="https://nextjs.org/blog/how-nextjs-makes-your-apps-safer-faster-and-better-with-every-release">how each release makes apps safer and faster</a>.</li>
+</ul>
+
+<h2>Source control and GitHub</h2>
+<ul>
+<li>GitHub Issue artifacts are <a href="https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/">now generally available</a>.</li>
+</ul>
+
+<h2>Microsoft (Azure DevOps, Teams, WSL)</h2>
+<ul>
+<li>Office.js add-ins can now be <a href="https://devblogs.microsoft.com/microsoft365dev/reducing-friction-when-deploying-office-add-ins-to-enterprises-office-js-now-available-on-microsoft/">deployed to enterprises straight from microsoft.com</a>, cutting setup friction.</li>
+</ul>
+
+<h2>AWS</h2>
+<ul>
+<li>Amazon Aurora DSQL now <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-point-in-time-recovery/">supports point-in-time recovery</a>.</li>
+<li>Amazon CloudFront VPC origins now <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-cloudfront-vpc-origins-nlb-tls/">support NLBs with TLS listeners</a>.</li>
+<li>Amazon OpenSearch Service added <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3/">intelligent ingestion of structured S3 data</a>.</li>
+</ul>
+
+<h2>AI and agents</h2>
+<ul>
+<li>Simon Willison released <a href="https://simonwillison.net/2026/Dec/10/sqlite-utils/">sqlite-utils 4.3</a>, plus a <a href="https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/">migrations tool</a> for repeatable SQLite schema changes.</li>
+</ul>
+
+<h2>Security</h2>
+<ul>
+<li>Schneier flags <a href="https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html">Character.ai's plan to sell personal data</a>.</li>
+<li>Apache <a href="https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html">patched a critical HTTP/2 flaw</a> allowing RCE on servers doing reverse DNS lookups.</li>
+<li>Attackers are <a href="https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html">targeting Ivanti ITSM</a> a day after a patch for a CVSS 10.0 RCE flaw.</li>
+<li>Snyk is <a href="https://snyk.io/blog/contained-and-visible-bringing-agentic-development-security-and-dependency-firewall-into-docker/">bringing agentic-development security and a dependency firewall into Docker</a>.</li>
+</ul>
+
+<h2>Engineering practice</h2>
+<ul>
+<li>Stripe data shows <a href="https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data/">what's driving its 100 fastest-growing AI companies</a>.</li>
+</ul>
+
+<h2>Feeds that failed</h2>
+<ul>
+<li>Microsoft Teams Blog (what's new) (https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=MicrosoftTeamsBlog): malformed response (not well-formed XML)</li>
+</ul>
+</div>

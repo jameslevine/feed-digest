@@ -1,0 +1,107 @@
+<h2>Your stack</h2>
+
+<h3>FastAPI</h3>
+<ul>
+<li><a href="https://realpython.com/build-a-python-url-shortener-with-fastapi/">Build a URL Shortener With FastAPI and Python</a>: a new Real Python tutorial builds a minimal FastAPI + SQLite shortener, a handy quickstart reference.</li>
+<li><a href="https://pypi.org/project/fastapi/0.168.0/">FastAPI 0.168.0</a>: routine release, no breaking changes called out.</li>
+</ul>
+
+<h3>Terraform</h3>
+<ul>
+<li><a href="https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html">HashiCorp confirms a HCP Terraform breach</a>: a "small subset" of hosted-Terraform customers were affected and the service has been offline since Wednesday.</li>
+<li><a href="https://discuss.hashicorp.com/t/hcsec-2026-64-were-terraform-1-17-3-and-aws-provider-6-75-0-among-the-artifacts-examined/78899">Users are pressing HashiCorp to confirm</a> whether Terraform 1.17.3 and AWS provider 6.75.0 were among the artifacts examined after that breach — worth verifying your pinned versions before any production apply.</li>
+</ul>
+
+<h3>Claude</h3>
+<ul>
+<li><a href="https://platform.claude.com/docs/en/release-notes/overview#async-tools">Async tools shipped on the Messages API</a>, and in beta for Managed Agents: a slow tool call can return a "running" status immediately while Claude keeps working.</li>
+<li><a href="https://platform.claude.com/docs/en/release-notes/overview#custom-tool-permission-policies">Custom tool permission policies for Managed Agents</a>, plus a beta <a href="https://platform.claude.com/docs/en/release-notes/overview#admin-api-ip-allowlist">Admin API IP allowlist</a> and <a href="https://platform.claude.com/docs/en/release-notes/overview#compliance-api-delete-new-projects">project deletion in the Compliance API</a> all landed Dec 9–11, useful if you manage org-level Claude access.</li>
+<li><a href="https://pypi.org/project/claude-agent-sdk/0.2.193/">Claude Agent SDK (Python) bumped to 0.2.193</a>, two days after 0.2.192.</li>
+<li><a href="https://simonwillison.net/2026/Dec/11/gpt-63-astra/">OpenAI's GPT-6.3 Astra reportedly beats Claude Fable 5.2 on Terminal-Bench 4.1</a> at roughly a tenth of the cost per task, per OpenAI's own benchmarks — a competitive signal worth tracking.</li>
+</ul>
+
+<h3>Claude Code</h3>
+<ul>
+<li><a href="https://code.claude.com/docs/en/changelog#2-1-346">Claude Code CLI released 2.1.346</a>.</li>
+</ul>
+
+<h3>Amazon Bedrock</h3>
+<ul>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/">OpenAI's GPT-6.3 Astra is now GA on Bedrock</a>.</li>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/">Claude Managed Agents for Amazon Bedrock entered preview</a>.</li>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/">AgentCore Payments now supports agentic commerce</a> via Stripe, PayPal and Amazon Pay.</li>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/">Strands Box brings layered, policy-governed sandbox isolation</a> to the AgentCore runtime.</li>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/">A multi-tiered ElastiCache pattern speeds up document/image search</a> with AgentCore.</li>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/">CentralSquare shared how it builds and tests software</a> with AI-driven development on Bedrock.</li>
+</ul>
+
+<h3>AI-DLC and AI-assisted development practices</h3>
+<ul>
+<li><a href="https://realpython.com/podcasts/rpp/322/">Real Python Podcast #322</a> covers setting up Python projects for agentic coding and AI-assisted refactoring.</li>
+<li><a href="https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/">GitHub Copilot added decision models</a> in public preview across the Copilot SDK and all clients.</li>
+<li><a href="https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/">GPT-6.3 Astra is now GA in GitHub Copilot</a>, aimed at agentic coding, long-running tasks and terminal work.</li>
+</ul>
+
+<h3>Source control practices</h3>
+<ul>
+<li><a href="https://www.wiz.io/blog/introducing-wiz-dev-companion">Wiz Dev Companion (public preview)</a> checks agent-written code inside Claude Code, Cursor, Copilot and Codex before it reaches the pull request.</li>
+</ul>
+
+<h3>AWS Organizations and Control Tower</h3>
+<ul>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-registry-org-sharing/">CloudFormation now lets you register a private resource type once</a> and share it across accounts via AWS Organizations.</li>
+</ul>
+
+<h3>Powertools for AWS Lambda</h3>
+<ul>
+<li><a href="https://pypi.org/project/aws-lambda-powertools/3.42.0/">Powertools for AWS Lambda (Python) released 3.42.0</a>.</li>
+</ul>
+
+<h3>Security (AI and cloud)</h3>
+<ul>
+<li><a href="https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html">A critical ASP.NET/IIS flaw (CVE-2026-142748, "NemesIIS", CVSS 9.8)</a> is being actively exploited for unauthenticated RCE — dubbed IIS2Bleed, it's hit 3,200+ servers; patch now (also covered by AWS's <a href="https://aws.amazon.com/security/security-bulletins/rss/2026-212-aws/">security bulletin</a>, <a href="https://securitylabs.datadoghq.com/articles/nemesiis-exploitation-and-detection/">Datadog</a> and <a href="https://www.wiz.io/blog/blocking-active-nemesiis-exploitation-with-the-wiz-sensor">Wiz</a>).</li>
+<li><a href="https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html">GitHub confirms a breach exposed data from ~4,300 internal repositories</a> of enterprise customers.</li>
+<li><a href="https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html">GitLab has been quietly shipping hidden instructions for AI coding agents</a> inside issue pages since July, pointing them to a file GitLab controls.</li>
+<li><a href="https://www.wiz.io/blog/introducing-wiz-supply-chain-gateway">Wiz launched Supply Chain Gateway</a> to block malicious npm/PyPI packages that AI coding agents might install at machine speed.</li>
+<li><a href="https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html">Four chained gVisor flaws let researchers escape a container sandbox</a> and gain host root.</li>
+<li><a href="https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html">A 26-year-old glibc flaw allows local privilege escalation</a> on Ubuntu and Debian.</li>
+</ul>
+
+<h2>Python</h2>
+<ul>
+<li><a href="https://pypi.org/project/uv/0.13.15/">uv released 0.13.15</a>.</li>
+</ul>
+
+<h2>JavaScript and TypeScript</h2>
+<ul>
+<li>Node.js shipped simultaneous LTS updates (<a href="https://nodejs.org/en/blog/release/v22.24.0">22.24.0</a>, <a href="https://nodejs.org/en/blog/release/v24.24.0">24.24.0</a>, <a href="https://nodejs.org/en/blog/release/v26.15.0">26.15.0</a>) plus a <a href="https://nodejs.org/en/blog/release/v27.0.0-alpha.0.3.0">27.0.0 alpha</a>.</li>
+</ul>
+
+<h2>Go</h2>
+<ul>
+<li><a href="https://golangweekly.com/issues/628">Booting a Linux kernel inside a Go program</a>.</li>
+<li><a href="https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting">Advent of TinyGo: compiler, build thyself</a>.</li>
+</ul>
+
+<h2>IaC and DevOps</h2>
+<ul>
+<li><a href="https://pypi.org/project/checkov/3.4.15/">checkov released 3.4.15</a>.</li>
+</ul>
+
+<h2>AWS</h2>
+<ul>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-100k-per-bucket/">Amazon S3 Tables now supports up to 100,000 tables</a> per table bucket.</li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/">Aurora DSQL added CloudFormation support for CDC streams</a>.</li>
+</ul>
+
+<h2>AI and agents</h2>
+<ul>
+<li><a href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/">Trail of Bits found critical, still-unpatched vulnerabilities in orjson</a>, the Python/C JSON library, after being unable to get the maintainer to release a fix.</li>
+</ul>
+
+<h2>Security</h2>
+<ul>
+<li><a href="https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html">Ivanti, SAP and WatchGuard patched critical flaws</a>, including three rated CVSS 10.0 that need no login to exploit.</li>
+<li><a href="https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html">Microsoft detailed ShadowWraith</a>, a Windows backdoor that compiles and runs C# in memory.</li>
+<li><a href="https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html">A signing flaw across 8 crypto apps risks private keys</a>; Ledger is urging affected users to move funds.</li>
+</ul>

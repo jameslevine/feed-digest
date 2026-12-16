@@ -47,7 +47,25 @@
   "https://astral.sh/blog/announcing-astral-the-company-behind-ruff"
  ],
  "https://aws.amazon.com/about-aws/whats-new/recent/feed/": [
+  "9ec89473b4b8ed0f810b3158ceb79bf95feee7df",
+  "f74332909723430dbfa3fa64889c8ee78ea99f71",
+  "c1d115d2f8f635ecea35f5a138c4a4f84e876d74",
+  "3a1aef993adc48fd30127deecdc9f0872e76412c",
+  "f08213a6108265368df20b3549f9e26a26e0db11",
+  "637739d861147f91f26100a35dff701a4ad797fc",
+  "6f50513d76f0053e4d8dad78018353dc4071eda8",
+  "cdc380c61f6a1b1b85185f5a5e891810e3ba8489",
+  "6565521063b024db8ade4dadd63ad576ed8973e4",
+  "662147c6ee4a2c8386e0350655f7dc47950fe809",
+  "1c9f4e5c6619e44df0e43ba4bbc5682d7273b64a",
+  "2be79cacc950d6242fc04274f92cf8eee7aba59a",
+  "3c8543f570a17e3b647e92b79a3d92b626e3c7d7",
+  "0c015b97611bcdf0eda7759d229b2d92ca846718",
+  "aa795916fbb73624a6d8fda44be724a7d9cac5f0",
+  "9cf74fb850392791a7077ebebd9382bd7ea57b23",
   "727567c71191e88fba922f9b65e80b44db6508cc",
+  "d53cbd3c33648e8487563f5f893ba3639c46db78",
+  "64d112684ca62ab7b79ec33ef6c94cee4d88892e",
   "48bec94fff1d2b763108922c932abd97eb46ebae",
   "98cce0ff4480d2a384956de58edcffa4555c39c3",
   "9a5d72c62cc7ec679ffa77f7e6c2fbdc371dd410",
@@ -58,15 +76,18 @@
   "1641f93bd57ceb8c64cffe324970ea8b5be12cf6",
   "909dc468c1bc249dad1fc2554ecf3630fc98e361",
   "9c6b662b7e06777547f102f1859152c9bd299948",
+  "a8a901542ec9715e24e1e071e7413ef1931462a4",
   "94a788292565bf3c27b1d2ea330bf0be55ddc5a9",
+  "bd8f939205f0a4d3c0ee0a5f322cb0839ee904a8",
+  "9eb4c4a9305e0dbda06061e090576f28c31b72c2",
   "02cd28098aaff24dd74aeb47b3cf693435dda62f",
   "dad46e7e94ee0f6045ccd5ddcff9c94648ef8943",
   "adb02e18fb97038daca8d1fe202ec108bcd56cff",
   "4e77d1677110e1a6f17894f8ee7bdbe381125660",
   "724ff2d41d590af28bf0d37a48dcb81c070df842",
   "bb69f164e6ce7ef2e8aa734524fd69c4136929c1",
-  "190bc4d7b94827603e526ab3262b17dfcb901449",
   "e257ce15c8a6dce02d80c3afb36b2b409b9b41bd",
+  "190bc4d7b94827603e526ab3262b17dfcb901449",
   "03975967f9d6f735c2bb422505d65a5201a62ef5",
   "31ac849bd2b79094dbf420490d0ae481d73180d6",
   "99372ab53ddb94581737dbe27c0bceb821e3fd78",
@@ -76,8 +97,8 @@
   "cfb470f634049b671565350c7ac6c04b3ccf8612",
   "61c71bf54a869b67d7b1ccaf0df571968dd5e6c9",
   "682714492c35c36eb85722864a54327820a32ded",
-  "dd38dbe3075aa21acd0065cfa733f0883ed66843",
   "de2ef6b9619fa6c49f9b9de369d57b6731fadcbf",
+  "dd38dbe3075aa21acd0065cfa733f0883ed66843",
   "31133d1c0c3d2c977fdea2777ae4b0b74ac6592d",
   "00f96dc67c51951190502a969e022136717d0b37",
   "aacb539720751fe45ee655cd49915bdb574b39cc",
@@ -85,9 +106,9 @@
   "42cd70203eadfde66edd589f85fa9231e7f1bb9b",
   "eb8998ebd02312ada086241ac94d85acab721ef3",
   "51eba5034345233e5876dd27a60444531fa81c4a",
+  "e3c31d04fd54f07662c91ccb15addae4f90cc902",
   "9e848a0abb37d1da4b2cd423fcbe488991d66252",
   "caa53195a00ca1596034b690a1b7e7b21bef15f0",
-  "e3c31d04fd54f07662c91ccb15addae4f90cc902",
   "a92ec7f2683b0f0a0b90bb8b3f81089783cf0865",
   "f783a4a018b1ecadaf6a3169a4243124693b72c7",
   "651e86b95a3dc27e12d15205bd5d13ee56beec40",
@@ -98,8 +119,8 @@
   "3117ebd322b5386d71b2c98c0ba10961391dc787",
   "97fef54a103d06993b99a2b3c1399af3ee9952e6",
   "e39d1fd2c183daa03df0d1887af8abddfd813094",
-  "b6f4442709ada9d64e5777429bcef1e2afaf9fc0",
   "44f91912226ae790ad96674955135cbc33a8c1cd",
+  "b6f4442709ada9d64e5777429bcef1e2afaf9fc0",
   "ca4ad1c516834f9abd78e4a1825f3bd0fcffcf71",
   "f6abbe5ccc5782690080632faf86da37fd9b2715",
   "8d577a635fb2f65a0dd73f0cd9555b3370548151",
@@ -111,11 +132,12 @@
   "9b38d87bed54e1f445f3da3d40f27e0cffa29adc",
   "4c79613549d112b461a9624cee9d3d8031f9ff1d",
   "237e8477a41fbd9b1fc1ec2b165540b4a6632581",
-  "6d75c1c905a6f2cff233d2224921de6572289115",
   "eefefc7551c5b9ac4067beee97339cba3a5f83b0",
-  "1008bceb5f8a0d8d03f908317877b3c8608125e5",
+  "6d75c1c905a6f2cff233d2224921de6572289115",
+  "ab05b122c7344c8ef3192dbfb6b52f948b96cf4c",
   "239a4ed6da249041d1f6d0d32e6ac1a242915546",
   "9cb9d5569c3d11c945ca46f1fe475a730da7db6d",
+  "1008bceb5f8a0d8d03f908317877b3c8608125e5",
   "406ce1a17c58d534fa0930de891778fa9fe4df2e",
   "2d5ed4bb7e11fb9339bd46643a85d0590725a14b",
   "79ee05ca6b5c4ca8325924efc783b5f70a96d2d6",
@@ -123,11 +145,11 @@
   "6ba1805b15092e895b3fe58b6f76949086b7138c",
   "290cfc47726a9f1f0ce562ef1b96c8fdcc7833fa",
   "65652883e00bbcfeb77528277cf772748e6325b7",
+  "2c0214a01e30500a9187fa68c99129e4f979ae09",
+  "e48741e65a55c9690e09c1012bf6ada01d70e3d0",
   "3610d5b5a3f7ea0053b090b810cc6f6c87072dbc",
   "ec30bf3b97d1ad2c9d1eb7970f46290ff391085d",
-  "e48741e65a55c9690e09c1012bf6ada01d70e3d0",
   "9eeee8900eedfbcefb00091781a31a4b71ff2c72",
-  "2c0214a01e30500a9187fa68c99129e4f979ae09",
   "02fbfdb52106de552ec55e126a227ff076503bd8",
   "97a1e5577fde870baff54e71912d88a1883a4d28",
   "9953e1203be0531ee0af2ae61a15f4e8d0245df5",
@@ -224,29 +246,7 @@
   "e36ab93f7760abc0b3c56f94fbdcad03c0f89f70",
   "dc2f3a1183e122265696062d9530a4613e8e4a82",
   "34345fb38770408032c115f1a4191e05c4320a9b",
-  "b4b62f69de1db70e56aa6d73139ff7b1a812b840",
-  "0e6e37dbe8df1574629dfb5ae9dfa5c2bb3299fd",
-  "24a9d93500bc2ee53803fc427e94715f20b0e75a",
-  "6a2cebc4340117ae8e0d31d42a5786d069bff421",
-  "ecabf4b5744a5c1f90a0b89456522780ad24c0de",
-  "25399461a546310607d7cce4fb1174dabc7bbbf7",
-  "5c86b319c2bf1abbca4ee58acfbd48e7e46eaf8b",
-  "5c82b52ee969fbb6d8ef53e0911817511c8d9810",
-  "c0e711c8e0f6af456df22b477ce4e7d1954cfe73",
-  "56a2ac1b9a1416bad18e0fde6bc2d0d822784645",
-  "06a0c96c5ea2fa496bb0a14dfaf05f12acef779e",
-  "c71718e379912f65ec350fd43eeccff3a1bf04da",
-  "4f0a56198e3bd3c3e868ea629dc9dd6f480c6b19",
-  "46e1717fe00cb76c5a4657f3913a931c7906c756",
-  "21b88d24f9845b17fbba2acb0a94a1c411047823",
-  "440cc15aab065bf46553e169522d271624b68a8f",
-  "d875955581ccf5ead6f2c06c60f79133bed0464a",
-  "8570247c9d0753b5992a492a673471d8c640f007",
-  "8d87281fee35ce70ce9f62028fab711475db164d",
-  "992eb4a3bea56469eca8eb16f6a6f1ce39dda70e",
-  "fb43089c537d5295da01b827a3c9e690f4fe2dbe",
-  "75045e061356e99011e8afd0ccf81b32474ed4c3",
-  "748a70f6726698d7048854827cf1517d265097ff"
+  "b4b62f69de1db70e56aa6d73139ff7b1a812b840"
  ],
  "https://aws.amazon.com/blogs/architecture/feed/": [
   "02c3e9f6ac88f4c2d2d26a6aeee12a934ab3e377",
@@ -587,6 +587,12 @@
   "bbe13e521e66b6786736bdcbba85614a9745c8c8"
  ],
  "https://aws.amazon.com/blogs/machine-learning/feed/": [
+  "68b2252c154cbf6ae26f78308df66ba4469216b7",
+  "0f0d09214a8252119b79be27231777f552c92b70",
+  "e548e3306fbcf8c100705e869c6b51e234f4efbd",
+  "34104385af1790c267bfef0e8ba36acc2725abf0",
+  "5c252f5b614833f1c4ac606264aa0df3c73d15d1",
+  "56f82c68932f67dc6136050a36b3e9aab3a73a6b",
   "9c4a79a822685b7ebd63d24ec24dc6c1cba5cd08",
   "a44f62234aa30aa921f6eb2958c782eaa8004254",
   "4183c18dd958b3ac19109fa4bc1ac709ee30d22c",
@@ -780,15 +786,10 @@
   "ccf2074f88c67d02606251e40a31cdb4a40bc3ad",
   "64b64349a40669287b5c781082e75c92e2cc9153",
   "c5e92a0371483b3162fb07723de361bea61a1cce",
-  "24d8d5b36e78caf18670ef6d83892be19ec25356",
-  "0a44cff15a84618242302af42dadcc4ef349495d",
-  "3b00dd9f3c6b3b5dda58a9808f9dba8711724685",
-  "f7fa53db3341459d6a27841fb8632835488a9c38",
-  "05547fd2bd22554636c30cf4bb67047887b0d94a",
-  "f002aac1d7eda07b2b65eb10ab1188bfa0625420",
-  "6e28f69c4f4137454e595f46fee566a1249a74da"
+  "24d8d5b36e78caf18670ef6d83892be19ec25356"
  ],
  "https://aws.amazon.com/blogs/mt/feed/": [
+  "7e5214e78ca03d0ef4e9d070a982dd2a30bd268e",
   "ae4e52184616ce4547cd95481df638889e153233",
   "973b4abfbd91b5ef072b49ab90860e010d823eed",
   "27ba98bc78955bdf25b02be2b2afc3e460da6809",
@@ -865,6 +866,7 @@
   "63dd987a8d933e5b84e0bf4cb8bc8c46b4d9e48e"
  ],
  "https://aws.amazon.com/blogs/security/feed/": [
+  "aa6fa4572155d6b82578564b9e0e552e60c2fdc8",
   "697405653d60c091ec0c01dfdc46b1d570d6743c",
   "7cadc5801d72ee0ff0d7d9e2030520451e89a49b",
   "d9319f85bd0a6e3cc29b117470e553eb68121248",
@@ -952,10 +954,6 @@
   "c48578d9ff3550bfe1de3a74e2b95f0ce6b1e0e5"
  ],
  "https://aws.amazon.com/security/security-bulletins/rss/feed/": [
-  "24fde24e1c343ffce5617fb9bccf5941e64f535b",
-  "f47e9ba7c7b5ae347881029736a7379bf6d2bd1f",
-  "fe6cfa258e531ef540be8420825818e163f7567a",
-  "dff144593749dca3a3f418c5ee75f421ae5adf99",
   "f3ce02f6767583f9c816fbd889d0dfbd517f7c04",
   "007dfd39f2506be6dbbaf22ea8e4d6fa10eedc89",
   "7508e4544fcccf81041fa1786a819a3a7ef0fcd0",
@@ -982,6 +980,14 @@
   "3feda3473804f04743f3e3d721ff77b2a66534d7",
   "46ecf33a4667ae5fccb8c8aec55cea52eb3f445d",
   "1e8597b7802980ed894dd812925da49e9ed30133",
+  "0b49d095e870944cd982c6c85b86e7e3ba196df7",
+  "3c9685ecc64986048b9331cf6166fc5bd96ae241",
+  "d854aacde1168abc43f0c1b66bb2877a698f0e4b",
+  "fb476e249b0d283f2528f0c7b99562d36d0a9473",
+  "24fde24e1c343ffce5617fb9bccf5941e64f535b",
+  "f47e9ba7c7b5ae347881029736a7379bf6d2bd1f",
+  "fe6cfa258e531ef540be8420825818e163f7567a",
+  "dff144593749dca3a3f418c5ee75f421ae5adf99",
   "9696271e8c71fe1c0220a7626c0b5cb564313c3b",
   "f27b1e7453530d36dee67eba2dc091c166310292",
   "c20d7f16c2530ecbc837cd0c9a0270e0c514120a",
@@ -1147,13 +1153,10 @@
   "4e7bbcc06c6a97bf8689e85f314431510a3ef71e",
   "41be976fc1892b1d0656103926b90045f18426cb",
   "e21314ce438bd46d8948ed8d79b5fb9786ee20c8",
-  "e80b2b3662a9a30eeb07127345ad286552644fa9",
-  "2b8fabf2c3c0de6402207096d18d9a4e9e3eb7a6",
-  "20c922728b39b0e3c54ad0e5ec1cdaa2046eddc8",
-  "9d24fa2ac61a60d625d7a8c9880fadc38584c861",
-  "bcf4322fd98f4405c31438708aef17d8f1e5d1d5"
+  "e80b2b3662a9a30eeb07127345ad286552644fa9"
  ],
  "https://blog.jetbrains.com/idea/feed/": [
+  "https://blog.jetbrains.com/?post_type=blog&p=767348",
   "https://blog.jetbrains.com/?post_type=idea&p=765861",
   "https://blog.jetbrains.com/?post_type=idea&p=765543",
   "https://blog.jetbrains.com/?post_type=idea&p=765296",
@@ -1219,6 +1222,7 @@
   "https://blog.modelcontextprotocol.io/posts/welcome-to-mcp-blog/"
  ],
  "https://blog.python.org/feeds/posts/default": [
+  "https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available/",
   "https://blog.python.org/2026/12/abi3t/",
   "https://blog.python.org/2026/12/python-3153-31411/",
   "https://blog.python.org/2026/11/transifex-sponsors-python-docs/",
@@ -1763,6 +1767,7 @@
   "https://checkmarx.com/?p=121440"
  ],
  "https://code.claude.com/docs/en/changelog/rss.xml": [
+  "7bd8a00a5133421e",
   "18ff40fbf316f20f",
   "289e2da24701cf15",
   "34ee335819c1f02a",
@@ -2247,6 +2252,8 @@
   "https://devblogs.microsoft.com/devops/?p=73446"
  ],
  "https://devblogs.microsoft.com/microsoft365dev/feed/": [
+  "https://devblogs.microsoft.com/microsoft365dev/?p=26615",
+  "https://devblogs.microsoft.com/microsoft365dev/?p=26652",
   "https://devblogs.microsoft.com/microsoft365dev/?p=26187",
   "https://devblogs.microsoft.com/microsoft365dev/?p=26607",
   "https://devblogs.microsoft.com/microsoft365dev/?p=26581",
@@ -2308,6 +2315,7 @@
   "https://devblogs.microsoft.com/typescript/?p=4935"
  ],
  "https://discuss.hashicorp.com/c/terraform-core/27.rss": [
+  "discuss.hashicorp.com-topic-78944",
   "discuss.hashicorp.com-topic-78899",
   "discuss.hashicorp.com-topic-78897",
   "discuss.hashicorp.com-topic-78877",
@@ -2687,6 +2695,14 @@
   "https://www.baeldung.com/?p=204966"
  ],
  "https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+  "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+  "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+  "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+  "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+  "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+  "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+  "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
   "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
   "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
   "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
@@ -2878,15 +2894,7 @@
   "https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html",
   "https://thehackernews.com/2026/11/new-n-central-exploits-work-against.html",
   "https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html",
-  "https://thehackernews.com/2026/10/attackers-chain-three-ivanti-connect.html",
-  "https://thehackernews.com/2026/10/arista-warns-of-critical-velocloud-sql.html",
-  "https://thehackernews.com/2026/10/threatsday-ransomware-affiliate.html",
-  "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html",
-  "https://thehackernews.com/2026/10/critical-atlassian-flaw-lets.html",
-  "https://thehackernews.com/2026/10/why-cisos-struggle-to-answer-boards.html",
-  "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
-  "https://thehackernews.com/2026/10/github-launches-npm-firewall-to-block.html",
-  "https://thehackernews.com/2026/10/openai-ai-agents-demonstrate-vm-escapes.html"
+  "https://thehackernews.com/2026/10/attackers-chain-three-ivanti-connect.html"
  ],
  "https://genai.owasp.org/feed/": [
   "https://genai.owasp.org/?p=58193",
@@ -3047,6 +3055,16 @@
   "https://git.github.io/rev_news/2015/03/25/edition-1/"
  ],
  "https://github.blog/changelog/feed/": [
+  "https://github.blog/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga",
+  "https://github.blog/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
+  "https://github.blog/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
+  "https://github.blog/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
+  "https://github.blog/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
+  "https://github.blog/changelog/2026-12-15-github-enterprise-server-3-23-ga",
+  "https://github.blog/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
+  "https://github.blog/changelog/2026-12-15-pull-request-artifacts-public-preview",
+  "https://github.blog/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale",
+  "https://github.blog/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
   "https://github.blog/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga",
   "https://github.blog/changelog/2026-12-14-package-firewall-now-supports-pypi-packages",
   "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
@@ -3236,19 +3254,19 @@
   "https://github.blog/changelog/2026-10-19-github-copilot-models-deprecated-on-october-19-2026",
   "https://github.blog/changelog/2026-10-15-agentic-autofix-for-code-scanning-alerts-general-availability",
   "https://github.blog/changelog/2026-11-02-pull_request_target-blocked-by-default-december-2",
-  "https://github.blog/changelog/2026-09-29-repository-custom-runner-settings-for-dependabot",
-  "https://github.blog/changelog/2026-10-16-github-package-firewall-in-public-preview",
-  "https://github.blog/changelog/2026-10-22-industry-comparisons-in-the-copilot-impact-dashboard",
-  "https://github.blog/changelog/2026-09-25-enterprise-managed-settings-in-product-validator",
-  "https://github.blog/changelog/2026-10-07-purpose-built-model-for-leaked-secret-detection",
-  "https://github.blog/changelog/2026-10-14-hydrafusion-updates-and-new-max-option",
-  "https://github.blog/changelog/2026-11-16-github-copilot-weekly-releases-november-9",
-  "https://github.blog/changelog/2026-11-16-github-copilot-fusion-updates-more-availability-benchmarks-and-models",
-  "https://github.blog/changelog/2026-10-23-emu-deletions-fix",
-  "https://github.blog/changelog/2026-11-06-copilot-code-review-api-management-and-review-overview-updates",
-  "https://github.blog/changelog/2026-11-03-look-up-a-resources-cost-center-with-the-github-rest-api"
+  "https://github.blog/changelog/2026-09-29-repository-custom-runner-settings-for-dependabot"
  ],
  "https://github.blog/changelog/label/actions/feed/": [
+  "https://github.blog/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga",
+  "https://github.blog/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
+  "https://github.blog/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
+  "https://github.blog/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
+  "https://github.blog/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
+  "https://github.blog/changelog/2026-12-15-github-enterprise-server-3-23-ga",
+  "https://github.blog/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
+  "https://github.blog/changelog/2026-12-15-pull-request-artifacts-public-preview",
+  "https://github.blog/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale",
+  "https://github.blog/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
   "https://github.blog/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga",
   "https://github.blog/changelog/2026-12-14-package-firewall-now-supports-pypi-packages",
   "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
@@ -3313,6 +3331,16 @@
   "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization"
  ],
  "https://github.blog/changelog/label/dependabot/feed/": [
+  "https://github.blog/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga",
+  "https://github.blog/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
+  "https://github.blog/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
+  "https://github.blog/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
+  "https://github.blog/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
+  "https://github.blog/changelog/2026-12-15-github-enterprise-server-3-23-ga",
+  "https://github.blog/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
+  "https://github.blog/changelog/2026-12-15-pull-request-artifacts-public-preview",
+  "https://github.blog/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale",
+  "https://github.blog/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
   "https://github.blog/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga",
   "https://github.blog/changelog/2026-12-14-package-firewall-now-supports-pypi-packages",
   "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
@@ -3361,6 +3389,16 @@
   "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization"
  ],
  "https://github.blog/changelog/label/enterprise/feed/": [
+  "https://github.blog/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga",
+  "https://github.blog/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
+  "https://github.blog/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
+  "https://github.blog/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
+  "https://github.blog/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
+  "https://github.blog/changelog/2026-12-15-github-enterprise-server-3-23-ga",
+  "https://github.blog/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
+  "https://github.blog/changelog/2026-12-15-pull-request-artifacts-public-preview",
+  "https://github.blog/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale",
+  "https://github.blog/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
   "https://github.blog/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga",
   "https://github.blog/changelog/2026-12-14-package-firewall-now-supports-pypi-packages",
   "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
@@ -3409,6 +3447,16 @@
   "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization"
  ],
  "https://github.blog/changelog/label/security-and-compliance/feed/": [
+  "https://github.blog/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga",
+  "https://github.blog/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
+  "https://github.blog/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
+  "https://github.blog/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
+  "https://github.blog/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
+  "https://github.blog/changelog/2026-12-15-github-enterprise-server-3-23-ga",
+  "https://github.blog/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
+  "https://github.blog/changelog/2026-12-15-pull-request-artifacts-public-preview",
+  "https://github.blog/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale",
+  "https://github.blog/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
   "https://github.blog/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga",
   "https://github.blog/changelog/2026-12-14-package-firewall-now-supports-pypi-packages",
   "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
@@ -3457,6 +3505,7 @@
   "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization"
  ],
  "https://github.blog/feed/": [
+  "https://github.blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
   "https://github.blog/update-on-the-may-2026-github-security-incident",
   "https://github.blog/github-availability-report-november-2026",
   "https://github.blog/podcast-from-algoraves-to-quantum-computing",
@@ -3521,6 +3570,7 @@
   "https://github.blog/?p=98105"
  ],
  "https://github.blog/security/feed/": [
+  "https://github.blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
   "https://github.blog/update-on-the-may-2026-github-security-incident",
   "https://github.blog/github-availability-report-november-2026",
   "https://github.blog/podcast-from-algoraves-to-quantum-computing",
@@ -3682,6 +3732,7 @@
   "https://inside.java/2026/10/06/jep542-target-jdk28/"
  ],
  "https://javascriptweekly.com/rss/": [
+  "https://javascriptweekly.com/issues/815",
   "https://javascriptweekly.com/issues/814",
   "https://javascriptweekly.com/issues/813",
   "https://javascriptweekly.com/issues/812",
@@ -3900,6 +3951,7 @@
   "https://kentcdodds.com/blog/classes-complexity-and-functional-programming"
  ],
  "https://krebsonsecurity.com/feed/": [
+  "https://krebsonsecurity.com/?p=74668",
   "https://krebsonsecurity.com/?p=74753",
   "https://krebsonsecurity.com/?p=74762",
   "https://krebsonsecurity.com/?p=74306",
@@ -3927,6 +3979,7 @@
   "https://krebsonsecurity.com/?p=74341"
  ],
  "https://martinfowler.com/feed.atom": [
+  "https://martinfowler.com/fragments/2026-12-15.html",
   "https://martinfowler.com/fragments/2026-12-05.html",
   "https://martinfowler.com/fragments/2026-11-20.html",
   "tag:martinfowler.com,2026-11-18:Data-Contracts",
@@ -3954,9 +4007,9 @@
   "https://martinfowler.com/fragments/2026-09-16.html",
   "tag:martinfowler.com,2026-09-15:Nail-the-Narrative",
   "tag:martinfowler.com,2026-09-09:Social-Media-Engagement--summer-2026",
-  "https://martinfowler.com/fragments/2026-09-08.html",
   "tag:martinfowler.com,2026-09-08:Do-you-even-need-a-presentation-",
   "https://martinfowler.com/bliki/ParacelsusMaxim.html",
+  "https://martinfowler.com/fragments/2026-09-08.html",
   "https://martinfowler.com/rachels-ramblings/code-review.html",
   "https://martinfowler.com/fragments/2026-08-04.html",
   "https://martinfowler.com/rachels-ramblings/conductor-developer.html",
@@ -4004,6 +4057,7 @@
   "tag:blogger.com,1999:blog-395821797583837933.post-221568197217717964"
  ],
  "https://newsletter.pragmaticengineer.com/feed": [
+  "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
   "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
   "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
   "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
@@ -4056,6 +4110,7 @@
   "https://newsletter.pragmaticengineer.com/p/why-ramp-built-inspect"
  ],
  "https://nextjs.org/feed.xml": [
+  "/blog/december-2026-security-release",
   "/blog/how-nextjs-makes-your-apps-safer-faster-and-better-with-every-release",
   "/blog/native-languages-in-nextjs",
   "/blog/next-16-5",
@@ -4468,6 +4523,13 @@
   "https://peps.python.org/pep-0847/"
  ],
  "https://platform.claude.com/docs/en/release-notes/feed.xml": [
+  "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-advisor-call-spans",
+  "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-compaction-spans",
+  "https://platform.claude.com/docs/en/release-notes/overview#managed-agents-limited-sandbox-api-calls",
+  "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-api-tracing-google-cloud",
+  "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-chat-completions-spans",
+  "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-mcp-client-spans",
+  "https://platform.claude.com/docs/en/release-notes/overview#terraform-provider-object-arguments",
   "https://platform.claude.com/docs/en/release-notes/overview#plugins-api-out-of-beta",
   "https://platform.claude.com/docs/en/release-notes/overview#compliance-api-delete-new-projects",
   "https://platform.claude.com/docs/en/release-notes/overview#admin-api-project-tags",
@@ -4660,14 +4722,7 @@
   "https://platform.claude.com/docs/en/release-notes/overview#november-21st-2024",
   "https://platform.claude.com/docs/en/release-notes/overview#november-20th-2024",
   "https://platform.claude.com/docs/en/release-notes/overview#november-13th-2024",
-  "https://platform.claude.com/docs/en/release-notes/overview#november-6th-2024",
-  "https://platform.claude.com/docs/en/release-notes/overview#november-4th-2024",
-  "https://platform.claude.com/docs/en/release-notes/overview#november-1st-2024",
-  "https://platform.claude.com/docs/en/release-notes/overview#october-22nd-2024",
-  "https://platform.claude.com/docs/en/release-notes/overview#october-8th-2024",
-  "https://platform.claude.com/docs/en/release-notes/overview#october-3rd-2024",
-  "https://platform.claude.com/docs/en/release-notes/overview#september-10th-2024",
-  "https://platform.claude.com/docs/en/release-notes/overview#september-4th-2024"
+  "https://platform.claude.com/docs/en/release-notes/overview#november-6th-2024"
  ],
  "https://platformengineering.org/blog/rss.xml": [
   "https://platformengineering.org/blog/ai-software-factory-next-stage-evolution-of-platforms",
@@ -4795,6 +4850,7 @@
   "https://platformengineering.org/blog/the-continuous-validation-framework-for-data-pipelines"
  ],
  "https://pycoders.com/feed": [
+  "https://pycoders.com/issues/765",
   "https://pycoders.com/issues/764",
   "https://pycoders.com/issues/763",
   "https://pycoders.com/issues/762",
@@ -5010,6 +5066,7 @@
   "https://pypi.org/project/bandit/0.15.1/"
  ],
  "https://pypi.org/rss/project/boto3/releases.xml": [
+  "https://pypi.org/project/boto3/1.45.1/",
   "https://pypi.org/project/boto3/1.45.0/",
   "https://pypi.org/project/boto3/1.44.23/",
   "https://pypi.org/project/boto3/1.44.22/",
@@ -5157,6 +5214,7 @@
   "https://pypi.org/project/checkov/3.3.1/"
  ],
  "https://pypi.org/rss/project/claude-agent-sdk/releases.xml": [
+  "https://pypi.org/project/claude-agent-sdk/0.2.195/",
   "https://pypi.org/project/claude-agent-sdk/0.2.194/",
   "https://pypi.org/project/claude-agent-sdk/0.2.193/",
   "https://pypi.org/project/claude-agent-sdk/0.2.192/",
@@ -5940,6 +5998,7 @@
   "https://pypi.org/project/semgrep/1.146.0/"
  ],
  "https://pypi.org/rss/project/strands-agents/releases.xml": [
+  "https://pypi.org/project/strands-agents/1.70.0/",
   "https://pypi.org/project/strands-agents/1.69.0/",
   "https://pypi.org/project/strands-agents/1.68.0/",
   "https://pypi.org/project/strands-agents/1.67.0/",
@@ -6070,6 +6129,7 @@
   "https://pypi.org/project/ty/0.0.75/"
  ],
  "https://pypi.org/rss/project/uv/releases.xml": [
+  "https://pypi.org/project/uv/0.13.16/",
   "https://pypi.org/project/uv/0.13.15/",
   "https://pypi.org/project/uv/0.13.14/",
   "https://pypi.org/project/uv/0.13.13/",
@@ -6172,26 +6232,27 @@
   "https://react.statuscode.com/issues/493"
  ],
  "https://realpython.com/atom.xml": [
-  "https://realpython.com/build-llm-rag-chatbot-with-langchain/",
-  "https://realpython.com/asteroids-game-python/",
-  "https://realpython.com/pyspark-intro/",
-  "https://realpython.com/pycharm-guide/",
-  "https://realpython.com/how-to-implement-python-stack/",
-  "https://realpython.com/python-pyqt-layout/",
-  "https://realpython.com/python-kwargs-and-args/",
-  "https://realpython.com/python-traceback/",
-  "https://realpython.com/python-pyqt-database/",
-  "https://realpython.com/nltk-nlp-python/",
+  "https://realpython.com/python-nltk-sentiment-analysis/",
+  "https://realpython.com/python-ordereddict/",
+  "https://realpython.com/knn-python/",
+  "https://realpython.com/python-command-line-arguments/",
+  "https://realpython.com/ai-benchmark-deepseek-v4-1-flash-1214/",
+  "https://realpython.com/build-a-content-aggregator-python/",
+  "https://realpython.com/python-developer-career-javascript/",
+  "https://realpython.com/qt-designer-python/",
+  "https://realpython.com/c-for-python-programmers/",
+  "https://realpython.com/logistic-regression-python/",
+  "https://realpython.com/courses/understanding-python-namespace-packages/",
+  "https://realpython.com/quizzes/how-to-implement-python-stack/",
   "https://realpython.com/quizzes/build-llm-rag-chatbot-with-langchain/",
   "https://realpython.com/quizzes/flask-connexion-rest-api/",
   "https://realpython.com/quizzes/aws-chalice-serverless-python/",
   "https://realpython.com/podcasts/rpp/322/",
   "https://realpython.com/quizzes/pycharm-guide/",
   "https://realpython.com/quizzes/linear-regression-in-python/",
-  "https://realpython.com/quizzes/python-encodings-guide/",
   "https://realpython.com/quizzes/nicegui/",
+  "https://realpython.com/quizzes/python-encodings-guide/",
   "https://realpython.com/quizzes/python-enumerate/",
-  "https://realpython.com/quizzes/jupyter-notebook-introduction/",
   "https://realpython.com/quizzes/sdd-openspec/",
   "https://realpython.com/courses/using-python-for-data-analysis/",
   "https://realpython.com/podcasts/rpp/321/",
@@ -6208,7 +6269,6 @@
   "https://realpython.com/courses/exploring-ai-coding-agent-workflows/",
   "https://realpython.com/courses/ai-agents-101/",
   "https://realpython.com/podcasts/rpp/316/",
-  "https://realpython.com/courses/python-itertools-by-example/",
   "https://realpython.com/podcasts/rpp/315/",
   "https://realpython.com/podcasts/rpp/314/",
   "https://realpython.com/podcasts/rpp/313/",
@@ -6222,6 +6282,18 @@
   "https://realpython.com/learning-paths/test-your-python-apps/",
   "https://realpython.com/learning-paths/exception-handling-logging-debugging/",
   "https://realpython.com/learning-paths/standard-library-modules-you-should-know/",
+  "https://realpython.com/build-llm-rag-chatbot-with-langchain/",
+  "https://realpython.com/asteroids-game-python/",
+  "https://realpython.com/pyspark-intro/",
+  "https://realpython.com/pycharm-guide/",
+  "https://realpython.com/how-to-implement-python-stack/",
+  "https://realpython.com/python-pyqt-layout/",
+  "https://realpython.com/python-kwargs-and-args/",
+  "https://realpython.com/python-traceback/",
+  "https://realpython.com/python-pyqt-database/",
+  "https://realpython.com/nltk-nlp-python/",
+  "https://realpython.com/quizzes/jupyter-notebook-introduction/",
+  "https://realpython.com/courses/python-itertools-by-example/",
   "https://realpython.com/ai-news-weekly-2026-10-30/",
   "https://realpython.com/python-first-steps/",
   "https://realpython.com/quizzes/whats-new-in-python-315/",
@@ -6359,19 +6431,7 @@
   "https://realpython.com/podcasts/rpp/309/",
   "https://realpython.com/python-pass/",
   "https://realpython.com/python-super/",
-  "https://realpython.com/asynchronous-tasks-with-django-and-celery/",
-  "https://realpython.com/agentic-loop/",
-  "https://realpython.com/quizzes/python-thonny/",
-  "https://realpython.com/quizzes/working-apis-reading-public-data/",
-  "https://realpython.com/quizzes/running-python-scripts/",
-  "https://realpython.com/any-python/",
-  "https://realpython.com/python-with-statement/",
-  "https://realpython.com/quizzes/python-boto3-aws-s3/",
-  "https://realpython.com/quizzes/documenting-python-code/",
-  "https://realpython.com/build-a-python-url-shortener-with-fastapi/",
-  "https://realpython.com/quizzes/python-formatted-output/",
-  "https://realpython.com/api-integration-in-python/",
-  "https://realpython.com/quizzes/python-debugging-pdb/"
+  "https://realpython.com/asynchronous-tasks-with-django-and-celery/"
  ],
  "https://securitylabs.datadoghq.com/rss/feed.xml": [
   "https://securitylabs.datadoghq.com/articles/introducing-kangal-open-source-macos-forensics/",
@@ -6460,6 +6520,12 @@
   "https://securitylabs.datadoghq.com/articles/backdoored-cemu-release-teampcp-supply-chain-campaign/"
  ],
  "https://simonwillison.net/atom/everything/": [
+  "https://simonwillison.net/2026/Dec/16/datasette/",
+  "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+  "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+  "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+  "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+  "https://simonwillison.net/2026/Dec/15/hn-50906511/",
   "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
   "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
   "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
@@ -6653,13 +6719,7 @@
   "https://simonwillison.net/2026/Nov/17/datasette-lite/",
   "https://simonwillison.net/2026/Sep/28/muse-ai-agent/",
   "https://simonwillison.net/2026/Nov/12/llm-gemini/",
-  "https://simonwillison.net/2026/Nov/11/gemini-decisions-api/",
-  "https://simonwillison.net/2026/Sep/23/shadow-roots/",
-  "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
-  "https://simonwillison.net/2026/Nov/25/datasette-charts/",
-  "https://simonwillison.net/2026/Nov/20/levent-alpoge/",
-  "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
-  "https://simonwillison.net/2026/Nov/26/hn-50651685/"
+  "https://simonwillison.net/2026/Nov/11/gemini-decisions-api/"
  ],
  "https://simonwillison.net/tags/prompt-injection.atom": [
   "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
@@ -6695,6 +6755,7 @@
   "https://simonwillison.net/2025/Nov/4/mcp-colors/"
  ],
  "https://snyk.io/blog/feed/": [
+  "https://snyk.io/blog/planning-your-post-quantum-migration-snyk/",
   "https://snyk.io/blog/contained-and-visible-bringing-agentic-development-security-and-dependency-firewall-into-docker/",
   "https://snyk.io/blog/180-run-security-benchmark-cursor/",
   "https://snyk.io/blog/secret-validation-credential-leak/",
@@ -6893,10 +6954,11 @@
   "https://snyk.io/blog/new-oreilly-book-securing-open-source-libraries-by-guy-podjarny/",
   "https://snyk.io/blog/git-the-easy-way-using-rebase-part-i/",
   "https://snyk.io/blog/protecting-our-culture-as-we-hyperscale/",
-  "https://snyk.io/blog/yarn-2-plugins/",
-  "https://snyk.io/blog/open-source-security-with-oreilly-author-guy-podjarny/"
+  "https://snyk.io/blog/yarn-2-plugins/"
  ],
  "https://spring.io/blog.atom": [
+  "https://spring.io/blog/2026/12/15/this-week-in-spring-december-15th-2026",
+  "https://spring.io/blog/2026/12/14/spring-office-hours-podcast-S5E33",
   "https://spring.io/blog/2026/12/10/a-bootiful-podcast-patrick-chanezon",
   "https://spring.io/blog/2026/12/10/vault-managed-certificates",
   "https://spring.io/blog/2026/12/09/spring-tools-5-5-0-released",
@@ -6959,9 +7021,10 @@
   "https://spring.io/blog/2026/10/23/spring-ai-2-1-0-RC1-available-now"
  ],
  "https://stripe.com/blog/feed.rss": [
+  "https://stripe.com/blog/giving-tuesday-2026-on-stripe-and-four-new-ways-nonprofits-can-build-for-2027",
   "https://stripe.com/blog/expanding-stripe-radar-to-protect-ai-companies-from-token-abuse",
-  "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet",
   "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data",
+  "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet",
   "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026",
   "https://stripe.com/blog/pqc",
   "https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program",
@@ -7187,8 +7250,8 @@
   "https://threedots.tech/post/introducing-watermill/",
   "https://threedots.tech/post/keeping-common-scripts-in-gitlab-ci/",
   "https://threedots.tech/post/microservices-or-monolith-its-detail/",
-  "",
   "https://threedots.tech/privacy-policy/",
+  "",
   "Go Backend Masterclass",
   null,
   "The Domain Engineer",
@@ -7283,6 +7346,8 @@
   "2017-01-tokio-0-1"
  ],
  "https://users.rust-lang.org/c/announcements/6.rss": [
+  "users.rust-lang.org-topic-144465",
+  "users.rust-lang.org-topic-144452",
   "users.rust-lang.org-topic-144420",
   "users.rust-lang.org-topic-144416",
   "users.rust-lang.org-topic-144393",
@@ -7446,6 +7511,9 @@
   "users.rust-lang.org-topic-142387"
  ],
  "https://web.dev/feed.xml": [
+  "https://web.dev/blog/web-platform-11-2026?hl=en",
+  "https://web.dev/blog/web-platform-10-2026?hl=en",
+  "https://web.dev/blog/crux-experimental-soft-navs?hl=en",
   "https://web.dev/blog/web-platform-09-2026?hl=en",
   "https://web.dev/blog/baseline-digest-aug-2026?hl=en",
   "https://web.dev/blog/coding-agents-interop-proposals?hl=en",
@@ -7484,17 +7552,37 @@
   "https://www.allthingsdistributed.com/2025/12/a-little-bit-uncomfortable.html"
  ],
  "https://www.cisa.gov/cybersecurity-advisories/all.xml": [
+  "/node/25933",
+  "/node/25932",
+  "/node/25942",
+  "/node/25930",
+  "/node/25936",
+  "/node/25946",
+  "/node/25938",
+  "/node/25929",
+  "/node/25928",
+  "/node/25935",
+  "/node/25943",
+  "/node/25941",
+  "/node/25931",
+  "/node/25926",
+  "/node/25939",
+  "/node/25934",
+  "/node/25940",
+  "/node/25937",
+  "/node/25925",
+  "/node/25927",
   "/node/25923",
   "/node/25922",
-  "/node/25920",
+  "/node/25908",
   "/node/25913",
   "/node/25912",
-  "/node/25908",
   "/node/25910",
   "/node/25911",
   "/node/25909",
   "/node/25907",
   "/node/25918",
+  "/node/25920",
   "/node/25906",
   "/node/25893",
   "/node/25891",
@@ -7760,6 +7848,8 @@
   "https://www.lastweekinaws.com/?p=15077"
  ],
  "https://www.latent.space/feed": [
+  "urn:latent-space:post:post_f58d054c-a12a-475e-bd66-05e99bd712af",
+  "urn:latent-space:post:pod_ep_01a27bac-5d03-7344-8dac-17249e984ae7",
   "urn:latent-space:post:post_0e995492-33e0-404a-86df-4f14a17de875",
   "urn:latent-space:post:post_a31d579b-d44b-4d9c-bc4e-493469d27fff",
   "urn:latent-space:post:post_5629d44f-5edf-49cf-830d-7ceb70d30457",
@@ -7893,12 +7983,12 @@
   "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
   "https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts",
   "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration",
-  "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
   "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
-  "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+  "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
   "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
-  "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
+  "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
   "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+  "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
   "https://www.ncsc.gov.uk/blogs/why-threat-hunting-should-matter-to-every-board",
   "https://www.ncsc.gov.uk/news/ncsc-scheme-help-critical-organisations-test-their-cyber-defences",
   "https://www.ncsc.gov.uk/report/artificial-intelligence-and-cyber-intrusion",
@@ -7906,8 +7996,8 @@
   "https://www.ncsc.gov.uk/blogs/industry-concern-practical-action-value-working-regulators",
   "https://www.ncsc.gov.uk/news/critical-security-issue-affecting-php",
   "https://www.ncsc.gov.uk/blogs/introducing-new-ai-chapter-ncsc-research-problem-book",
-  "https://www.ncsc.gov.uk/blogs/post-quantum-updates-to-our-tls-guidance",
   "https://www.ncsc.gov.uk/guidance/using-tls-to-protect-data",
+  "https://www.ncsc.gov.uk/blogs/post-quantum-updates-to-our-tls-guidance",
   "https://www.ncsc.gov.uk/blogs/help-ncsc-understand-how-organisations-approach-external-attack-surface-risk",
   "https://www.ncsc.gov.uk/news/china-linked-actors-called-out-by-uk-and-international-partners-for-targeting-sensitive-data",
   "https://www.ncsc.gov.uk/blogs/managing-the-cyber-risk-of-agentic-ai",
@@ -7992,6 +8082,7 @@
   "https://ranthebuilder.cloud/blog/aws-re-invent-tips-tricks/"
  ],
  "https://www.schneier.com/feed/atom/": [
+  "https://www.schneier.com/?p=73153",
   "https://www.schneier.com/?p=73128",
   "https://www.schneier.com/?p=73115",
   "https://www.schneier.com/?p=72980",
@@ -8067,6 +8158,7 @@
   "https://www.schneier.com/?p=72687"
  ],
  "https://www.wiz.io/feed/rss.xml": [
+  "https://www.wiz.io/blog/nemesiis-aftermath-agentless-post-exploitation",
   "https://www.wiz.io/blog/zeroday-cloud-2026-hacking-competition-results",
   "https://www.wiz.io/blog/blocking-active-nemesiis-exploitation-with-the-wiz-sensor",
   "https://www.wiz.io/blog/introducing-wiz-supply-chain-gateway",
@@ -8265,7 +8357,6 @@
   "https://www.wiz.io/blog/introducing-wiz-ai-app",
   "https://www.wiz.io/blog/introducing-wiz-agents",
   "https://www.wiz.io/blog/ai-runtime-threat-detection-from-input-to-real-world-impact",
-  "https://www.wiz.io/blog/trivy-compromised-teampcp-supply-chain-attack",
-  "https://www.wiz.io/blog/twenty-years-of-cloud-security-research"
+  "https://www.wiz.io/blog/trivy-compromised-teampcp-supply-chain-attack"
  ]
 }

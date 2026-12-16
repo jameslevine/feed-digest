@@ -1,0 +1,117 @@
+<h2>Your stack</h2>
+<h3>Python 3.14</h3>
+<ul>
+<li><a href="https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available/">Python 3.16.0 alpha 3</a> is out, the first alpha past what's in <code>stack.yaml</code>, headlined by a new <code>??</code> fallback operator for None-coalescing.</li>
+</ul>
+<h3>EventBridge</h3>
+<ul>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-eks-event-notifications-eventbridge/">Amazon EKS now publishes cluster lifecycle events to EventBridge</a> (create/update/delete, version upgrades), useful for driving automation off cluster changes.</li>
+</ul>
+<h3>Amazon Bedrock</h3>
+<ul>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-haiku-india-cris/">Claude Haiku 5.5 is now reachable via India geographic cross-Region inference</a>, letting regulated customers keep inference requests inside India.</li>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/">Bedrock Guardrails gains four new AgentCore Policy effects</a> (redact/suppress/interrupt input or output), expressed in natural language and compiled to Dogwood policies.</li>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/">Churchill Downs scaled its Bedrock wagering assistant for Derby-day load</a> via throttling and caching tweaks, then rebuilt on AgentCore with evals.</li>
+</ul>
+<h3>Terraform</h3>
+<ul>
+<li>HashiCorp says its <a href="https://discuss.hashicorp.com/t/hcsec-2026-64-clarification-on-provider-release-security-and-resuming-automated-upgrades/78944">investigation into exposed provider signing keys found no evidence of compromise</a>, and automated provider upgrades are resuming.</li>
+<li><a href="https://platform.claude.com/docs/en/release-notes/overview#terraform-provider-object-arguments">A breaking change in the Claude Terraform provider</a> turns some arguments into objects; a plain string there now silently breaks <code>plan</code> instead of erroring.</li>
+</ul>
+<h3>GitHub Actions</h3>
+<ul>
+<li>A <a href="https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html">supply-chain attack on the bex-co/bex repo planted credential-harvesting hooks in CI scripts</a> to exfiltrate secrets through public GitHub Actions build logs.</li>
+</ul>
+<h3>GitHub Enterprise</h3>
+<ul>
+<li><a href="https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/">GitHub Enterprise Cloud data residency in India and Brazil is now GA</a>.</li>
+<li><a href="https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/">GitHub Enterprise Server 3.23 is GA</a> with new platform-wide capabilities.</li>
+</ul>
+<h3>Checkmarx</h3>
+<ul>
+<li>GitHub secret scanning <a href="https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/">adds detectors for Datadog v2 application keys and Siemens code tokens</a>, and <a href="https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/">on-demand scanning now covers VS Code Chat's Copilot sessions</a> (opt-in).</li>
+</ul>
+<h3>Source control practices</h3>
+<ul>
+<li>PRs get an <a href="https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/">Artifacts tab in public preview</a> for attaching analysis and demo evidence to a change.</li>
+<li><a href="https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/">Agent Merge in the cloud now auto-fixes review blockers</a> and is easier to roll out at scale.</li>
+<li><a href="https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/">Copilot Automations can now be copied between repos and shared by link</a>.</li>
+</ul>
+<h3>AWS Organizations and Control Tower</h3>
+<ul>
+<li>AWS published a <a href="https://aws.amazon.com/blogs/security/introducing-the-landing-zone-accelerator-on-aws-universal-configuration-and-lza-compliance-workbook/">Landing Zone Accelerator Universal Configuration and an updated LZA Compliance Workbook (v1.4.0)</a>, plus a new Controls Acceptance Testing Suite.</li>
+</ul>
+<h3>MCP</h3>
+<ul>
+<li><a href="https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-mcp-client-spans">API tracing now covers the Claude API's calls to your MCP servers</a> (initialize, tools/list, tools/call) as MCP client spans, with a traceparent your server can pick up.</li>
+</ul>
+<h3>Claude</h3>
+<ul>
+<li>Claude's <a href="https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-advisor-call-spans">OpenTelemetry tracing keeps widening</a>: advisor calls, Managed Agents compactions, the OpenAI-compatible endpoint, and Claude-on-Google-Cloud all now get spans.</li>
+<li><a href="https://platform.claude.com/docs/en/release-notes/overview#managed-agents-limited-sandbox-api-calls">Managed Agents sandboxes with limited network access now reject more API calls</a>, including calls using another org's key, in a staged rollout.</li>
+</ul>
+<h3>Claude Code</h3>
+<ul>
+<li><a href="https://code.claude.com/docs/en/changelog#2-1-348">2.1.348</a> passes prompt attachments (images/documents, with file paths) into <code>UserPromptSubmit</code> hooks, and adds keybindings for selecting text and opening links in fullscreen.</li>
+</ul>
+<h3>AI-DLC and AI-assisted development practices</h3>
+<ul>
+<li>GitHub Copilot added <a href="https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/">Moonshot AI's Kimi K3.1 Pro</a> while <a href="https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/">dropping several models, including Claude Haiku</a>, from most surfaces.</li>
+<li>Copilot <a href="https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/">computer use now runs on Linux and in cloud sessions</a>, running/testing/debugging apps without local setup.</li>
+<li><a href="https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/">Copilot Fusion used ~41% less energy per attempt than the runner-up on Terminal-Bench 4.1</a>.</li>
+</ul>
+<h3>Security (AI and cloud)</h3>
+<ul>
+<li>Four AWS bulletins worth a look if you use the services: auth bugs in <a href="https://aws.amazon.com/security/security-bulletins/rss/2026-217-aws/">Media Resource Manager</a> and <a href="https://aws.amazon.com/security/security-bulletins/rss/2026-218-aws/">Loom for AWS</a>, a storage-scoping bug in <a href="https://aws.amazon.com/security/security-bulletins/rss/2026-219-aws/">Amplify CLI's migration generator</a>, and a search-path hijack in <a href="https://aws.amazon.com/security/security-bulletins/rss/2026-220-aws/">AWS CLI v2 on Windows</a> — all patched.</li>
+<li>A <a href="https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html">suspected AI agent exploited a critical Citrix NetScaler flaw and stole configs in a six-hour attack</a>.</li>
+<li>A <a href="https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html">self-spreading "NemesIIS" worm is exploiting a critical ASP.NET RCE to infect IIS servers</a>; Wiz found it had already hit 6,000+ cloud hosts.</li>
+</ul>
+<h2>AWS</h2>
+<ul>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-synchronous-issuance/">AWS Private CA now supports synchronous certificate issuance and higher request rates</a>, helping with demand spikes during sign-ins or scale-out.</li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-resilience-hub-adds-three-new-capabilities/">AWS Resilience Hub adds automated dependency discovery, GenAI failure-mode analysis, and modular reporting</a>.</li>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/">A candid look at moving from Q&amp;A bots to chat agents in AWS Quick</a> covers what changes in engineering effort and economics.</li>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/">Taking an AI agent from prototype to production</a>: Fargate for code execution, S3 as a state store, to keep sensitive data off the internet.</li>
+</ul>
+<h2>AI and agents</h2>
+<ul>
+<li><a href="https://simonwillison.net/2026/Dec/16/datasette/">Datasette 1.0a49</a> adds column extraction (pull columns out to a new table via foreign key) and a new API.</li>
+<li><a href="https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/">Fly's Sprites 2.0 is now usable as a sandboxed code-execution environment for Datasette Agent</a>.</li>
+<li><a href="https://latent.space/p/harbor/">How Harbor — from the Terminal-Bench team — became a de facto standard for AI agent evals</a>.</li>
+</ul>
+<h2>JavaScript and TypeScript</h2>
+<ul>
+<li>This year's <a href="https://javascriptweekly.com/issues/815">State of JavaScript results show Vite has leapfrogged webpack</a>, among other shifts.</li>
+<li><a href="https://web.dev/blog/web-platform-11-2026?hl=en">New to the web platform in November</a>: a roundup of features that landed in stable and beta browsers.</li>
+</ul>
+<h2>React</h2>
+<ul>
+<li>Next.js shipped its <a href="https://nextjs.org/blog/december-2026-security-release">December 2026 security release</a>.</li>
+</ul>
+<h2>Java</h2>
+<ul>
+<li>JetBrains on its <a href="https://blog.jetbrains.com/blog/2026/12/15/redefining-the-ide-intelligence-delivered-everywhere/">IDE-intelligence strategy as agentic coding reduces time spent in the IDE</a>.</li>
+</ul>
+<h2>Rust</h2>
+<ul>
+<li><a href="https://users.rust-lang.org/t/replacing-flume-made-our-actor-mailboxes-faster/144452">Swapping a generic flume channel for a purpose-built single-receiver queue sped up actor mailboxes</a> in a Rust actor system.</li>
+<li><a href="https://users.rust-lang.org/t/isolyn-a-policy-driven-execution-engine-for-wasmtime-and-gvisor/144465">Isolyn, a new open-source policy-driven execution engine</a>, runs sandboxed workloads on Wasmtime or gVisor backends.</li>
+</ul>
+<h2>Microsoft (Azure DevOps, Teams, WSL)</h2>
+<ul>
+<li>Microsoft's <a href="https://devblogs.microsoft.com/microsoft365dev/secure-by-design-stay-in-control-of-isv-app-access-part-2/">"Secure by design" series on how SharePoint Embedded scopes ISV app access</a> to the tenant's own policies and identities.</li>
+</ul>
+<h2>Security</h2>
+<ul>
+<li>CISA <a href="https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog">added a VMware vCenter auth flaw and an ONLYOFFICE flaw to its Known Exploited Vulnerabilities catalog</a>.</li>
+<li>Krebs: <a href="https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/">cheap AI-based attack platforms are speeding up intrusions</a> and exposing long-neglected tech debt.</li>
+<li>Snyk on <a href="https://snyk.io/blog/planning-your-post-quantum-migration-snyk/">planning a post-quantum migration</a>: start with a cryptographic inventory, per NSA guidance.</li>
+</ul>
+<h2>Engineering practice</h2>
+<ul>
+<li>The Pragmatic Engineer on <a href="https://newsletter.pragmaticengineer.com/p/exact-deepdive">Exact</a>, a new "AI-native" language and framework for React Native-style apps, built almost solo in three months.</li>
+</ul>
+<h2>Feeds that failed</h2>
+<ul>
+<li>Platform Engineering (https://platformengineering.org/blog/rss.xml): feed failed to parse (XML syntax error).</li>
+</ul>

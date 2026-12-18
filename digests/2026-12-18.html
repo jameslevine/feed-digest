@@ -1,0 +1,133 @@
+<h2>Your stack</h2>
+<h3>uv</h3>
+<ul>
+<li><a href="https://pypi.org/project/uv/0.14.0/">uv 0.14.0</a> — Routine point release.</li>
+</ul>
+<h3>ruff</h3>
+<ul>
+<li><a href="https://pypi.org/project/ruff/0.17.8/">ruff 0.17.8</a> — Routine point release.</li>
+</ul>
+<h3>Linters and type checkers</h3>
+<ul>
+<li>Package bumps: <a href="https://pypi.org/project/ty/1.5.0/">ty 1.5.0</a> and <a href="https://pypi.org/project/semgrep/1.190.0/">semgrep 1.190.0</a>, both routine.</li>
+</ul>
+<h3>FastAPI</h3>
+<ul>
+<li>FastAPI <a href="https://pypi.org/project/fastapi/0.168.3/">0.168.3</a> (also <a href="https://pypi.org/project/fastapi/0.168.2/">0.168.2</a>) — routine releases.</li>
+</ul>
+<h3>boto3</h3>
+<ul>
+<li><a href="https://pypi.org/project/boto3/1.45.3/">boto3 1.45.3</a> — Routine point release.</li>
+</ul>
+<h3>AWS Lambda</h3>
+<ul>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/">Lambda layers now support tag-based access control</a> — layers are now taggable and gated by IAM ABAC policies.</li>
+<li><a href="https://aws.amazon.com/security/security-bulletins/rss/2026-226-aws/">CVE-2026-151627/151628 — OS command injection in CDK's Go/Python Lambda bundling</a> — update the affected CDK packages.</li>
+</ul>
+<h3>EventBridge</h3>
+<ul>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-eks-event-notifications-eventbridge/">Amazon EKS now publishes cluster lifecycle events to EventBridge</a> — create/update/delete and platform-version events can now drive automation.</li>
+</ul>
+<h3>Amazon Bedrock</h3>
+<ul>
+<li><a href="https://aws.amazon.com/blogs/security/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore/">Build a data-residency-compliant AI assistant with Bedrock AgentCore</a> — keeps prompts, output and query results inside one AWS Region.</li>
+</ul>
+<h3>GitHub Enterprise</h3>
+<ul>
+<li><a href="https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/">GitHub Code Quality now requires billing set up first</a> — on GitHub Team/Enterprise Cloud, before it can be enabled on private or internal repos.</li>
+</ul>
+<h3>Source control practices</h3>
+<ul>
+<li><a href="https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/">Rerun checks and manage reviews from the PR Overview page</a> — both actions move into the new pull request Overview UI (public preview).</li>
+</ul>
+<h3>MCP</h3>
+<ul>
+<li><a href="https://tanstack.com/blog/tanstack-source-private-beta">TanStack Source enters private beta</a> — a git forge built for AI agents, reachable via CLI, REST and MCP; CI never holds a secret.</li>
+<li><a href="https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/">GitHub's MCP server adds a list_code_quality_findings tool</a> — agents can now find and triage findings without you looking up numbers first.</li>
+<li><a href="https://blog.modelcontextprotocol.io/posts/swift-sdk-tier-1/">The official Swift SDK for MCP reaches Tier 1</a> — now fully-supported alongside the Python and TypeScript SDKs.</li>
+</ul>
+<h3>Claude</h3>
+<ul>
+<li><a href="https://latent.space/p/ainews-claude-conjectures/">Claude Conjectures: up to $100M to test hypotheses from 2.3M AI-generated leads</a> — plus a glimpse of an unreleased "Model 7."</li>
+<li><a href="https://platform.claude.com/docs/en/release-notes/overview#enterprise-frontier-safeguards-for-your-customers">Claude Platform adds Enterprise Frontier Safeguards (beta)</a> — approved companies can offer EFS to their own customers.</li>
+<li>Package bump: <a href="https://pypi.org/project/claude-agent-sdk/0.2.199/">claude-agent-sdk 0.2.199</a>.</li>
+</ul>
+<h3>Claude Code</h3>
+<ul>
+<li><a href="https://code.claude.com/docs/en/changelog#2-1-352">Claude Code 2.1.352</a> — adds <code>/code-review --stack</code> to review a branch and everything stacked on it in one run, findings grouped per branch; also per-parameter deny/ask rules for MCP tools.</li>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/">Agent-driven MLOps at GS Caltex</a> — built an agent on Claude Code and Bedrock to run many ML projects at once; onboarding time dropped sharply.</li>
+</ul>
+<h3>AI-DLC and AI-assisted development practices</h3>
+<ul>
+<li><a href="https://realpython.com/git-worktree-ai-agents/">How to Run Parallel AI Agents With Git Worktrees</a> — running several coding agents on separate worktrees, then comparing and resolving conflicts.</li>
+<li><a href="https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/">How GitHub Copilot Fusion picks a model</a> — plus notes on tuning code reviews and AI costs.</li>
+</ul>
+<h3>Security (AI and cloud)</h3>
+<ul>
+<li><a href="https://aws.amazon.com/blogs/security/manage-time-bound-access-to-customer-accounts-with-aws-iam-cross-organization-delegation-and-access/">AWS IAM Cross Organization Delegation and Access (CODA)</a> — time-bound access to customer accounts outside your own org, no permanent cross-account roles.</li>
+<li><a href="https://aws.amazon.com/security/security-bulletins/rss/2026-229-aws/">CVE-2026-150292/150370 — Strands Shell URL path scope enforcement gap</a> — credential-scope issue in the AWS agent framework's shell tool; fixed before 0.7.2.</li>
+<li><a href="https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html">Critical ServiceNow AI Platform bug under active exploitation</a> — CVE-2026-138442 (CVSS 9.3), unauthenticated RCE; patches are out.</li>
+<li><a href="https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/">GitHub secret risk assessments now show enterprise-wide public leaks</a> — even without Secret Protection enabled.</li>
+<li><a href="https://www.wiz.io/blog/introducing-wiz-supply-chain-gateway">Introducing Wiz Supply Chain Gateway</a> — blocks malicious npm/PyPI packages at install time, aimed at AI agents installing at machine speed.</li>
+</ul>
+
+<h2>Python</h2>
+<ul>
+<li><a href="https://realpython.com/prevent-python-sql-injection/">Preventing SQL Injection Attacks With Python</a> — parameterized queries, done safely.</li>
+<li><a href="https://realpython.com/flask-blueprint/">Use a Flask Blueprint to Architect Your Applications</a> — organizing an app into reusable components.</li>
+<li><a href="https://realpython.com/add-python-to-path/">How to Add Python to PATH</a> — what PATH is and why entry order matters.</li>
+</ul>
+<h2>JavaScript and TypeScript</h2>
+<ul>
+<li><a href="https://nodejs.org/en/blog/release/v26.15.1">Node.js 26.15.1 (LTS)</a> — patches a critical, unauthenticated RCE in <code>JSON.parse()</code>; upgrade if you're on Node 26.</li>
+</ul>
+<h2>React</h2>
+<ul>
+<li><a href="https://nextjs.org/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack">Deprecating webpack support as Next.js moves to Turbopack</a> — gone in Next.js 17 (early 2027); Next.js 16 LTS extended through late 2028.</li>
+</ul>
+<h2>Rust</h2>
+<ul>
+<li><a href="https://users.rust-lang.org/t/warden-an-open-source-linux-host-security-runtime-detection-agent-in-rust-co-re-ebpf/144525">Warden: an open-source Linux host security &amp; runtime detection agent</a> — new Rust + CO-RE eBPF project.</li>
+<li><a href="https://users.rust-lang.org/t/i-built-zidren-a-batteries-included-rust-web-framework-with-authentication-payments-orm-and-file-storage/144523">Zidren: a batteries-included Rust web framework</a> — auth, payments, ORM and file storage, Laravel/Django-style.</li>
+</ul>
+<h2>Go</h2>
+<ul>
+<li><a href="https://go.dev/blog/go-256ecc-pqc">Go, 256-bit ECC, and Post-Quantum Cryptography</a> — how the latest release follows NSA guidance toward post-quantum crypto.</li>
+</ul>
+<h2>Java</h2>
+<ul>
+<li><a href="https://blog.jetbrains.com/idea/2026/12/java-and-kotlin-by-intellij-idea-comes-to-neovim-an-early-holiday-gift/">Java and Kotlin by IntelliJ IDEA comes to Neovim</a> — IntelliJ's code intelligence reaches beyond the IDE, agents named as next.</li>
+</ul>
+<h2>IaC and DevOps</h2>
+<ul>
+<li><a href="https://aws.amazon.com/blogs/devops/aws-cloudformation-now-supports-stack-aliases-to-rename-stacks-without-recreating-them/">AWS CloudFormation now supports stack aliases</a> — rename a stack without deleting or recreating its resources.</li>
+</ul>
+<h2>AWS</h2>
+<ul>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/">Apache Iceberg materialized views build data lake pipelines in SQL</a> — precomputed views, queries up to 9x faster.</li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-detects-agentic-frameworks/">AWS WAF now detects Agentic Offensive Framework infrastructure</a> — flags IPs tied to AI-agent attack frameworks like ARTEX and Cairn.</li>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/">SageMaker AI optimizer: a new agentic experience</a> — describe a task and quality bar, an agent plans, tests models and runs experiments.</li>
+</ul>
+<h2>AI and agents</h2>
+<ul>
+<li><a href="https://simonwillison.net/2026/Dec/18/gilad-edelman/">Quoting Gilad Edelman</a> — on who AI-text detectors like Pangram actually protect: writers who don't cheat.</li>
+<li><a href="https://latent.space/p/top-5-ai-dev-trends-2026/">Top 5 AI Software Development Trends of 2026</a> — Latent Space's picks for the year's defining trends.</li>
+<li><a href="https://hamel.dev/blog/posts/benchmarks/">Lies, Damned Lies, and AI Benchmarks</a> — how misleading today's AI benchmarks can be.</li>
+</ul>
+<h2>Security</h2>
+<ul>
+<li><a href="https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html">1Password hack began with a fake job interview</a> — a stolen developer token led to unreviewed code and customer data theft.</li>
+<li><a href="https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz">Collaborating with Google DeepMind on Gemini Titanium</a> — a frontier cybersecurity model for AI pentesting and defense.</li>
+<li><a href="https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html">Hackers exploit critical Barracuda flaw to hijack email gateways and erase logs</a> — root access and persistence on ESG appliances.</li>
+</ul>
+<h2>Engineering practice</h2>
+<ul>
+<li><a href="https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go">The Pulse: Why did Outlook Email go down for 24 hours?</a> — inside Microsoft's largest-ever outage.</li>
+<li><a href="https://stripe.com/blog/atlas-10-year-census">The 10-year Stripe Atlas census: How AI is reshaping startups</a> — 1,000+ founders on how AI changed hiring, fundraising and spending.</li>
+</ul>
+
+<h2>Feeds that failed</h2>
+<ul>
+<li>Platform Engineering (IaC and DevOps): HTTP 404 Not Found</li>
+<li>Microsoft Teams Blog (what's new) (Microsoft (Azure DevOps, Teams, WSL)): feed did not parse as valid XML</li>
+</ul>

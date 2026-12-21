@@ -47,6 +47,22 @@
   "https://astral.sh/blog/announcing-astral-the-company-behind-ruff"
  ],
  "https://aws.amazon.com/about-aws/whats-new/recent/feed/": [
+  "ce2a3d1f35df05633b22f6975fcd0ec56ee018ff",
+  "60823cb0a471f6edd060c18eec318bb570f77800",
+  "d9f0fcc412c6f9d80fd573e88d47e1720967bf71",
+  "ab0b3782207eb8004c8e08d87337886dfb379000",
+  "7bee7cd5ef42bfe0f7db8d10578991b492e94f36",
+  "752b31fd336009ebb8790df21e46c032ce13ee5b",
+  "003dd78ce5baa56ab851ea19f19a0b31b4d0fddb",
+  "10b26cf3d86490ada873e11b562bc6ef94a7cfd5",
+  "e28d1f92dcddaadacd185313952361dd2cab66f0",
+  "0c17227a2f456d0ad570cb7d2c19230817a4de86",
+  "d95ba80f7dd6052e7d31f8d1847e7bcedbdcd432",
+  "5300d7742cf9a67f311bbd37058e6587f7cb4ab3",
+  "8425e3345920f11894a28c1a084d5f5f94fb3b4c",
+  "232d8e8d72621d51d7406ee1f505bddce0e911e0",
+  "1dfdd0500fbfd036692ae8a2370a13cf2187b2f9",
+  "f285c6436cdbc8c92fe64f8100056c1460b8b66b",
   "b80baed817d7a775dd8763b75be7cde6c9e72d82",
   "f0e0c68621422bab2e6665363bfb8ad9d9e48299",
   "117e69f651e6b851f328fbd3487f62e40c7acae0",
@@ -65,10 +81,10 @@
   "99533c80a562c1883978226f21de47d3469a4f21",
   "582201ae63121653654fded67b2cc3569142c1a5",
   "85ac144fb7b1624ab4fee49cd8115028ad0a139a",
-  "8d63022dee6668c61af4696822369b3fc58c92ae",
-  "68b888dfbba23b906ddf4a3860863c13ef18db3a",
   "d5b48d29b8b8d0eabdfd787e450140c1e770d1df",
   "caffa1541be86557a9f29ca3e5df22e202a7ce6a",
+  "68b888dfbba23b906ddf4a3860863c13ef18db3a",
+  "8d63022dee6668c61af4696822369b3fc58c92ae",
   "412f956f3138520fd9af2baa46ce309c3702482b",
   "44424cc9c6c6b049724424d371ab4080f8c01eae",
   "0b18934d3961c80e6ba0838e7c9105028dbc943c",
@@ -78,7 +94,6 @@
   "061bcb23fd108c276801203d1035a04109e57a13",
   "f92de52ebc4ef4d05dfcd0f8c771ce0b40d73e09",
   "ff90cded343a06b0b4c0e617861a501cd00400ce",
-  "003dd78ce5baa56ab851ea19f19a0b31b4d0fddb",
   "3738cb734cb5288918bb2e9aa61ab4cae9947c0f",
   "6d613c49595364017f6cfc8b8c8819188f6ed1a7",
   "7878d71b815350a65869ef05efd719a980102376",
@@ -129,9 +144,9 @@
   "adb02e18fb97038daca8d1fe202ec108bcd56cff",
   "4e77d1677110e1a6f17894f8ee7bdbe381125660",
   "724ff2d41d590af28bf0d37a48dcb81c070df842",
-  "bb69f164e6ce7ef2e8aa734524fd69c4136929c1",
   "190bc4d7b94827603e526ab3262b17dfcb901449",
   "e257ce15c8a6dce02d80c3afb36b2b409b9b41bd",
+  "bb69f164e6ce7ef2e8aa734524fd69c4136929c1",
   "03975967f9d6f735c2bb422505d65a5201a62ef5",
   "31ac849bd2b79094dbf420490d0ae481d73180d6",
   "99372ab53ddb94581737dbe27c0bceb821e3fd78",
@@ -231,22 +246,7 @@
   "c00edf882a7ed6b701461e075990cea14b722866",
   "66fa79ab3a2eda85b36fa81fc5f6f6c780888472",
   "3ae4a543a7497e2e1ec41aa560ff6e8be8849b74",
-  "bb0382b63ccbe2feb24702a414bd9c5ba54812db",
-  "e39d1fd2c183daa03df0d1887af8abddfd813094",
-  "864da979c045b5e595db76e05e9889d0a540dd00",
-  "a92ec7f2683b0f0a0b90bb8b3f81089783cf0865",
-  "fd9c908fa82524dcba8eda5c30e30fb94e40b7bd",
-  "b1e24734819b8442154aa6da6228dbda9657016f",
-  "f0e3f49a7ddcb56f2cc754f1059ed7e77c84cf7f",
-  "d64b7591d2687766b24e50a7852f53af51d31824",
-  "6db8d0d2153e47ff46dd07a5466a44fd26c616c6",
-  "0ef3f159d46f9258b0ca08f918de4ed71ce52921",
-  "a986abb82ce2a730000b463b25e15caf2dcf5bdd",
-  "2d5ed4bb7e11fb9339bd46643a85d0590725a14b",
-  "9726e8c0deb6ac49490db469347a3bdd3dbb9d86",
-  "e36ab93f7760abc0b3c56f94fbdcad03c0f89f70",
-  "3c9a5bf40b0415a6ec792cf54928f1e252e9ad46",
-  "6ba1805b15092e895b3fe58b6f76949086b7138c"
+  "bb0382b63ccbe2feb24702a414bd9c5ba54812db"
  ],
  "https://aws.amazon.com/blogs/architecture/feed/": [
   "55bf2044edd4890ffb2a9a14c9d418b8c4c17b44",
@@ -422,6 +422,7 @@
   "f530496389817aa7460be89a3363546afa37926a"
  ],
  "https://aws.amazon.com/blogs/database/feed/": [
+  "b32fbd2c2433de83720c2c6ca1e028331593c2f9",
   "4067b158855c9e36f6a960b2626f25095de82853",
   "b49f5e1b87c2d5c5c2b0bcf5cf38d3eaa98d4e68",
   "9783e02bfc05ac03e87298a98d6f64850854fd3f",
@@ -521,6 +522,7 @@
   "678fd745cc0a9a82d48b281eb21f9164dbfaffdb"
  ],
  "https://aws.amazon.com/blogs/devops/feed/": [
+  "b8a11302c5473f1d633405ac37888753b107c8ca",
   "4df1c682619050dd0523a10bdc515af388fc89de",
   "ca99a20f7886c6430e420e51083995f99cf3ded7",
   "47e0274d3171affed85af16cbcdfda8947dc8cbe",
@@ -591,6 +593,9 @@
   "bbe13e521e66b6786736bdcbba85614a9745c8c8"
  ],
  "https://aws.amazon.com/blogs/machine-learning/feed/": [
+  "63888c8a5f1e6315bb63b13283b84e96881fbdb1",
+  "71100dd8dd1c7fdaee58365af8d639a7aaac5a69",
+  "22181af5e9ee85ffd81190828796b88bce44778b",
   "3c93f9470cf4fc8ce9fb7f663fa0007869695b0a",
   "b8a5b6c4bac0e9cc78120cb6baa1567bceab2a00",
   "bef1777e0d406965051b9bf738e8969bfbe200bf",
@@ -787,12 +792,10 @@
   "0cbe16ca98bef589de7fcf6ba5ec623095bdb76d",
   "88d82f905624fb3ad149a635838dce2fbe49cc0c",
   "c348d5804487175a62b36b622fd99ec800d9aef8",
-  "6122eefc7690836dc43c93a6f5a9bd795f679f12",
-  "9a90cb3d7623d517b6c268aadcd85bbf56a68dde",
-  "54e8299bd0c441c1532fc17ed8f18dacc33ccc0d",
-  "a1587ec860fedf29e005f9336e493877ba832183"
+  "6122eefc7690836dc43c93a6f5a9bd795f679f12"
  ],
  "https://aws.amazon.com/blogs/mt/feed/": [
+  "36ebf60bac639e7824e6fa4180b0eb9a49b3719f",
   "b3e7c6132f0d6f9e930c2e118882c067dd7341ac",
   "7e5214e78ca03d0ef4e9d070a982dd2a30bd268e",
   "ae4e52184616ce4547cd95481df638889e153233",
@@ -871,6 +874,8 @@
   "63dd987a8d933e5b84e0bf4cb8bc8c46b4d9e48e"
  ],
  "https://aws.amazon.com/blogs/security/feed/": [
+  "560bd2d0e4c6c471c99e2e2a6a74954087fd89eb",
+  "b9848c66d1fb1bcfd4b7d9bda6b90c839c5ef5be",
   "83cc46a219419b3db5b05aa778003ff606b45124",
   "eea6fdafaaeb98e073283e4d70b3220df22f4019",
   "ef1f4c0f040bc856e61dc4cf7c05f385a8ae6d1a",
@@ -964,11 +969,6 @@
   "555e8565e54f8f43d91646c2e8050b96bb6d2554"
  ],
  "https://aws.amazon.com/security/security-bulletins/rss/feed/": [
-  "6eca7f8d234e86659ea0d8e5f4fbe56e266ee52a",
-  "30e7f0996303be5c9708cf4dea67bd74b30915c3",
-  "747ba5b206817f8e55c9e3c7ceb816e1ac62a487",
-  "7bedd81a1a73f1fd322a17bc65eeed2521941b93",
-  "cfeba5977006e50e5ee07f6e8c4c73579bb43580",
   "e81362c00ed482c70f5cb588e981b967d9fc9da2",
   "471b8a55f905a6997b7ba012273a1553373dd6c9",
   "62bedc357987cfe52bfd7c4beb3a8bd56539119e",
@@ -992,6 +992,15 @@
   "1eb12711994dc55f5ad413395c5e64aada9ee0be",
   "d663e9c98025f18be8c6e5fc11aff4f971770acb",
   "ddb89df52d71863e5084ee5b43cdf5e6826226d0",
+  "57290e188b7517f771f50d53d911945fdf292e87",
+  "118f7ca6fcae4c184091b89999981347107b04ca",
+  "5ee6f2d56d479eaa419ede797e0b1c8df129dfe1",
+  "f08fd54035984affbd3e93ec4d132a9c01ee8f72",
+  "6eca7f8d234e86659ea0d8e5f4fbe56e266ee52a",
+  "30e7f0996303be5c9708cf4dea67bd74b30915c3",
+  "747ba5b206817f8e55c9e3c7ceb816e1ac62a487",
+  "7bedd81a1a73f1fd322a17bc65eeed2521941b93",
+  "cfeba5977006e50e5ee07f6e8c4c73579bb43580",
   "9f9f944f0f5c6173b9f6b99610e3d5de627e35e0",
   "363224a36d22be68a4c56dcda19773c33910ad8e",
   "9192d6ceab487cb79480c97c8eed74e1b3d36cf5",
@@ -1159,11 +1168,7 @@
   "9a41b86d4d6786ee42ba514d571f1bab09e58cf3",
   "dae36683a23c5be1d2a2ba15597291a12fc03766",
   "be5fe36c31418cc13a6cdec7b3854a43b7a0d01f",
-  "fc72305d6fa73928de5a5278d918b06c5ee71268",
-  "b5124159e3326f45eae7d6f5f1002322a3faf92e",
-  "f27b1e7453530d36dee67eba2dc091c166310292",
-  "56b57968e580bf11f441ecf31a5b8a9afe448a88",
-  "7508e4544fcccf81041fa1786a819a3a7ef0fcd0"
+  "fc72305d6fa73928de5a5278d918b06c5ee71268"
  ],
  "https://blog.jetbrains.com/idea/feed/": [
   "https://blog.jetbrains.com/?post_type=idea&p=767737",
@@ -1296,6 +1301,7 @@
   "https://blog.python.org/2025/10/python-3150-alpha-1/"
  ],
  "https://blog.rust-lang.org/feed.xml": [
+  "https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/",
   "https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4/",
   "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/",
   "https://blog.rust-lang.org/2026/11/16/enabling-parallel-frontend-on-nightly/",
@@ -1369,6 +1375,7 @@
   "https://blog.trailofbits.com/2026/06/12/factoring-short-sleeve-rsa-keys-with-polynomials/"
  ],
  "https://bun.sh/rss.xml": [
+  "https://bun.com/blog/bun-v1.5",
   "https://bun.com/blog/bun-v1.4.5",
   "https://bun.com/blog/bun-v1.4.4",
   "https://bun.com/blog/bun-v1.4.3",
@@ -1780,6 +1787,7 @@
   "https://staging.checkmarx.com/?p=114955"
  ],
  "https://code.claude.com/docs/en/changelog/rss.xml": [
+  "4d150bf4f91b3190",
   "69054aac70389755",
   "3ba61cfcfeab55d7",
   "b3b4cc212e9128d3",
@@ -2642,6 +2650,7 @@
   "https://fasterthanli.me/articles/cracking-electron-apps-open"
  ],
  "https://feed.infoq.com/java/": [
+  "https://www.infoq.com/articles/large-json-payloads-async-fan-out-gc-spikes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Java",
   "https://www.infoq.com/news/2026/12/java-news-roundup-dec07-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Java",
   "https://www.infoq.com/news/2026/12/netflix-ja-java-module-toolchain/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Java",
   "https://www.infoq.com/news/2026/12/quarkus-4-0/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Java",
@@ -2675,6 +2684,10 @@
   "https://www.infoq.com/news/2026/10/spring-news-roundup-oct19-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Java"
  ],
  "https://feeds.feedblitz.com/baeldung": [
+  "https://www.baeldung.com/?p=205752",
+  "https://www.baeldung.com/?p=205756",
+  "https://www.baeldung.com/?p=205740",
+  "https://www.baeldung.com/?p=205714",
   "https://www.baeldung.com/?p=205701",
   "https://www.baeldung.com/?p=205640",
   "https://www.baeldung.com/?p=205643",
@@ -2714,6 +2727,16 @@
   "https://www.baeldung.com/?p=205165"
  ],
  "https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+  "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+  "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+  "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+  "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+  "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+  "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+  "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+  "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+  "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
   "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
   "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
   "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
@@ -2903,17 +2926,7 @@
   "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
   "https://thehackernews.com/2026/10/tailscale-patches-ssh-flaws-that-could.html",
   "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
-  "https://thehackernews.com/2026/10/monstercloud-owner-accused-of-billing.html",
-  "https://thehackernews.com/2026/11/whatsapp-patches-3-security-flaws.html",
-  "https://thehackernews.com/2026/10/php2shell-what-actually-protects-you.html",
-  "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
-  "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-  "https://thehackernews.com/2026/10/how-financial-services-companies-can.html",
-  "https://thehackernews.com/2026/11/threatsday-gpt-62-jailbreak-flaws.html",
-  "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
-  "https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html",
-  "https://thehackernews.com/2026/11/signal-blocks-ai-agents-from-reading.html",
-  "https://thehackernews.com/2026/11/lnbits-urges-all-operators-to-shut-down.html"
+  "https://thehackernews.com/2026/10/monstercloud-owner-accused-of-billing.html"
  ],
  "https://genai.owasp.org/feed/": [
   "https://genai.owasp.org/?p=58193",
@@ -3074,6 +3087,11 @@
   "https://git.github.io/rev_news/2015/03/25/edition-1/"
  ],
  "https://github.blog/changelog/feed/": [
+  "https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
+  "https://github.blog/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
+  "https://github.blog/changelog/2026-12-18-gemini-helium-in-github-copilot",
+  "https://github.blog/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
+  "https://github.blog/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
   "https://github.blog/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
   "https://github.blog/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
   "https://github.blog/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
@@ -3268,14 +3286,14 @@
   "https://github.blog/changelog/2026-11-19-enterprise-live-migrations-from-azure-devops-generally-available",
   "https://github.blog/changelog/2026-11-05-usage-metrics-api-adds-code-review-details-and-addressed-rate",
   "https://github.blog/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
-  "https://github.blog/changelog/2026-11-02-security-risk-assessments-include-repository-protection-status",
-  "https://github.blog/changelog/2026-10-09-improved-detection-for-withdrawn-dependabot-alerts",
-  "https://github.blog/changelog/2026-10-26-github-copilot-fusion-now-supports-selection-of-local-models",
-  "https://github.blog/changelog/2026-10-20-automate-more-enterprise-workflows-with-github-apps",
-  "https://github.blog/changelog/2026-11-19-improvements-on-the-pull-request-overview-in-public-preview",
-  "https://github.blog/changelog/2026-11-18-security-risk-assessments-run-automatically-on-github-team"
+  "https://github.blog/changelog/2026-11-02-security-risk-assessments-include-repository-protection-status"
  ],
  "https://github.blog/changelog/label/actions/feed/": [
+  "https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
+  "https://github.blog/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
+  "https://github.blog/changelog/2026-12-18-gemini-helium-in-github-copilot",
+  "https://github.blog/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
+  "https://github.blog/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
   "https://github.blog/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
   "https://github.blog/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
   "https://github.blog/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
@@ -3365,6 +3383,11 @@
   "https://github.blog/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview"
  ],
  "https://github.blog/changelog/label/dependabot/feed/": [
+  "https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
+  "https://github.blog/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
+  "https://github.blog/changelog/2026-12-18-gemini-helium-in-github-copilot",
+  "https://github.blog/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
+  "https://github.blog/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
   "https://github.blog/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
   "https://github.blog/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
   "https://github.blog/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
@@ -3438,6 +3461,11 @@
   "https://github.blog/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview"
  ],
  "https://github.blog/changelog/label/enterprise/feed/": [
+  "https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
+  "https://github.blog/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
+  "https://github.blog/changelog/2026-12-18-gemini-helium-in-github-copilot",
+  "https://github.blog/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
+  "https://github.blog/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
   "https://github.blog/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
   "https://github.blog/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
   "https://github.blog/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
@@ -3511,6 +3539,11 @@
   "https://github.blog/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview"
  ],
  "https://github.blog/changelog/label/security-and-compliance/feed/": [
+  "https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
+  "https://github.blog/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
+  "https://github.blog/changelog/2026-12-18-gemini-helium-in-github-copilot",
+  "https://github.blog/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
+  "https://github.blog/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
   "https://github.blog/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
   "https://github.blog/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
   "https://github.blog/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
@@ -3584,6 +3617,7 @@
   "https://github.blog/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview"
  ],
  "https://github.blog/feed/": [
+  "https://github.blog/adding-custom-codeql-queries-to-code-scanning",
   "https://github.blog/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
   "https://github.blog/how-to-use-evals-to-make-github-copilot-more-effective",
   "https://github.blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
@@ -3651,6 +3685,7 @@
   "https://github.blog/?p=100077"
  ],
  "https://github.blog/security/feed/": [
+  "https://github.blog/adding-custom-codeql-queries-to-code-scanning",
   "https://github.blog/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
   "https://github.blog/how-to-use-evals-to-make-github-copilot-more-effective",
   "https://github.blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
@@ -3709,6 +3744,7 @@
   "tag:blog.golang.org,2013:blog.golang.org/goroutine-leak-profiles"
  ],
  "https://golangweekly.com/rss/": [
+  "https://golangweekly.com/issues/629",
   "https://golangweekly.com/issues/628",
   "https://golangweekly.com/issues/627",
   "https://golangweekly.com/issues/626",
@@ -3724,6 +3760,7 @@
   "https://golangweekly.com/issues/618"
  ],
  "https://googleprojectzero.blogspot.com/feeds/posts/default": [
+  "https://projectzero.google/2026/12/linux-ip-concurrency",
   "https://projectzero.google/2026/12/ubiquitous-binary-zip",
   "https://projectzero.google/2026/11/virtualbox-process-hardening",
   "https://projectzero.google/2026/11/disclosure-policy",
@@ -3745,14 +3782,20 @@
   "https://hamel.dev/blog/posts/claude-auto-evals/",
   "https://hamel.dev/blog/posts/evals-faq/",
   "https://hamel.dev/",
+  "https://hamel.dev/",
   "https://hamel.dev/blog/posts/eval-smell/",
   "https://hamel.dev/blog/posts/revenge/",
   "https://hamel.dev/blog/posts/evals-skills/",
   "https://hamel.dev/blog/posts/ai-stack/",
   "https://hamel.dev/blog/posts/eval-tools/",
+  "https://hamel.dev/",
+  "https://hamel.dev/",
   "https://hamel.dev/blog/posts/field-guide/",
+  "https://hamel.dev/",
+  "https://hamel.dev/",
   "https://hamel.dev/blog/posts/audience/",
   "https://hamel.dev/blog/posts/llm-judge/",
+  "https://hamel.dev/",
   "https://hamel.dev/blog/posts/course/",
   "https://hamel.dev/blog/posts/drift/"
  ],
@@ -4616,6 +4659,9 @@
   "https://peps.python.org/pep-0847/"
  ],
  "https://platform.claude.com/docs/en/release-notes/feed.xml": [
+  "https://platform.claude.com/docs/en/release-notes/overview#mcp-tool-images-beta",
+  "https://platform.claude.com/docs/en/release-notes/overview#p-384-tls-certificates",
+  "https://platform.claude.com/docs/en/release-notes/overview#plugins-api-synced-updates-wait-for-scan",
   "https://platform.claude.com/docs/en/release-notes/overview#enterprise-frontier-safeguards-for-your-customers",
   "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-out-of-beta",
   "https://platform.claude.com/docs/en/release-notes/overview#activity-feed-telemetry-destination-urls",
@@ -4812,10 +4858,7 @@
   "https://platform.claude.com/docs/en/release-notes/overview#march-31st-2025",
   "https://platform.claude.com/docs/en/release-notes/overview#february-27th-2025",
   "https://platform.claude.com/docs/en/release-notes/overview#february-24th-2025",
-  "https://platform.claude.com/docs/en/release-notes/overview#february-10th-2025",
-  "https://platform.claude.com/docs/en/release-notes/overview#january-31st-2025",
-  "https://platform.claude.com/docs/en/release-notes/overview#january-23rd-2025",
-  "https://platform.claude.com/docs/en/release-notes/overview#january-21st-2025"
+  "https://platform.claude.com/docs/en/release-notes/overview#february-10th-2025"
  ],
  "https://platformengineering.org/blog/rss.xml": [
   "https://platformengineering.org/blog/ai-software-factory-next-stage-evolution-of-platforms",
@@ -4998,6 +5041,7 @@
   "tag:blogger.com,1999:blog-8520.post-7529007532513813817"
  ],
  "https://pypi.org/rss/project/anthropic/releases.xml": [
+  "https://pypi.org/project/anthropic/2.23.0/",
   "https://pypi.org/project/anthropic/2.22.0/",
   "https://pypi.org/project/anthropic/2.21.0/",
   "https://pypi.org/project/anthropic/2.20.0/",
@@ -5162,6 +5206,8 @@
   "https://pypi.org/project/bandit/0.15.1/"
  ],
  "https://pypi.org/rss/project/boto3/releases.xml": [
+  "https://pypi.org/project/boto3/1.45.5/",
+  "https://pypi.org/project/boto3/1.45.4/",
   "https://pypi.org/project/boto3/1.45.3/",
   "https://pypi.org/project/boto3/1.45.2/",
   "https://pypi.org/project/boto3/1.45.1/",
@@ -5312,6 +5358,7 @@
   "https://pypi.org/project/checkov/3.3.3/"
  ],
  "https://pypi.org/rss/project/claude-agent-sdk/releases.xml": [
+  "https://pypi.org/project/claude-agent-sdk/0.2.200/",
   "https://pypi.org/project/claude-agent-sdk/0.2.199/",
   "https://pypi.org/project/claude-agent-sdk/0.2.198/",
   "https://pypi.org/project/claude-agent-sdk/0.2.197/",
@@ -5578,6 +5625,7 @@
   "https://pypi.org/project/httpx/0.15.1/"
  ],
  "https://pypi.org/rss/project/mcp/releases.xml": [
+  "https://pypi.org/project/mcp/2.4.0/",
   "https://pypi.org/project/mcp/2.3.0/",
   "https://pypi.org/project/mcp/2.2.0/",
   "https://pypi.org/project/mcp/1.30.0/",
@@ -6327,6 +6375,7 @@
   "https://react.dev/blog/2020/12/21/data-fetching-with-react-server-components"
  ],
  "https://react.statuscode.com/rss": [
+  "https://react.statuscode.com/issues/502",
   "https://react.statuscode.com/issues/501",
   "https://react.statuscode.com/issues/500",
   "https://react.statuscode.com/issues/499",
@@ -6342,27 +6391,28 @@
   "https://react.statuscode.com/issues/495"
  ],
  "https://realpython.com/atom.xml": [
-  "https://realpython.com/python-complex-numbers/",
-  "https://realpython.com/add-python-to-path/",
-  "https://realpython.com/embedded-python/",
-  "https://realpython.com/prevent-python-sql-injection/",
-  "https://realpython.com/tic-tac-toe-python/",
-  "https://realpython.com/flask-blueprint/",
-  "https://realpython.com/python-django-blog/",
-  "https://realpython.com/visualizing-python-plt-scatter/",
-  "https://realpython.com/git-worktree-ai-agents/",
-  "https://realpython.com/pandas-python-explore-dataset/",
-  "https://realpython.com/quizzes/add-python-to-path/",
-  "https://realpython.com/quizzes/structuring-python-application/",
+  "https://realpython.com/python-deque/",
+  "https://realpython.com/python-https/",
+  "https://realpython.com/python-sum-function/",
+  "https://realpython.com/invalid-syntax-python/",
+  "https://realpython.com/build-llm-rag-chatbot-with-langchain/",
+  "https://realpython.com/python-testing/",
+  "https://realpython.com/huggingface-transformers/",
+  "https://realpython.com/pytest-python-testing/",
+  "https://realpython.com/nicegui/",
+  "https://realpython.com/python-http-server/",
+  "https://realpython.com/quizzes/asynchronous-tasks-with-django-and-celery/",
+  "https://realpython.com/quizzes/python-continuous-integration/",
+  "https://realpython.com/quizzes/django-migrations-a-primer/",
+  "https://realpython.com/podcasts/rpp/323/",
+  "https://realpython.com/quizzes/prevent-python-sql-injection/",
   "https://realpython.com/quizzes/git-worktree-ai-agents/",
-  "https://realpython.com/quizzes/python-developer-career-javascript/",
+  "https://realpython.com/quizzes/structuring-python-application/",
+  "https://realpython.com/quizzes/add-python-to-path/",
   "https://realpython.com/quizzes/python-coding-interviews-tips-best-practices/",
-  "https://realpython.com/quizzes/generate-images-openai/",
   "https://realpython.com/quizzes/prompt-injection-python/",
+  "https://realpython.com/quizzes/python-developer-career-javascript/",
   "https://realpython.com/courses/understanding-python-namespace-packages/",
-  "https://realpython.com/quizzes/how-to-implement-python-stack/",
-  "https://realpython.com/quizzes/build-llm-rag-chatbot-with-langchain/",
-  "https://realpython.com/quizzes/flask-connexion-rest-api/",
   "https://realpython.com/podcasts/rpp/322/",
   "https://realpython.com/courses/using-python-for-data-analysis/",
   "https://realpython.com/podcasts/rpp/321/",
@@ -6371,8 +6421,8 @@
   "https://realpython.com/courses/build-ai-agent-scratch-python/",
   "https://realpython.com/courses/getting-started-with-git/",
   "https://realpython.com/podcasts/rpp/319/",
-  "https://realpython.com/courses/coding-interview-practice-prefix-sums-binary-search/",
   "https://realpython.com/courses/coding-interview-practice-hashing-two-pointers-sliding-windows/",
+  "https://realpython.com/courses/coding-interview-practice-prefix-sums-binary-search/",
   "https://realpython.com/podcasts/rpp/318/",
   "https://realpython.com/courses/converting-documents-markdown-markitdown/",
   "https://realpython.com/podcasts/rpp/317/",
@@ -6381,7 +6431,6 @@
   "https://realpython.com/podcasts/rpp/316/",
   "https://realpython.com/podcasts/rpp/315/",
   "https://realpython.com/podcasts/rpp/314/",
-  "https://realpython.com/podcasts/rpp/313/",
   "https://realpython.com/learning-paths/fastapi/",
   "https://realpython.com/learning-paths/python-game-development/",
   "https://realpython.com/learning-paths/llm-application-development-python/",
@@ -6392,6 +6441,21 @@
   "https://realpython.com/learning-paths/test-your-python-apps/",
   "https://realpython.com/learning-paths/exception-handling-logging-debugging/",
   "https://realpython.com/learning-paths/standard-library-modules-you-should-know/",
+  "https://realpython.com/python-complex-numbers/",
+  "https://realpython.com/add-python-to-path/",
+  "https://realpython.com/embedded-python/",
+  "https://realpython.com/prevent-python-sql-injection/",
+  "https://realpython.com/tic-tac-toe-python/",
+  "https://realpython.com/flask-blueprint/",
+  "https://realpython.com/python-django-blog/",
+  "https://realpython.com/visualizing-python-plt-scatter/",
+  "https://realpython.com/git-worktree-ai-agents/",
+  "https://realpython.com/pandas-python-explore-dataset/",
+  "https://realpython.com/quizzes/generate-images-openai/",
+  "https://realpython.com/quizzes/how-to-implement-python-stack/",
+  "https://realpython.com/quizzes/build-llm-rag-chatbot-with-langchain/",
+  "https://realpython.com/quizzes/flask-connexion-rest-api/",
+  "https://realpython.com/podcasts/rpp/313/",
   "https://realpython.com/python-supply-chain-security/",
   "https://realpython.com/working-with-files-in-python/",
   "https://realpython.com/python-project-for-agentic-coding/",
@@ -6436,7 +6500,6 @@
   "https://realpython.com/binary-search-python/",
   "https://realpython.com/quizzes/advanced-git-for-pythonistas/",
   "https://realpython.com/python-pyqt-qthread/",
-  "https://realpython.com/huggingface-transformers/",
   "https://realpython.com/python-first-steps/",
   "https://realpython.com/c-for-python-programmers/",
   "https://realpython.com/python-scipy-linalg/",
@@ -6496,7 +6559,6 @@
   "https://realpython.com/python-pandas-tricks/",
   "https://realpython.com/python-scipy-cluster-optimize/",
   "https://realpython.com/python-news-october-2026/",
-  "https://realpython.com/nicegui/",
   "https://realpython.com/introduction-to-python-generators/",
   "https://realpython.com/quizzes/whats-new-in-python-315/",
   "https://realpython.com/quizzes/tell-your-tech-career-story-interviews/",
@@ -6518,7 +6580,6 @@
   "https://realpython.com/python-httpx/",
   "https://realpython.com/quizzes/pyrefly-python/",
   "https://realpython.com/pipenv-guide/",
-  "https://realpython.com/build-llm-rag-chatbot-with-langchain/",
   "https://realpython.com/django-migrations-a-primer/",
   "https://realpython.com/python315-frozendict/",
   "https://realpython.com/python-nltk-sentiment-analysis/",
@@ -6529,21 +6590,10 @@
   "https://realpython.com/quizzes/agentic-loop/",
   "https://realpython.com/qt-designer-python/",
   "https://realpython.com/digging-deeper-into-migrations/",
-  "https://realpython.com/nltk-nlp-python/",
-  "https://realpython.com/quizzes/python-send-email-update/",
-  "https://realpython.com/python-logging/",
-  "https://realpython.com/quizzes/python-conditional-statements/",
-  "https://realpython.com/quizzes/nuitka/",
-  "https://realpython.com/quizzes/python-supply-chain-security/",
-  "https://realpython.com/quizzes/sdd-openspec/",
-  "https://realpython.com/courses/python-itertools-by-example/",
-  "https://realpython.com/quizzes/understanding-python-namespace-packages/",
-  "https://realpython.com/quizzes/jupyter-notebook-introduction/",
-  "https://realpython.com/quizzes/working-json-data-python/",
-  "https://realpython.com/python-pass/",
-  "https://realpython.com/asynchronous-tasks-with-django-and-celery/"
+  "https://realpython.com/nltk-nlp-python/"
  ],
  "https://securitylabs.datadoghq.com/rss/feed.xml": [
+  "https://securitylabs.datadoghq.com/articles/oracle24shell-pre-authentication-rce-oracle-database/",
   "https://securitylabs.datadoghq.com/articles/introducing-kangal-open-source-macos-forensics/",
   "https://securitylabs.datadoghq.com/articles/nemesiis-exploitation-and-detection/",
   "https://securitylabs.datadoghq.com/articles/entra-access-packages-part-3-security/",
@@ -6630,11 +6680,22 @@
   "https://securitylabs.datadoghq.com/articles/agent-id-blueprint-blast-radius/"
  ],
  "https://simonwillison.net/atom/everything/": [
+  "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+  "https://simonwillison.net/2026/Dec/19/datasette-io/",
+  "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+  "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+  "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+  "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+  "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+  "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+  "https://simonwillison.net/2026/Dec/18/hang-xu/",
+  "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
   "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
   "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
   "https://simonwillison.net/2026/Dec/17/datasette-paper/",
   "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
   "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+  "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
   "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
   "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
   "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
@@ -6818,18 +6879,7 @@
   "https://simonwillison.net/2026/Oct/28/vibe-game-development/",
   "https://simonwillison.net/2026/Nov/3/datasette-agent/",
   "https://simonwillison.net/2026/Nov/9/details-summary/",
-  "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
-  "https://simonwillison.net/2026/Oct/26/webframe-evaluation/",
-  "https://simonwillison.net/2026/Oct/8/ttok/",
-  "https://simonwillison.net/2026/Oct/1/matthew-green/",
-  "https://simonwillison.net/2026/Oct/3/default-hard-budget-caps/",
-  "https://simonwillison.net/2026/Nov/1/kyle-kingsbury/",
-  "https://simonwillison.net/2026/Oct/10/the-new-york-times/",
-  "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/",
-  "https://simonwillison.net/2026/Dec/9/running-local-llms/",
-  "https://simonwillison.net/2026/Oct/1/pwasm/",
-  "https://simonwillison.net/2026/Dec/2/datasette-charts/",
-  "https://simonwillison.net/2026/Oct/15/chirp-pong/"
+  "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/"
  ],
  "https://simonwillison.net/tags/prompt-injection.atom": [
   "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
@@ -6865,6 +6915,8 @@
   "https://simonwillison.net/2025/Nov/4/mcp-colors/"
  ],
  "https://snyk.io/blog/feed/": [
+  "https://snyk.io/blog/evo-cbom-post-quantum-benchmark/",
+  "https://snyk.io/blog/evaluate-agentic-development-security-tools-forrester/",
   "https://snyk.io/blog/building-snyk-software-factory-ai-agents/",
   "https://snyk.io/blog/planning-your-post-quantum-migration-snyk/",
   "https://snyk.io/blog/contained-and-visible-bringing-agentic-development-security-and-dependency-firewall-into-docker/",
@@ -7062,11 +7114,13 @@
   "https://snyk.io/blog/see-snyk-and-github-in-action-at-github-universe/",
   "https://snyk.io/blog/manage-drift-from-manual-changes-terraform/",
   "https://snyk.io/blog/angularjs-security/",
-  "https://snyk.io/blog/the-cost-of-a-security-breach/",
-  "https://snyk.io/blog/a-technical-analysis-of-the-capital-one-cloud-misconfiguration-breach/",
-  "https://snyk.io/blog/helping-developers-prioritize-security-backlog/"
+  "https://snyk.io/blog/the-cost-of-a-security-breach/"
  ],
  "https://spring.io/blog.atom": [
+  "https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now",
+  "https://spring.io/blog/2026/12/18/spring-cloud-2025-1-6-has-been-released",
+  "https://spring.io/blog/2026/12/18/spring-cloud-2026-0-1-has-been-released",
+  "https://spring.io/blog/2026/12/18/spring-amqp-4-2-1-available",
   "https://spring.io/blog/2026/12/17/spring-batch-6",
   "https://spring.io/blog/2026/12/17/spring-ws-5-1-1-and-5-0-5-available-now",
   "https://spring.io/blog/2026/12/17/a-bootiful-podcast-ben-hale",
@@ -7135,11 +7189,12 @@
   "https://spring.io/blog/2026/10/01/a-bootiful-podcast-andres-almiray"
  ],
  "https://stripe.com/blog/feed.rss": [
+  "https://stripe.com/blog/introducing-stripe-vault",
   "https://stripe.com/blog/atlas-10-year-census",
   "https://stripe.com/blog/giving-tuesday-2026-on-stripe-and-four-new-ways-nonprofits-can-build-for-2027",
   "https://stripe.com/blog/expanding-stripe-radar-to-protect-ai-companies-from-token-abuse",
-  "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data",
   "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet",
+  "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data",
   "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026",
   "https://stripe.com/blog/pqc",
   "https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program",
@@ -7465,8 +7520,11 @@
   "2017-01-tokio-0-1"
  ],
  "https://users.rust-lang.org/c/announcements/6.rss": [
+  "users.rust-lang.org-topic-144603",
+  "users.rust-lang.org-topic-144569",
+  "users.rust-lang.org-topic-144559",
+  "users.rust-lang.org-topic-144535",
   "users.rust-lang.org-topic-144525",
-  "users.rust-lang.org-topic-144523",
   "users.rust-lang.org-topic-144492",
   "users.rust-lang.org-topic-144490",
   "users.rust-lang.org-topic-144465",
@@ -7487,6 +7545,7 @@
   "users.rust-lang.org-topic-144268",
   "users.rust-lang.org-topic-144232",
   "users.rust-lang.org-topic-144221",
+  "users.rust-lang.org-topic-144523",
   "users.rust-lang.org-topic-144217",
   "users.rust-lang.org-topic-144195",
   "users.rust-lang.org-topic-144185",
@@ -7677,6 +7736,7 @@
   "https://www.allthingsdistributed.com/2026/02/a-chat-with-byron-cook-on-automated-reasoning-and-trust-in-ai-systems.html"
  ],
  "https://www.cisa.gov/cybersecurity-advisories/all.xml": [
+  "/node/25999",
   "/node/25976",
   "/node/25978",
   "/node/25975",
@@ -7687,26 +7747,26 @@
   "/node/25982",
   "/node/25973",
   "/node/25979",
-  "/node/25974",
   "/node/25977",
+  "/node/25974",
   "/node/25971",
-  "/node/25942",
-  "/node/25927",
   "/node/25933",
   "/node/25937",
-  "/node/25946",
   "/node/25940",
+  "/node/25946",
   "/node/25934",
   "/node/25939",
-  "/node/25943",
-  "/node/25930",
-  "/node/25941",
   "/node/25926",
+  "/node/25942",
+  "/node/25930",
   "/node/25931",
   "/node/25938",
   "/node/25929",
   "/node/25928",
   "/node/25935",
+  "/node/25943",
+  "/node/25941",
+  "/node/25927",
   "/node/25869",
   "/node/25742",
   "/node/25582",
@@ -7986,6 +8046,9 @@
   "https://www.lastweekinaws.com/?p=15077"
  ],
  "https://www.latent.space/feed": [
+  "urn:latent-space:post:post_28709dac-4aa5-40e1-af42-dcf09cc6f8b9",
+  "urn:latent-space:post:post_6f8e767a-abd8-4f2a-bcab-3fefd730f7a9",
+  "urn:latent-space:post:pod_ep_01a2890c-6139-769b-b5ce-acb296a5332c",
   "urn:latent-space:post:post_2faf7659-228a-488b-8f53-918e14ce0c76",
   "urn:latent-space:post:post_7d0f3d91-202f-425b-bcdd-ccff36c01bc3",
   "urn:latent-space:post:pod_ep_01a2835b-59cc-7dc2-a1a2-5f6ea259a626",
@@ -8127,12 +8190,12 @@
   "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
   "https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts",
   "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration",
-  "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
   "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
-  "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+  "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
   "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
-  "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+  "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
   "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
+  "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
   "https://www.ncsc.gov.uk/blogs/why-threat-hunting-should-matter-to-every-board",
   "https://www.ncsc.gov.uk/news/ncsc-scheme-help-critical-organisations-test-their-cyber-defences",
   "https://www.ncsc.gov.uk/news/cyber-chief-uk-facing-ai-powered-attacks-on-critical-infrastructure-in-two-years",
@@ -8140,8 +8203,8 @@
   "https://www.ncsc.gov.uk/blogs/industry-concern-practical-action-value-working-regulators",
   "https://www.ncsc.gov.uk/news/critical-security-issue-affecting-php",
   "https://www.ncsc.gov.uk/blogs/introducing-new-ai-chapter-ncsc-research-problem-book",
-  "https://www.ncsc.gov.uk/guidance/using-tls-to-protect-data",
   "https://www.ncsc.gov.uk/blogs/post-quantum-updates-to-our-tls-guidance",
+  "https://www.ncsc.gov.uk/guidance/using-tls-to-protect-data",
   "https://www.ncsc.gov.uk/blogs/help-ncsc-understand-how-organisations-approach-external-attack-surface-risk",
   "https://www.ncsc.gov.uk/news/exploitation-of-vulnerabilities-affecting-citrix-netscaler-adc-and-citrix-netscaler-gateway",
   "https://www.ncsc.gov.uk/blogs/how-bitlocker-pins-help-protect-your-data-and-devices",
@@ -8226,6 +8289,8 @@
   "https://ranthebuilder.cloud/blog/automating-api-calls-with-agents-for-amazon-bedrock-with-powertools/"
  ],
  "https://www.schneier.com/feed/atom/": [
+  "https://www.schneier.com/?p=72984",
+  "https://www.schneier.com/?p=73174",
   "https://www.schneier.com/?p=73172",
   "https://www.schneier.com/?p=73156",
   "https://www.schneier.com/?p=73153",

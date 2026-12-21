@@ -6,7 +6,124 @@
 <description>
 Daily AI summary of my RSS subscriptions
 </description>
-<lastBuildDate>Fri, 18 Dec 2026 07:18:36 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 07:17:27 GMT</lastBuildDate>
+<item>
+<title>Digest for 2026-12-21</title>
+<guid>Digest for 2026-12-21</guid>
+<pubDate>Mon, 21 Dec 2026 07:17:27 GMT</pubDate>
+<link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-12-21.html</link>
+<description><![CDATA[<h2>Your stack</h2>
+
+<h3>AWS Lambda</h3>
+<p>Durable functions can now <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/">stop a batch of executions in bulk</a>, handy for killing runaway runs. AWS also disclosed a <a href="https://aws.amazon.com/security/security-bulletins/rss/2026-234-aws/">credential-disclosure bug in the AWS Lambda Deploy GitHub Action</a> (CVE-2026-155687/155688) &mdash; update it.</p>
+
+<h3>Amazon Bedrock</h3>
+<p><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/">Claude Opus 5.5 is now available in-region in Seoul</a>, and <a href="https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/">GLM 5.4 landed on Bedrock</a> as a new third-party model. Two AgentCore posts covered <a href="https://aws.amazon.com/blogs/mt/agentic-patch-management-with-amazon-bedrock-agentcore-and-systems-manager/">patching fleets agentically via Systems Manager</a> and <a href="https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/">per-agent cost visibility</a>.</p>
+
+<h3>AWS Organizations, Control Tower &amp; Terraform</h3>
+<p>Control Tower's Terraform-based Account Factory, <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/">AFT 1.25.0, adds the AWS European Sovereign Cloud and new security controls</a>.</p>
+
+<h3>GitHub Actions</h3>
+<p>GitHub Apps can now <a href="https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/">trust a workflow's OIDC token as a federated credential</a> instead of a stored private key (public preview).</p>
+
+<h3>Checkmarx</h3>
+<p>GitHub's <a href="https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/">AI Scan can now flag weak/classical cryptography</a> ahead of a PQC migration, and GitHub Security posted on <a href="https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/">adding custom CodeQL queries to Code Scanning</a>.</p>
+
+<h3>MCP</h3>
+<p><a href="https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now">Spring AI 2.1.1/2.0.4 fix three CVEs</a>, including a DoS flaw in its MCP server's Streamable HTTP starters &mdash; upgrade. The official <a href="https://pypi.org/project/mcp/2.4.0/">MCP Python SDK shipped 2.4.0</a>, and Claude's MCP connector now returns images from MCP tool calls in beta.</p>
+
+<h3>Claude</h3>
+<p>Anthropic quietly open-sourced <a href="https://users.rust-lang.org/t/anthropics-new-rattle-pl/144569">Rattle, a new (self-described unmaintained) programming language</a> already at 15k GitHub stars. Claude's API/Console/claude.ai TLS certs are moving to P-384 keys &mdash; check cert pinning and enable TLS 1.3. Routine point releases: anthropic 2.23.0 and claude-agent-sdk 0.2.200, no notable changes.</p>
+
+<h3>Claude Code</h3>
+<p><a href="https://code.claude.com/docs/en/changelog#2-1-353">2.1.353</a> adds <code>earlier_results</code> for background turns, a ctrl+x d shortcut, and a warning that Opus 4.1 retires on Bedrock Jan 8, 2027. On the <a href="https://latent.space/p/atlassian/">Latent Space podcast</a>, Atlassian's CEO described Jira piping specs and decisions into Claude Code, Codex and Cursor. Baeldung built a <a href="https://feeds.feedblitz.com/~/977363855/0/baeldung">Spring AI TodoWriteTool modeled on Claude Code's</a>.</p>
+
+<h3>AI-DLC and AI-assisted development</h3>
+<p>GitHub deprecated two <a href="https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/">Copilot models</a> and shipped <a href="https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/">Gemini Helium</a> as a new agentic-coding option; <a href="https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/">Copilot in GitHub Mobile</a> now has its own enterprise policy. AWS re:Invent's top dev-tools session covered <a href="https://aws.amazon.com/blogs/devops/top-sessions-from-the-developer-tools-track-at-aws-reinvent-2026/">running shared Kiro Crew coding agents across a team</a>. Real Python's <a href="https://realpython.com/podcasts/rpp/323/">podcast talked to Simon Willison about evolving skills for AI-assisted development</a>. A sharp <a href="https://simonwillison.net/2026/Dec/18/hang-xu/">quote from Hang Xu</a>: AI design tools "go broad and complex first," making designers deconstructors rather than builders.</p>
+
+<h3>Security (AI and cloud)</h3>
+<p>Hacker News on <a href="https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html">proving AI guardrails actually stop attacks</a>, not just that they're switched on. AWS Security published a guide to <a href="https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/">detecting ARTEX and other agentic offensive frameworks</a> inside your AWS environment. <a href="https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html">Critical LiteLLM Proxy flaws</a> let attackers take over as admin and steal upstream AI provider API keys &mdash; patch now. AWS also flagged a <a href="https://aws.amazon.com/security/security-bulletins/rss/2026-233-aws/">CVE in the Deep Java Library (DJL)</a> around model loading and remote URL handling.</p>
+
+<h3>boto3</h3>
+<p>Two routine patch releases, <a href="https://pypi.org/project/boto3/1.45.4/">1.45.4</a> and <a href="https://pypi.org/project/boto3/1.45.5/">1.45.5</a>, with no changelog detail surfaced.</p>
+
+<h2>Python</h2>
+<ul>
+<li><a href="https://realpython.com/python-https/">Exploring HTTPS With Python</a>.</li>
+<li><a href="https://realpython.com/python-testing/">Getting Started With Testing in Python</a>.</li>
+<li><a href="https://realpython.com/python-deque/">Python's deque: Implement Efficient Queues and Stacks</a>.</li>
+<li><a href="https://realpython.com/python-http-server/">How to Launch an HTTP Server in One Line of Python Code</a>.</li>
+</ul>
+
+<h2>JavaScript and TypeScript</h2>
+<ul>
+<li><a href="https://bun.com/blog/bun-v1.5">Bun 1.5 shipped</a>, with its own linter and type-checking improvements.</li>
+</ul>
+
+<h2>React</h2>
+<ul>
+<li>React Status rounded up <a href="https://react.statuscode.com/issues/502">2026's most-clicked React links</a>.</li>
+</ul>
+
+<h2>Rust</h2>
+<ul>
+<li>crates.io announced <a href="https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/">API changes for how crate versions are read</a>, worth checking if you script against it.</li>
+<li>A dev built a <a href="https://users.rust-lang.org/t/i-built-a-7-5mb-rust-pptx-svg-pdf-layout-engine-because-ai-kept-messing-up-python-pptx-for-my-work-decks/144603">7.5MB pure-Rust PPTX/SVG/PDF layout engine</a> to stop AI agents mangling python-pptx decks.</li>
+<li><a href="https://users.rust-lang.org/t/quildoc-v0-2-pure-rust-forbid-unsafe-code-library-for-docx-xlsx-read-write-stream-and-pdf-1-7-with-zero-external-binaries/144559">Quildoc v0.2</a> released, a pure-Rust DOCX/XLSX/PDF read-write library with no external binaries.</li>
+</ul>
+
+<h2>Go</h2>
+<ul>
+<li>Go published <a href="https://golangweekly.com/issues/629">new rules for AI-assisted contributions</a>.</li>
+</ul>
+
+<h2>Java</h2>
+<ul>
+<li>Java Weekly's roundup flagged <a href="https://feeds.feedblitz.com/~/977334029/0/baeldung">Quarkus 4.0</a> (Vert.x 5, Hibernate ORM 8, new Quarkus Data).</li>
+<li>Baeldung covered <a href="https://feeds.feedblitz.com/~/977321825/0/baeldung">integrating Koog with Spring AI</a> and <a href="https://feeds.feedblitz.com/~/977321828/0/baeldung">building a Spring AI agent</a>.</li>
+<li>InfoQ traced <a href="https://www.infoq.com/articles/large-json-payloads-async-fan-out-gc-spikes/">GC spikes to large JSON payloads and async fan-out</a> under load.</li>
+</ul>
+
+<h2>AWS</h2>
+<ul>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/">SageMaker AI inference recommendations</a> now target a specific latency/throughput/cost number instead of just a direction.</li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/">Aurora DSQL added three-active multi-Region cluster peering</a>.</li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/">AWS WAF added granular IP-category labels</a> for anonymization sources.</li>
+<li>EC2 G7 instances are now available in <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/">GovCloud</a> and <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/">more regions</a>.</li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-discovery/">AWS Interconnect launched a last-mile partner discovery service</a>.</li>
+<li><a href="https://aws.amazon.com/blogs/database/monitor-amazon-rds-for-db2-with-cloudwatch-database-insights/">CloudWatch Database Insights now covers RDS for Db2</a>.</li>
+</ul>
+
+<h2>AI and agents</h2>
+<ul>
+<li>Latent Space's <a href="https://latent.space/p/ainews-gpt-live-1-2/">AI news roundup</a> covered live-duplex AI releases from OpenAI, Google and Thinking Machines.</li>
+<li>Databricks <a href="https://latent.space/p/databricks-unity-ontology/">open-sourced its Unity Ontology</a>, pitched as "the battle for the context layer."</li>
+<li>Simon Willison quoted <a href="https://simonwillison.net/2026/Dec/19/maciej-ceglowski/">Maciej Cegłowski on the code/text divide</a> in how people judge AI's value.</li>
+<li>Willison detailed <a href="https://simonwillison.net/2026/Dec/19/datasette-io/">how datasette.io and its Advent calendar are built on Datasette</a>, using Claude Code for transcripts.</li>
+<li>The Advent calendar continued with <a href="https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/">Datasette's new web component</a>.</li>
+</ul>
+
+<h2>Security</h2>
+<ul>
+<li>Apache Traffic Server <a href="https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html">patched 39 vulnerabilities</a>, two scoring CVSS 10.0.</li>
+<li>A pre-auth RCE, <a href="https://securitylabs.datadoghq.com/articles/oracle24shell-pre-authentication-rce-oracle-database/">"Oracle24Shell,"</a> was disclosed in Oracle Database.</li>
+<li>Mitel patched <a href="https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html">eight MiCollab/MiVoice flaws</a>, including critical RCE bugs under active exploitation.</li>
+<li>CISA <a href="https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog">added 10 more known-exploited vulnerabilities</a> to its catalog.</li>
+<li>Google described <a href="https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html">a new way to trigger a critical Linux kernel flaw</a> without Multipath TCP.</li>
+<li>AWS published guidance on <a href="https://aws.amazon.com/blogs/security/managing-vulnerabilities-across-the-software-lifecycle-on-aws/">managing vulnerabilities across the whole software lifecycle</a>.</li>
+</ul>
+
+<h2>Engineering practice</h2>
+<ul>
+<li>Stripe engineering detailed how <a href="https://stripe.com/blog/introducing-stripe-vault">Stripe Vault stores and protects payment credentials</a>.</li>
+</ul>
+
+<h2>Feeds that failed</h2>
+<ul>
+<li>Platform Engineering (platformengineering.org) &mdash; 404 Not Found.</li>
+</ul>
+]]></description>
+</item>
 <item>
 <title>Digest for 2026-12-18</title>
 <guid>Digest for 2026-12-18</guid>
@@ -3763,101 +3880,6 @@ Daily AI summary of my RSS subscriptions
 <li>Attackers compromised Ethersphere's own release pipeline to ship <a href="https://thehackernews.com/2026/11/hackers-compromise-etherspheres-bee-js.html">malicious bee-js and Swarm Desktop updates</a> that steal wallet keys.</li>
 <li>A lone attacker reportedly used <a href="https://thehackernews.com/2026/11/taiwan-based-hacker-used-bossai-ai.html">AI agents to pull Taipei emergency dispatch records</a>, including an exposed fire-department platform with patient data.</li>
 <li>Schneier <a href="https://www.schneier.com/blog/archives/2026/11/ai-security.html">recaps the [un]prompted AI security conference</a> and a framework for dividing AI security into three broad topics.</li>
-</ul>
-]]></description>
-</item>
-<item>
-<title>Digest for 2026-11-09</title>
-<guid>Digest for 2026-11-09</guid>
-<pubDate>Mon, 09 Nov 2026 07:08:30 +0000</pubDate>
-<link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-09.html</link>
-<description><![CDATA[<h2>Your stack</h2>
-<ul>
-<li><b>Python 3.14:</b> Real Python dug into <a href="https://realpython.com/python-memory-management/">how CPython manages memory</a> (arenas, pools, blocks) and its <a href="https://realpython.com/podcasts/rpp/318/">podcast covered free-threaded Python and the CPython ABI</a> &mdash; useful background while free-threading keeps rolling out.</li>
-<li><b>Linters and type checkers:</b> Astral shipped <a href="https://pypi.org/project/ty/0.0.99/">ty 0.0.99</a>, another point release of the Rust-based type checker.</li>
-<li><b>FastAPI:</b> <a href="https://pypi.org/project/fastapi/0.162.2/">FastAPI 0.162.2</a> shipped (and 0.162.1 just before it).</li>
-<li><b>boto3:</b> <a href="https://pypi.org/project/boto3/1.43.126/">boto3 1.43.126</a> shipped.</li>
-<li><b>Amazon Bedrock:</b> <a href="https://aws.amazon.com/about-aws/whats-new/2026/11/moonshot-ai-kimi-k3-1-pro-on-amazon-bedrock">Kimi K3.1 Pro (Highspeed)</a> landed on Bedrock as a new open-weight model option. AWS also posted a two-part guide to <a href="https://aws.amazon.com/blogs/machine-learning/govern-ai-agent-access-with-okta-cross-app-access-and-amazon-bedrock-agentcore-part-1/">governing AI agent access with Okta Cross App Access and AgentCore</a> (<a href="https://aws.amazon.com/blogs/machine-learning/govern-ai-agent-access-with-okta-cross-app-access-and-amazon-bedrock-agentcore-part-2/">part 2</a>), binding agent identity to end users via Cedar policies &mdash; relevant if you're building agent authn/authz. Case studies from <a href="https://aws.amazon.com/blogs/machine-learning/how-greenlight-financial-built-an-autonomous-soc-solution-on-amazon-bedrock-agentcore/">Greenlight Financial's autonomous SOC</a> and <a href="https://aws.amazon.com/blogs/machine-learning/taxbit-assist-a-grounded-role-aware-ai-agent-on-amazon-bedrock-agentcore/">Taxbit Assist</a> show AgentCore in production, and AWS Agent Registry went GA in GovCloud (US-West).</li>
-<li><b>GitHub Actions:</b> Platform Engineering's <a href="https://platformengineering.org/blog/beyond-sha-pinning-why-immutability-isnt-provenance-in-github-actions">"Beyond SHA pinning"</a> argues pinned SHAs don't guarantee provenance and walks through how imposter commits exploit CI/CD workflows &mdash; worth a read for your supply-chain posture.</li>
-<li><b>Checkmarx:</b> <a href="https://checkmarx.com/partnerships/checkmarx-joins-claude-marketplace-to-advance-ai-powered-application-security/">Checkmarx joined the Claude Marketplace</a>, letting Anthropic customers put spend toward Checkmarx Fusion SAST, Triage and Remediation Assist.</li>
-<li><b>MCP:</b> <a href="https://spring.io/blog/2026/11/09/spring-ai-2-1-0-RC2-available-now">Spring AI 2.1.0-RC2</a> adds server support for the new MCP protocol revision. Microsoft's Work IQ API is getting <a href="https://devblogs.microsoft.com/microsoft365dev/work-iq-sharepoint-mcp-tools/">SharePoint MCP tools</a> for custom apps and agents, and AWS posted a walkthrough of a <a href="https://aws.amazon.com/blogs/machine-learning/serverless-mcp-server-for-ai-agent-data-lake-access-on-amazon-ecs-fargate/">serverless MCP server on ECS Fargate</a> for data-lake access.</li>
-<li><b>Claude:</b> researchers showed <a href="https://thehackernews.com/2026/11/malicious-browser-extensions-could-use.html">malicious browser extensions could abuse Claude Dispatch</a> to run code on a user's computer via claude.ai &mdash; worth knowing if you run Claude Desktop with browser extensions installed.</li>
-<li><b>Claude Code:</b> two security stories worth your attention: <a href="https://thehackernews.com/2026/11/claude-codes-dont-ask-again-file.html">Claude Code's "Don't Ask Again" file is exposing passwords and keys in 1,122 public GitHub repos</a> (check your own repos for a committed settings file), and <a href="https://realpython.com/ai-news-weekly-2026-11-06/">a fake Claude Code extension that tried to open a backdoor</a>. On the feature side, <a href="https://code.claude.com/docs/en/changelog#2-1-319">2.1.319</a> adds background MCP task support in the terminal, <a href="https://pypi.org/project/claude-agent-sdk/0.2.179/">claude-agent-sdk 0.2.179</a> shipped, and AWS published a guide to <a href="https://aws.amazon.com/blogs/machine-learning/extend-claude-code-to-remote-sessions-on-amazon-bedrock-agentcore-with-security-controls/">running Claude Code as a remote AgentCore session</a> with per-task isolation.</li>
-<li><b>AI-DLC and AI-assisted development practices:</b> GitHub Copilot got a flurry of updates &mdash; <a href="https://github.blog/changelog/2026-11-06-copilot-code-review-api-management-and-review-overview-updates">code review settings via API</a>, and <a href="https://github.blog/changelog/2026-11-06-github-copilot-weekly-releases-november-2">JetBrains Air/Xcode support plus an Agent Merge mode</a> &mdash; alongside a GitHub blog post on <a href="https://github.blog/ai-and-ml/github-copilot/beyond-code-generation-a-developers-guide-to-agentic-engineering/">what agentic engineering still needs human judgment for</a>. Simon Willison suggests <a href="https://simonwillison.net/2026/Nov/9/details-summary/">hiding noisy agent-generated PR descriptions behind &lt;details&gt;&lt;summary&gt;</a> if you're shipping a lot of Claude Code or Codex PRs. Elsewhere, Stanford's <a href="https://latent.space/p/one_million_ai_engineer_special_how_stanford_teaches_ai-native_engineering_mihail_eric_monaco/">AI-native engineering course</a> brought open-source maintainers in to grade student work, and Daniel Miessler argues <a href="https://danielmiessler.com/blog/vibe-coding-isnt-using-ai">real vibe coding isn't just "using AI to make things."</a></li>
-<li><b>Security (AI and cloud):</b> InfoQ on <a href="https://www.infoq.com/articles/identity-as-architecture/">identity as an architectural concern</a> argues IAM design choices drive your data models and service boundaries, not just authentication.</li>
-</ul>
-
-<h3>Python</h3>
-<ul>
-<li>Real Python on <a href="https://realpython.com/intro-to-pyenv/">managing multiple Python versions with pyenv</a>.</li>
-<li>Real Python's <a href="https://realpython.com/python-sql-libraries/">introduction to Python SQL libraries</a>.</li>
-<li>Real Python on <a href="https://realpython.com/absolute-vs-relative-python-imports/">absolute vs. relative imports</a>.</li>
-</ul>
-
-<h3>React</h3>
-<ul>
-<li>This week's React Status roundup highlights <a href="https://react.statuscode.com/issues/496">Redux Toolkit's road to 3.0</a>.</li>
-</ul>
-
-<h3>Rust</h3>
-<ul>
-<li><a href="https://users.rust-lang.org/t/tokio-tun-goes-multi-platform-freebsd-macos-ios-android-linux-gso-gro-offload-support-on-the-road-to-v1-0/143553">Tokio-tun goes multi-platform</a> (FreeBSD, macOS, iOS, Android) with Linux GSO/GRO offload, heading toward 1.0.</li>
-<li><a href="https://users.rust-lang.org/t/neuro-a-compiled-language-for-ai-with-a-compiler-written-in-rust/143526">Neuro</a>, a new compiled language for AI with a compiler written in Rust.</li>
-<li><a href="https://users.rust-lang.org/t/logjar-0-1-searchable-compressed-log-archives-grep-without-decompressing/143567">Logjar 0.1</a> lets you grep compressed log archives without decompressing them.</li>
-</ul>
-
-<h3>Go</h3>
-<ul>
-<li><a href="https://golangweekly.com/issues/623">The Go team explains Go's new JSON API</a>.</li>
-</ul>
-
-<h3>Java</h3>
-<ul>
-<li>Inside Java on <a href="https://inside.java/2026/11/08/devoxxbelgium-java-next-programming-models/">Java and the next generation of programming models</a>, from Devoxx Belgium.</li>
-<li><a href="https://spring.io/blog/2026/11/06/spring-boot-4-2-0-RC2-available-now">Spring Boot 4.2.0-RC2</a> is available from Maven Central.</li>
-</ul>
-
-<h3>IaC and DevOps</h3>
-<ul>
-<li>AWS Device Farm now lets you <a href="https://aws.amazon.com/blogs/devops/run-maestro-tests-on-real-android-devices-using-aws-device-farm/">run Maestro tests on real Android devices</a>.</li>
-</ul>
-
-<h3>Source control and GitHub</h3>
-<ul>
-<li>GitHub's <a href="https://github.blog/changelog/2026-11-06-copilot-impact-dashboard-adds-chat-and-vs-code-agent-usage">Copilot impact dashboard now tracks chat and VS Code agent usage</a>.</li>
-<li><a href="https://github.blog/changelog/2026-11-06-github-copilot-in-slack-and-teams-is-generally-available">@GitHub in Slack and Teams is now generally available</a>, letting you investigate bugs and open PRs without leaving the conversation.</li>
-</ul>
-
-<h3>AWS</h3>
-<ul>
-<li>SageMaker Inference now <a href="https://aws.amazon.com/blogs/machine-learning/sagemaker-inference-now-supports-multi-instance-gpu-to-maximize-gpu-utilization-for-model-endpoints/">supports Multi-Instance GPU</a> to improve GPU utilization on model endpoints.</li>
-<li>AWS on a <a href="https://aws.amazon.com/blogs/machine-learning/taxonomy-of-agentic-primitives-in-amazon-quick/">taxonomy of agentic primitives in Amazon Quick</a>.</li>
-<li>AWS Elemental MediaConvert adds <a href="https://aws.amazon.com/about-aws/whats-new/2026/11/mediaconvert-elemental-smart-subtitles/">AI-powered Smart Subtitles</a>.</li>
-<li>AWS Glue Data Catalog now supports <a href="https://aws.amazon.com/about-aws/whats-new/2026/11/glue-catalog-vended-credentials-iceberg/">catalog-vended credentials for Apache Iceberg REST federation</a>.</li>
-<li>Amazon Redshift's SUPER type now <a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-redshift-expands-super-to-16-million-bytes/">stores strings up to 16MB</a>.</li>
-<li>EC2 Capacity Blocks for ML now <a href="https://aws.amazon.com/about-aws/whats-new/2026/10/aws-ec2-capacity-blocks-ml/">support amortization</a>.</li>
-</ul>
-
-<h3>AI and agents</h3>
-<ul>
-<li>Simon Willison's <a href="https://simonwillison.net/2026/Nov/8/sqlite-parse-number-c-vs-rust/">parse_number() as a SQLite extension: C vs Rust</a>, built with help from Claude.</li>
-<li>Via Hacker News: <a href="https://simonwillison.net/2026/Nov/3/hn-50354278/">AI is destroying my CS degree</a>.</li>
-<li>Latent Space talks biology with <a href="https://latent.space/p/controlling-biology-fabian-theis-helmholtz-munich/">Fabian Theis of Helmholtz Munich</a>.</li>
-</ul>
-
-<h3>Security</h3>
-<ul>
-<li>AWS on <a href="https://aws.amazon.com/blogs/security/addressing-protocol-security-gaps-in-multi-tenant-kubernetes/">addressing protocol security gaps in multi-tenant Kubernetes</a> (ADB, WebRTC and other unencrypted-by-default protocols).</li>
-<li><a href="https://aws.amazon.com/security/security-bulletins/rss/2026-173-aws/">CVE-2026-122193</a>: OS command injection in example SSM documents in AWS's Trusted Remote Execution setup guide.</li>
-<li>Trail of Bits: <a href="https://blog.trailofbits.com/2026/11/06/after-binance-check-what-your-signing-systems-can-approve/">after Binance, check what your signing systems can approve</a>.</li>
-<li>CISA flagged a <a href="https://thehackernews.com/2026/11/cisa-flags-sonicwall-sonicos-mfa-bypass.html">SonicWall SonicOS MFA bypass flaw</a> under possible active exploitation.</li>
-<li>Attackers are <a href="https://thehackernews.com/2026/11/hackers-exploited-openssh-sshole-flaw.html">targeting the OpenSSH "SSHole" flaw within hours of disclosure</a>, gaining root on a honeypot.</li>
-<li>A <a href="https://thehackernews.com/2026/11/chainalysis-breach-exposes-all-users.html">Chainalysis breach exposed all users' credentials</a>, forcing a shutdown of key services.</li>
-</ul>
-
-<h3>AI security</h3>
-<ul>
-<li>Daniel Miessler on <a href="https://danielmiessler.com/blog/bitter-lesson-generalized">the Bitter Lesson, generalized</a>.</li>
 </ul>
 ]]></description>
 </item>

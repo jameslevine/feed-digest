@@ -1,0 +1,107 @@
+<h2>Your stack</h2>
+
+<h3>Claude</h3>
+<p>Anthropic shipped <a href="https://platform.claude.com/docs/en/release-notes/overview#claude-opus-5-6">Claude Opus 5.6 and Sonnet 5.6</a>: Opus now tops the Artificial Analysis Intelligence Index at under half the cost per task of its predecessor, and both landed same-day on Bedrock (including GovCloud), GA in GitHub Copilot, and as the new defaults in Claude Code 2.1.354. The SDKs followed immediately &mdash; <a href="https://pypi.org/project/anthropic/2.24.0/">anthropic 2.24.0</a> and claude-agent-sdk 0.2.201/0.2.202 add support for the new models. Also in the <a href="https://platform.claude.com/docs/en/release-notes/overview#structured-outputs-later-models">release notes</a>: a new <code>schema_enforcement_failed</code> stop reason for structured outputs/strict tool calls, Opus 5.6 fast mode on Google Cloud, and beta "thinking titles" that surface short status lines while Claude reasons.</p>
+
+<h3>Claude Code</h3>
+<p><a href="https://code.claude.com/docs/en/changelog#2-1-354">CLI 2.1.354</a> makes Opus 5.6/Sonnet 5.6 the default models on most plans; 2.1.355 followed with bug fixes. Worth a glance: JFrog found <a href="https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html">nearly 5,000 fake agent skills</a> flooding skills.sh's rankings to spread a Windows infostealer &mdash; vet skills before installing.</p>
+
+<h3>AI-DLC and AI-assisted development practices</h3>
+<p><a href="https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/">GitHub Copilot now offers Claude Opus 5.6/Sonnet 5.6</a> GA, and separately put OpenAI's GPT-Ada into private preview for a limited group.</p>
+
+<h3>Amazon Bedrock</h3>
+<p>Claude 5.6 is also live on <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/">Bedrock, including GovCloud</a>. AWS also posted a how-to on <a href="https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/">calibrating LLM-judge evaluators</a> against human expert ratings using AgentCore dataset generation.</p>
+
+<h3>boto3 &amp; FastAPI</h3>
+<p>Routine point releases: <a href="https://pypi.org/project/boto3/1.45.6/">boto3 1.45.6</a> and <a href="https://pypi.org/project/fastapi/0.168.4/">FastAPI 0.168.4</a>.</p>
+
+<h3>AWS Organizations and Control Tower</h3>
+<p><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-store-disable-enable-users/">IAM Identity Center</a> can now disable and enable users directly through the Identity Store API.</p>
+
+<h3>Checkmarx</h3>
+<p>GitHub's <a href="https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/">code scanning</a> now fires a webhook when a SARIF upload finishes processing, so you can drop the polling.</p>
+
+<h3>Source control practices</h3>
+<p><a href="https://blog.github.com/open-source/git/highlights-from-git-2-98/">Git 2.98</a> speeds up pushes to large repos and object sharing via alternates, ahead of Git 3.0. GitHub fixed several <a href="https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/">notification email bugs</a>, including the "Pull Request pushes" setting. Researchers flagged a wave of <a href="https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html">malicious code running via unmerged pull requests</a> in CI for Gemini CLI, Genesis, tRPC and others &mdash; worth checking whether your CI auto-runs on fork PRs.</p>
+
+<h3>MCP</h3>
+<p><a href="https://aws.amazon.com/security/security-bulletins/rss/2026-237-aws/">CVE-2026-155803</a>: a template-injection flaw in AWS Serverless MCP Server's web-app deployment tool &mdash; patch if you use it.</p>
+
+<h3>Entra ID</h3>
+<p>Microsoft tied a wave of <a href="https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html">Ivanti credential abuse</a> to an AI-assisted campaign (Storm-3429) against service principals and app integrations in Entra ID tenants.</p>
+
+<h3>Security (AI and cloud)</h3>
+<p>Real Python published a hands-on <a href="https://realpython.com/ai-red-teaming/">AI red-teaming with PyRIT</a> walkthrough for running prompt-injection probes against your own LLM agents. Apple <a href="https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html">patched an iPhone zero-day</a> suspected of use in targeted attacks. ClickDimensions <a href="https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html">took its platform offline</a> after attackers abused customer app secrets across 18 tenants.</p>
+
+<h2>Python</h2>
+<ul>
+<li>Real Python's <a href="https://realpython.com/python-descriptors/">intro to descriptors</a> covers the descriptor protocol and the attribute lookup chain.</li>
+</ul>
+
+<h2>JavaScript and TypeScript</h2>
+<ul>
+<li>Microsoft announced <a href="https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/">TypeScript 7.1</a>.</li>
+</ul>
+
+<h2>Rust</h2>
+<ul>
+<li>The <a href="https://blog.rust-lang.org/inside-rust/2026/12/21/program-management-2026-fall/">Inside Rust</a> team posted a Fall 2026 program-management update.</li>
+<li>Community project <a href="https://users.rust-lang.org/t/pqm-0-8-0-post-quantum-package-signing-with-a-hash-based-root-of-trust/144655">pqm 0.8.0</a> adds post-quantum package signing with a hash-based root of trust, timely given this week's NIST/Chrome post-quantum deadline news.</li>
+</ul>
+
+<h2>Java</h2>
+<ul>
+<li>Inside Java looks <a href="https://inside.java/2026/12/21/beyond-java-vector-api/">beyond the Vector API</a> at where it worked and where it fell short.</li>
+<li>JetBrains explains <a href="https://blog.jetbrains.com/idea/2026/12/dcevm-change-the-class-keep-the-process/">DCEVM</a>, which lets IntelliJ change a running class without restarting the process.</li>
+</ul>
+
+<h2>Source control and GitHub</h2>
+<ul>
+<li>GitHub is enabling the <a href="https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/">focused issue timeline preview</a> by default for everyone over the coming week, plus a draft issue status.</li>
+<li>Five GitHub employees share <a href="https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/">the Copilot skills they use daily</a>.</li>
+</ul>
+
+<h2>Microsoft (Azure DevOps, Teams, WSL)</h2>
+<ul>
+<li>Microsoft 365 dev blog continues its <a href="https://devblogs.microsoft.com/microsoft365dev/secure-by-design-share-smart-govern-with-confidence-with-sharepoint-embedded-part-3/">SharePoint Embedded security series</a>.</li>
+<li>Starting Feb 23, 2027, Microsoft Graph PowerShell interactive sign-in will <a href="https://devblogs.microsoft.com/microsoft365dev/upcoming-security-change-to-microsoft-graph-powershell-interactive-sign-in/">require a secure browser redirect</a>.</li>
+</ul>
+
+<h2>AWS</h2>
+<ul>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/">EFAv5</a>, the fifth-gen Elastic Fabric Adapter, lands on EC2 P7n UltraServers and new Trainium instances.</li>
+<li>AWS detailed how TrendAI cut P95 latency <a href="https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/">training and serving a cyber-security LLM</a> with long-context inference.</li>
+<li>Amazon SQS now supports <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-sqs-100-message-attributes/">up to 100 message attributes</a> per message, up from 10.</li>
+<li>Amazon VPC security groups now support <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/">custom inbound/outbound rule limits</a>.</li>
+</ul>
+
+<h2>AI and agents</h2>
+<ul>
+<li>Y Combinator's Jared Friedman <a href="https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/">on YC's AI-native reinvention</a> and batches hitting $2M ARR.</li>
+</ul>
+
+<h2>Security</h2>
+<ul>
+<li>Ivanti <a href="https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html">took its cloud ITSM offline</a> after attackers used stolen credentials to reach customers' Microsoft 365.</li>
+<li>DOJ <a href="https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/">indicted two alleged ShinyHunters members</a>; one is also accused of plotting to kill a Google researcher who investigated the group.</li>
+<li>A researcher chained an RCS attachment flaw into <a href="https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html">zero-click code execution in Google Messages</a>.</li>
+<li>AWS completed its <a href="https://aws.amazon.com/blogs/security/aws-achieves-2026-c5-type-2-attestation-report-with-186-services-in-scope/">2026 C5 Type 2 attestation</a>, now covering 186 services.</li>
+<li>Schneier flags that Meta's new "interests" feature means <a href="https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html">Meta is reading Muse AI conversations</a> to target ads.</li>
+<li>AWS WAF shipped a <a href="https://aws.amazon.com/blogs/security/introducing-the-new-rule-management-experience-in-the-aws-waf-console/">new rule-management console experience</a> for protection packs.</li>
+</ul>
+
+<h2>AI security</h2>
+<ul>
+<li>Daniel Miessler's <a href="https://danielmiessler.com/blog/predictions-2027?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=website">2027 predictions</a> span cybersecurity, ASI/open models and work.</li>
+</ul>
+
+<h2>Engineering practice</h2>
+<ul>
+<li>Martin Fowler's <a href="https://martinfowler.com/fragments/2026-12-21.html">latest fragments</a> cover notes from the Thoughtworks Future of Software Development Retreat, including a take on AI's limits on how fast teams can move.</li>
+</ul>
+
+<h2>Feeds that failed</h2>
+<ul>
+<li>Platform Engineering blog (platformengineering.org/blog/rss.xml) &mdash; 404 Not Found.</li>
+<li>Microsoft Teams Blog (techcommunity.microsoft.com) &mdash; returned malformed XML.</li>
+</ul>

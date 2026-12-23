@@ -1,0 +1,104 @@
+<h2>Your stack</h2>
+
+<h3>Claude</h3>
+<p>The <a href="https://platform.claude.com/docs/en/release-notes/overview#resumption">release notes</a> added beta Resumable Messages (recover a response that hit <code>max_tokens</code>, a timeout, or <code>pause_turn</code>), Claude Tag Bundle credential/domain management, and nullable Analytics API fields &mdash; also note <a href="https://platform.claude.com/docs/en/release-notes/overview#p-384-tls-certificates">TLS certificates are moving to P-384 keys</a>, so confirm your client supports TLS 1.3. <a href="https://pypi.org/project/anthropic/2.25.0/">anthropic 2.25.0</a> shipped, and Simon Willison's <a href="https://simonwillison.net/2026/Dec/22/llm-anthropic/">llm-anthropic 0.32</a> adds the Opus/Sonnet 5.6 models. Separately, <a href="https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html">Anthropic and OpenAI both released models with stronger offensive-cyber capabilities</a>, days after Google's Gemini Titanium.</p>
+
+<h3>Claude Code</h3>
+<p>The <a href="https://pypi.org/project/claude-agent-sdk/0.2.204/">Python Agent SDK hit 0.2.203 and 0.2.204</a>. AWS wrote up <a href="https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/">GS Caltex's MLOps agent built on Claude Code and Bedrock</a>, cutting new-model onboarding from a week to under a day.</p>
+
+<h3>AI-DLC and AI-assisted development practices</h3>
+<p>GitHub Copilot <a href="https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/">added Gemini Helium</a> GA for agentic/tool-call coding, and <a href="https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/">deprecated a batch of older Copilot models</a> &mdash; check your default if you've pinned one. AWS posted a <a href="https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/">skill for turning plain-language policy rules into AgentCore Dogwood policies</a>, right inside a coding agent.</p>
+
+<h3>Amazon Bedrock</h3>
+<p>Claude Opus 5.5 gained <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/">in-region inference in Seoul</a>, and Bedrock added <a href="https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/">Z.ai's GLM 5.4</a> as a model option. AgentCore tooling grew a <a href="https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/">skill to migrate custom evaluators</a> and a first post on <a href="https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/">per-agent cost visibility</a>. For a reference build, AWS published a <a href="https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/">self-correcting Text-to-SQL agent with semantic caching</a> (Strands SDK, one CloudFormation template, Redshift/RDS/Snowflake connectors). Worth a read: <a href="https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html">actually testing whether your AI guardrails stop real attacks</a>, not just assuming a configured control works.</p>
+
+<h3>GitHub Actions</h3>
+<p>GitHub Apps can now <a href="https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/">trust Actions workflows as credentials</a> via workload federation (public preview) &mdash; one less long-lived secret to manage.</p>
+
+<h3>MCP</h3>
+<p><a href="https://pypi.org/project/mcp/2.4.1/">mcp 2.4.1</a> (Python SDK) released, and Claude's <a href="https://platform.claude.com/docs/en/release-notes/overview#mcp-tool-images-beta">MCP connector can now receive images from MCP tools</a> in beta.</p>
+
+<h3>Checkmarx</h3>
+<p>GitHub's <a href="https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/">secret scanning adds a Confluent credential detector</a>.</p>
+
+<h3>AWS Organizations and Control Tower, and Terraform</h3>
+<p>AWS Organizations now supports <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/multi-party-approval-primary-email/">multi-party approval for changing a management account's primary email</a>, closing a single-root-user weak point. Account Management added <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/">self-service account reopening</a> (admins can attach an SCP to block it for member accounts), and Control Tower's <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/">Terraform-driven Account Factory hit 1.25.0</a>, adding European Sovereign Cloud and new security controls.</p>
+
+<h3>AWS Lambda</h3>
+<p>Durable functions can now <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/">stop multiple executions in bulk</a> with one API call.</p>
+
+<h3>EventBridge</h3>
+<p>AWS shows <a href="https://aws.amazon.com/blogs/compute/using-cloudevents-with-the-amazon-eventbridge-custom-event-bus/">using the CloudEvents spec with an EventBridge custom event bus</a>, for standardizing event schemas.</p>
+
+<h3>boto3, FastAPI and httpx</h3>
+<p>Routine point releases: <a href="https://pypi.org/project/boto3/1.45.7/">boto3 1.45.7</a>; Starlette (FastAPI's ASGI toolkit) got a mention via Simon Willison's <a href="https://simonwillison.net/2026/Dec/22/asgi-gzip/">asgi-gzip 0.4</a>; and his <a href="https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/">safehttpx</a>, built on httpx, adds safer fetching/streaming of user-provided URLs.</p>
+
+<h3>pytest</h3>
+<p>Real Python's <a href="https://realpython.com/quizzes/creating-hash-table-python-tdd/">hash-table-via-TDD quiz</a> is a quick pytest refresher if you want one. (Snowflake also gets a mention, as a connector in the Bedrock Text-to-SQL build above.)</p>
+
+<h3>WSL</h3>
+<p><a href="https://devblogs.microsoft.com/commandline/powertoys-0-103-is-here-a-big-reliability-push-a-command-palette-tray-menu-and-paste-as-jpg/">PowerToys 0.103</a> focuses on reliability fixes, plus a Command Palette tray menu and Paste as JPG.</p>
+
+<h3>Security (AI and cloud)</h3>
+<p>Researchers disclosed <a href="https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html">a hijacked CI account shipping a credential stealer through PyMilvus's release pipeline</a> (Zilliz's Python SDK) &mdash; check pins if you depend on it. <a href="https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html">Critical LiteLLM proxy flaws</a> could let any valid key take full admin control and read provider secrets, and a <a href="https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html">critical unauthenticated RCE in ServiceNow's AI Platform</a> is now patched. CISA's KEV catalog grew by <a href="https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html">21 actively-exploited flaws</a>, including PingAM, Barracuda ESG and Drupal.</p>
+
+<h2>Python</h2>
+<ul>
+<li>Real Python's <a href="https://realpython.com/python-zipfile/">zipfile walkthrough</a> covers reading, writing and manipulating ZIP archives efficiently.</li>
+<li><a href="https://realpython.com/python-defaultdict/">Using defaultdict for missing keys</a>, a cleaner alternative to <code>dict.setdefault</code> patterns.</li>
+<li>A fun one: <a href="https://realpython.com/mandelbrot-set-python/">drawing the Mandelbrot set in Python</a> from scratch.</li>
+<li><a href="https://realpython.com/python-typer-cli/">Building a command-line to-do app with Typer</a>, a practical intro to the CLI framework.</li>
+<li><a href="https://realpython.com/python-math-module/">A tour of the math module</a>, with the functions you'll actually reach for.</li>
+<li>First of a series: <a href="https://realpython.com/django-social-network-1/">building a social network with Django</a>.</li>
+</ul>
+
+<h2>JavaScript and TypeScript</h2>
+<ul>
+<li><a href="https://nodejs.org/en/blog/release/v27.0.0-alpha.0.4.0">Node.js 27.0.0-alpha</a> is out for early testing.</li>
+</ul>
+
+<h2>Rust</h2>
+<ul>
+<li>A community member is <a href="https://users.rust-lang.org/t/im-building-an-experimental-programming-language-and-compiler-in-rust-that-lowers-to-llvm-ir/144660">building an experimental language and compiler in Rust that lowers to LLVM</a>.</li>
+</ul>
+
+<h2>Source control and GitHub</h2>
+<ul>
+<li>GitHub Blog asks <a href="https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/">whether a data-analytics agent can learn in between requests</a> &mdash; a first step toward a self-improving analytics agent.</li>
+</ul>
+
+<h2>AWS</h2>
+<ul>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/">Aurora DSQL now supports three-active multi-Region cluster peering</a>.</li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/">Aurora DSQL adds PostgreSQL trigger support</a>.</li>
+<li>AWS Quick picked up a <a href="https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/">conversational dashboard builder</a> and a <a href="https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/">Harvey legal-AI connector</a>.</li>
+<li>AWS detailed <a href="https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/">how SAP post-trained Amazon Nova on ABAP and its own code</a> using Amazon Nova Forge.</li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/">SageMaker Inference Recommendations now accepts numeric performance targets</a> instead of just instance-type guesses.</li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/">Cognito now lets one managed-login branding style cover up to 100 app clients</a>, instead of duplicating it per client.</li>
+</ul>
+
+<h2>Security</h2>
+<ul>
+<li>Wiz on <a href="https://www.wiz.io/blog/defending-against-ai-powered-attacks">defending against a new generation of AI-powered attacks</a>.</li>
+<li>The U.S. <a href="https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html">unsealed an indictment against ShinyHunters</a> over alleged breaches at 60+ companies.</li>
+<li>Google <a href="https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html">found a new way to trigger a critical Linux kernel flaw</a> without needing Multipath TCP.</li>
+<li>1Password disclosed <a href="https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html">a breach that began with a fake job interview</a> and led to customer account data theft.</li>
+<li>Snyk's scans found <a href="https://snyk.io/blog/leaderboardcoup-skills-sh-malicious-agent-skills/">every recovered sample from skills.sh's ~10,000 malicious "skills" flagged critical</a> &mdash; worth vetting any Claude Code skill before installing.</li>
+</ul>
+
+<h2>Engineering practice</h2>
+<ul>
+<li>The Pragmatic Engineer posted <a href="https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2">category winners from its essay challenge</a>, part 2.</li>
+</ul>
+
+<h2>AI and agents</h2>
+<ul>
+<li>Simon Willison on <a href="https://simonwillison.net/2026/Dec/22/opentelemetry-traces/">using OpenTelemetry traces in Datasette to fix slow SQL</a>.</li>
+<li>Also from the Datasette Advent calendar: <a href="https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/">a Datasette Lite web component</a> for embedding tables elsewhere.</li>
+</ul>
+
+<h2>Feeds that failed</h2>
+<ul>
+<li>Platform Engineering — HTTP 404 Not Found.</li>
+<li>Microsoft Teams Blog (what's new) — malformed XML from techcommunity.microsoft.com.</li>
+</ul>

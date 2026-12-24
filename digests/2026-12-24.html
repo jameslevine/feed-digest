@@ -1,0 +1,90 @@
+<h2>Your stack</h2>
+
+<h3>Claude</h3>
+<p>Schneier on Security features <a href="https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html">Anthropic's offer to fund biology research</a>, mining decades of papers for new hypotheses that still need human experiments to confirm. Anthropic says <a href="https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html">open-source maintainers have patched 21,337 flaws</a> found by its opt-in OSS Scanner since October. Trail of Bits' new <a href="https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/">Cryptogrep</a> crypto-inventory tool cites <a href="https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/">OpenAI and Anthropic's joint statement</a> on newly found internet-cryptography weaknesses as the reason to speed up post-quantum migration. Routine: <a href="https://pypi.org/project/strands-agents/1.71.0/">Strands Agents 1.71.0</a>.</p>
+
+<h3>Claude Code</h3>
+<p>The CLI's <a href="https://code.claude.com/docs/en/changelog#2-1-358">2.1.358 changelog</a> improves Windows auto mode's handling of an <code>rm</code> whose target isn't written out (e.g. <code>cd out &amp;&amp; rm -rf *</code>), checking it instead of asking or refusing. <a href="https://pypi.org/project/claude-agent-sdk/0.2.205/">Claude Agent SDK (Python) 0.2.205</a> shipped. And Simon Willison quotes Boris Cherny: <a href="https://simonwillison.net/2026/Dec/23/boris-cherny/">Claude Code wrote a low single-digit percentage of the code merged at Anthropic in February 2025 — it's nearly 100% today</a>.</p>
+
+<h3>Amazon Bedrock</h3>
+<p><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/">Claude Fable 5.2 and Mythos 5.2 landed on Bedrock with EU cross-Region inference</a>, for data-residency-sensitive workloads. AgentCore can now <a href="https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/">apply third-party guardrails</a> to agent prompts, model responses and tool calls, with the allow/deny decision made outside your agent's own code.</p>
+
+<h3>AWS Lambda</h3>
+<p>Lambda layers are now <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/">a taggable resource with ABAC support</a> across all layer versions — handy for managing shared layers by team or environment via IAM policy.</p>
+
+<h3>Terraform</h3>
+<p>AWS laid out <a href="https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/">four principles for partition-aware IaC targeting the European Sovereign Cloud</a>, plus an open-source <code>esc-preflight</code> CLI that scans your CDK or Terraform templates for partition issues.</p>
+
+<h3>Checkmarx</h3>
+<p>GitHub's <a href="https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/">secret scanning adds CrowdStrike and GoDaddy detectors</a>. Checkmarx also published its own <a href="https://checkmarx.com/blog/checkmarx-2026-year-in-review/">2026 year in review</a>.</p>
+
+<h3>Linters and type checkers, boto3 and Powertools for AWS Lambda</h3>
+<p>Routine point releases: <a href="https://pypi.org/project/checkov/3.4.16/">checkov 3.4.16</a>; <a href="https://pypi.org/project/boto3/1.45.8/">boto3 1.45.8</a>; <a href="https://pypi.org/project/aws-lambda-powertools/3.42.2/">Powertools for AWS Lambda (Python) 3.42.2</a>.</p>
+
+<h3>AI-DLC and AI-assisted development practices</h3>
+<p>Real Python's podcast has <a href="https://realpython.com/podcasts/rpp/323/">Simon Willison on which skills still matter as agents write most of the code</a>. Latent Space talked to OpenAI's DX lead about <a href="https://latent.space/p/openai-agentic-modes/">three new agentic-coding interaction modes</a> — Persistent Mode, Skydive and Dots.</p>
+
+<h3>Security (AI and cloud)</h3>
+<p>The Linux kernel project <a href="https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html">landed 548 CVEs in one day</a>, including a 14-year-old local kernel-memory-read bug. Grafana patched a <a href="https://thehackernews.com/2026/12/grafana-patches-critical-sql.html">critical SQL Expressions flaw</a> any Viewer could use for code execution; MongoDB fixed a <a href="https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html">critical Ops Manager bug</a> letting unauthenticated attackers reset the Global Owner's password; and Broadcom shipped <a href="https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html">13 VMware fixes</a>, four of them code-execution-capable. SonicWall is seeing <a href="https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html">active exploitation attempts</a> against a critical SMA 1000 auth-bypass. CISA's KEV catalog grew by <a href="https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog">four flaws</a>, including <a href="https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html">Quantum CatDV Server holes already used to create admin accounts</a>. And Microsoft found that <a href="https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html">the Ivanti-breach attackers signed back in using app secrets they'd created themselves</a> — rotating the original stolen credentials wasn't enough.</p>
+
+<h2>Python</h2>
+<ul>
+<li>Real Python's <a href="https://realpython.com/ai-agent-memory/">primer on AI agent memory</a> covers short- vs long-term memory and how an agent can save, search and forget.</li>
+<li><a href="https://realpython.com/django-todo-lists/">Build a Django to-do list app</a> step by step, with the admin interface.</li>
+<li><a href="https://realpython.com/python-zipapp/">Python's zipapp</a> for building executable zip applications, compared to pex and shiv.</li>
+<li><a href="https://realpython.com/python-multiple-constructors/">Multiple constructors</a> for your Python classes via classmethods and single-dispatch.</li>
+<li>A fun build: <a href="https://realpython.com/platformer-python-arcade/">a platformer in the arcade library</a>, with enemies and joystick support.</li>
+</ul>
+
+<h2>JavaScript and TypeScript</h2>
+<ul>
+<li><a href="https://nodejs.org/en/blog/release/v27.0.0-alpha.0.5.0">Node.js 27.0.0-alpha</a> is out for early testing.</li>
+</ul>
+
+<h2>Rust</h2>
+<ul>
+<li><a href="https://users.rust-lang.org/t/ann-orbit-an-open-source-rust-ai-helper-at-your-cursor/144717">Orbit</a>, an MIT-licensed Rust desktop helper for editing selected text in place.</li>
+<li><a href="https://users.rust-lang.org/t/ann-ferroboot-0-2-batteries-included-backend-framework-spring-boot-style-on-axum/144716">ferroboot 0.2</a>, a Spring Boot-style backend framework on axum, tower and sqlx.</li>
+<li>A solo dev open-sourced <a href="https://users.rust-lang.org/t/i-spent-a-year-building-a-fast-mesh-geometry-library-in-rust-and-planned-to-sell-it-today-im-releasing-it-under-mit/144715">Crater</a>, a fast Rust mesh-geometry library, under MIT after a year building it to sell.</li>
+<li><a href="https://users.rust-lang.org/t/rateguard-0-11-a-global-rate-limit-for-a-rust-fleet-without-redis/144703">Rateguard 0.11</a>, a Redis-free distributed rate limiter using local GCRA and UDP gossip.</li>
+</ul>
+
+<h2>Go</h2>
+<ul>
+<li>Dave Cheney <a href="https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x">ported TinyGo to the Raspberry Pi BCM283x</a>, shipping in TinyGo 0.46.</li>
+</ul>
+
+<h2>AWS</h2>
+<ul>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/">AWS Quick gets an AI-powered FinOps semantic layer</a>, via HPE's multicloud cost-management build.</li>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/">Agentic BI migration in AWS Quick</a> rebuilds a Tableau or Power BI dashboard as a Quick Sight analysis from one conversation.</li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/">Apache Iceberg materialized views</a> now build entire data-lake pipelines in SQL, up to 9x faster.</li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/">CloudFormation stack alias</a> lets you rename a stack without touching its resources.</li>
+<li>Amazon SES adds <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-post-quantum-tls/">hybrid post-quantum TLS key exchange</a> (ML-KEM) for API and email traffic.</li>
+</ul>
+
+<h2>AI and agents</h2>
+<ul>
+<li>Simon Willison's Datasette Advent continues with <a href="https://simonwillison.net/2026/Dec/23/datasette-edit/">Datasette Edit</a>, a new SQLite-editing mode built on Datasette Lite and Pyodide.</li>
+<li>Quoting Maciej Cegłowski on <a href="https://simonwillison.net/2026/Dec/19/maciej-ceglowski/">the sharp divide between people who've coded with AI and those who've only talked to it</a>.</li>
+</ul>
+
+<h2>Security</h2>
+<ul>
+<li>Wiz on <a href="https://www.wiz.io/blog/ai-cyber-incident-trends-data">vetting the AI-powered attack surge</a> against its own telemetry.</li>
+<li>Snyk ran its Evo agent on <a href="https://snyk.io/blog/evo-cbom-post-quantum-benchmark/">1,000+ of its own repos to build a post-quantum crypto inventory</a>, faster and cheaper than before.</li>
+<li>Microsoft warns of an <a href="https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html">unpatched SMB-signing flaw</a> in Windows 11 and Windows Server, with no fix yet.</li>
+<li>Redis confirmed <a href="https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html">stolen credentials from its dev-systems breach are being used for unauthorized access</a>.</li>
+<li>WhatsApp <a href="https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html">begins rolling out post-quantum encryption</a> for one-on-one chats.</li>
+</ul>
+
+<h2>Engineering practice</h2>
+<ul>
+<li>The Pragmatic Engineer's <a href="https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026">2026 roundup</a> of its most popular posts and episodes.</li>
+</ul>
+
+<h2>Feeds that failed</h2>
+<ul>
+<li>Platform Engineering — HTTP 404 Not Found.</li>
+<li>Microsoft Teams Blog (what's new) — malformed XML from techcommunity.microsoft.com.</li>
+</ul>

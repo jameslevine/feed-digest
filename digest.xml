@@ -6,7 +6,103 @@
 <description>
 Daily AI summary of my RSS subscriptions
 </description>
-<lastBuildDate>Wed, 23 Dec 2026 07:22:33 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 07:14:38 GMT</lastBuildDate>
+<item>
+<title>Digest for 2026-12-24</title>
+<guid>Digest for 2026-12-24</guid>
+<pubDate>Thu, 24 Dec 2026 07:14:38 GMT</pubDate>
+<link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-12-24.html</link>
+<description><![CDATA[<h2>Your stack</h2>
+
+<h3>Claude</h3>
+<p>Schneier on Security features <a href="https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html">Anthropic's offer to fund biology research</a>, mining decades of papers for new hypotheses that still need human experiments to confirm. Anthropic says <a href="https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html">open-source maintainers have patched 21,337 flaws</a> found by its opt-in OSS Scanner since October. Trail of Bits' new <a href="https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/">Cryptogrep</a> crypto-inventory tool cites <a href="https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/">OpenAI and Anthropic's joint statement</a> on newly found internet-cryptography weaknesses as the reason to speed up post-quantum migration. Routine: <a href="https://pypi.org/project/strands-agents/1.71.0/">Strands Agents 1.71.0</a>.</p>
+
+<h3>Claude Code</h3>
+<p>The CLI's <a href="https://code.claude.com/docs/en/changelog#2-1-358">2.1.358 changelog</a> improves Windows auto mode's handling of an <code>rm</code> whose target isn't written out (e.g. <code>cd out &amp;&amp; rm -rf *</code>), checking it instead of asking or refusing. <a href="https://pypi.org/project/claude-agent-sdk/0.2.205/">Claude Agent SDK (Python) 0.2.205</a> shipped. And Simon Willison quotes Boris Cherny: <a href="https://simonwillison.net/2026/Dec/23/boris-cherny/">Claude Code wrote a low single-digit percentage of the code merged at Anthropic in February 2025 — it's nearly 100% today</a>.</p>
+
+<h3>Amazon Bedrock</h3>
+<p><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/">Claude Fable 5.2 and Mythos 5.2 landed on Bedrock with EU cross-Region inference</a>, for data-residency-sensitive workloads. AgentCore can now <a href="https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/">apply third-party guardrails</a> to agent prompts, model responses and tool calls, with the allow/deny decision made outside your agent's own code.</p>
+
+<h3>AWS Lambda</h3>
+<p>Lambda layers are now <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/">a taggable resource with ABAC support</a> across all layer versions — handy for managing shared layers by team or environment via IAM policy.</p>
+
+<h3>Terraform</h3>
+<p>AWS laid out <a href="https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/">four principles for partition-aware IaC targeting the European Sovereign Cloud</a>, plus an open-source <code>esc-preflight</code> CLI that scans your CDK or Terraform templates for partition issues.</p>
+
+<h3>Checkmarx</h3>
+<p>GitHub's <a href="https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/">secret scanning adds CrowdStrike and GoDaddy detectors</a>. Checkmarx also published its own <a href="https://checkmarx.com/blog/checkmarx-2026-year-in-review/">2026 year in review</a>.</p>
+
+<h3>Linters and type checkers, boto3 and Powertools for AWS Lambda</h3>
+<p>Routine point releases: <a href="https://pypi.org/project/checkov/3.4.16/">checkov 3.4.16</a>; <a href="https://pypi.org/project/boto3/1.45.8/">boto3 1.45.8</a>; <a href="https://pypi.org/project/aws-lambda-powertools/3.42.2/">Powertools for AWS Lambda (Python) 3.42.2</a>.</p>
+
+<h3>AI-DLC and AI-assisted development practices</h3>
+<p>Real Python's podcast has <a href="https://realpython.com/podcasts/rpp/323/">Simon Willison on which skills still matter as agents write most of the code</a>. Latent Space talked to OpenAI's DX lead about <a href="https://latent.space/p/openai-agentic-modes/">three new agentic-coding interaction modes</a> — Persistent Mode, Skydive and Dots.</p>
+
+<h3>Security (AI and cloud)</h3>
+<p>The Linux kernel project <a href="https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html">landed 548 CVEs in one day</a>, including a 14-year-old local kernel-memory-read bug. Grafana patched a <a href="https://thehackernews.com/2026/12/grafana-patches-critical-sql.html">critical SQL Expressions flaw</a> any Viewer could use for code execution; MongoDB fixed a <a href="https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html">critical Ops Manager bug</a> letting unauthenticated attackers reset the Global Owner's password; and Broadcom shipped <a href="https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html">13 VMware fixes</a>, four of them code-execution-capable. SonicWall is seeing <a href="https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html">active exploitation attempts</a> against a critical SMA 1000 auth-bypass. CISA's KEV catalog grew by <a href="https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog">four flaws</a>, including <a href="https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html">Quantum CatDV Server holes already used to create admin accounts</a>. And Microsoft found that <a href="https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html">the Ivanti-breach attackers signed back in using app secrets they'd created themselves</a> — rotating the original stolen credentials wasn't enough.</p>
+
+<h2>Python</h2>
+<ul>
+<li>Real Python's <a href="https://realpython.com/ai-agent-memory/">primer on AI agent memory</a> covers short- vs long-term memory and how an agent can save, search and forget.</li>
+<li><a href="https://realpython.com/django-todo-lists/">Build a Django to-do list app</a> step by step, with the admin interface.</li>
+<li><a href="https://realpython.com/python-zipapp/">Python's zipapp</a> for building executable zip applications, compared to pex and shiv.</li>
+<li><a href="https://realpython.com/python-multiple-constructors/">Multiple constructors</a> for your Python classes via classmethods and single-dispatch.</li>
+<li>A fun build: <a href="https://realpython.com/platformer-python-arcade/">a platformer in the arcade library</a>, with enemies and joystick support.</li>
+</ul>
+
+<h2>JavaScript and TypeScript</h2>
+<ul>
+<li><a href="https://nodejs.org/en/blog/release/v27.0.0-alpha.0.5.0">Node.js 27.0.0-alpha</a> is out for early testing.</li>
+</ul>
+
+<h2>Rust</h2>
+<ul>
+<li><a href="https://users.rust-lang.org/t/ann-orbit-an-open-source-rust-ai-helper-at-your-cursor/144717">Orbit</a>, an MIT-licensed Rust desktop helper for editing selected text in place.</li>
+<li><a href="https://users.rust-lang.org/t/ann-ferroboot-0-2-batteries-included-backend-framework-spring-boot-style-on-axum/144716">ferroboot 0.2</a>, a Spring Boot-style backend framework on axum, tower and sqlx.</li>
+<li>A solo dev open-sourced <a href="https://users.rust-lang.org/t/i-spent-a-year-building-a-fast-mesh-geometry-library-in-rust-and-planned-to-sell-it-today-im-releasing-it-under-mit/144715">Crater</a>, a fast Rust mesh-geometry library, under MIT after a year building it to sell.</li>
+<li><a href="https://users.rust-lang.org/t/rateguard-0-11-a-global-rate-limit-for-a-rust-fleet-without-redis/144703">Rateguard 0.11</a>, a Redis-free distributed rate limiter using local GCRA and UDP gossip.</li>
+</ul>
+
+<h2>Go</h2>
+<ul>
+<li>Dave Cheney <a href="https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x">ported TinyGo to the Raspberry Pi BCM283x</a>, shipping in TinyGo 0.46.</li>
+</ul>
+
+<h2>AWS</h2>
+<ul>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/">AWS Quick gets an AI-powered FinOps semantic layer</a>, via HPE's multicloud cost-management build.</li>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/">Agentic BI migration in AWS Quick</a> rebuilds a Tableau or Power BI dashboard as a Quick Sight analysis from one conversation.</li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/">Apache Iceberg materialized views</a> now build entire data-lake pipelines in SQL, up to 9x faster.</li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/">CloudFormation stack alias</a> lets you rename a stack without touching its resources.</li>
+<li>Amazon SES adds <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-post-quantum-tls/">hybrid post-quantum TLS key exchange</a> (ML-KEM) for API and email traffic.</li>
+</ul>
+
+<h2>AI and agents</h2>
+<ul>
+<li>Simon Willison's Datasette Advent continues with <a href="https://simonwillison.net/2026/Dec/23/datasette-edit/">Datasette Edit</a>, a new SQLite-editing mode built on Datasette Lite and Pyodide.</li>
+<li>Quoting Maciej Cegłowski on <a href="https://simonwillison.net/2026/Dec/19/maciej-ceglowski/">the sharp divide between people who've coded with AI and those who've only talked to it</a>.</li>
+</ul>
+
+<h2>Security</h2>
+<ul>
+<li>Wiz on <a href="https://www.wiz.io/blog/ai-cyber-incident-trends-data">vetting the AI-powered attack surge</a> against its own telemetry.</li>
+<li>Snyk ran its Evo agent on <a href="https://snyk.io/blog/evo-cbom-post-quantum-benchmark/">1,000+ of its own repos to build a post-quantum crypto inventory</a>, faster and cheaper than before.</li>
+<li>Microsoft warns of an <a href="https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html">unpatched SMB-signing flaw</a> in Windows 11 and Windows Server, with no fix yet.</li>
+<li>Redis confirmed <a href="https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html">stolen credentials from its dev-systems breach are being used for unauthorized access</a>.</li>
+<li>WhatsApp <a href="https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html">begins rolling out post-quantum encryption</a> for one-on-one chats.</li>
+</ul>
+
+<h2>Engineering practice</h2>
+<ul>
+<li>The Pragmatic Engineer's <a href="https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026">2026 roundup</a> of its most popular posts and episodes.</li>
+</ul>
+
+<h2>Feeds that failed</h2>
+<ul>
+<li>Platform Engineering — HTTP 404 Not Found.</li>
+<li>Microsoft Teams Blog (what's new) — malformed XML from techcommunity.microsoft.com.</li>
+</ul>]]></description>
+</item>
 <item>
 <title>Digest for 2026-12-23</title>
 <guid>Digest for 2026-12-23</guid>
@@ -3794,114 +3890,6 @@ Daily AI summary of my RSS subscriptions
 <h2>Engineering practice</h2>
 <p>The Pragmatic Engineer asks <a href="https://newsletter.pragmaticengineer.com/p/the-pulse-what-can-we-learn-from-114">what we can learn from the Railway hack</a>.</p>
 ]]></description>
-</item>
-<item>
-<title>Digest for 2026-11-12</title>
-<guid>Digest for 2026-11-12</guid>
-<pubDate>Thu, 12 Nov 2026 07:16:21 +0000</pubDate>
-<link>https://github.com/jameslevine/feed-digest/blob/main/digests/2026-11-12.html</link>
-<description><![CDATA[<h2>Your stack</h2>
-<h3>Python 3.14</h3>
-<ul>
-<li><a href="https://realpython.com/podcasts/rpp/318/">Free-Threaded Python: Why Python Devs Should Know About the ABI</a> &mdash; the Real Python podcast covers free-threaded CPython's ABI implications, useful background as 3.14/3.15 lean further into no-GIL builds.</li>
-</ul>
-<h3>httpx</h3>
-<ul>
-<li><a href="https://realpython.com/python-httpx/">Python HTTPX: Making HTTP Requests With HTTPX2</a> &mdash; covers the HTTPX2 client: async calls, timeouts, streaming, HTTP/2.</li>
-</ul>
-<h3>AWS Lambda</h3>
-<ul>
-<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/aws-lambda-microvms-x86-architecture/">Lambda MicroVMs now support x86</a> &mdash; run x86 workloads under MicroVMs without recompiling.</li>
-<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/lambda-durable-functions-default-quotas/">Lambda durable functions gets higher default quotas</a> &mdash; raised execution and API rate limits if you've hit throttling.</li>
-</ul>
-<h3>Step Functions</h3>
-<ul>
-<li><a href="https://aws.amazon.com/blogs/architecture/how-zillow-runs-100-million-daily-notifications-on-aws-step-functions/">How Zillow runs 100 million daily notifications on Step Functions</a> &mdash; replaced 10+ campaign generators with short-lived Express workflows, a solid reference for high-volume fan-out.</li>
-</ul>
-<h3>Amazon Bedrock</h3>
-<ul>
-<li><a href="https://aws.amazon.com/blogs/machine-learning/introducing-the-web-search-api-on-amazon-bedrock-agentcore/">Web Search API on Bedrock AgentCore</a> &mdash; your code can search the web with one signed call, no gateway needed.</li>
-<li><a href="https://aws.amazon.com/blogs/machine-learning/openai-codex-on-amazon-bedrock/">OpenAI Codex on Amazon Bedrock</a> &mdash; covers access, governance, and cost for running Codex via Bedrock.</li>
-</ul>
-<h3>Terraform</h3>
-<ul>
-<li><a href="https://www.hashicorp.com/blog/migrate-sentinel-and-opa-policies-to-terraform-policy-faster">Migrate Sentinel and OPA policies to Terraform policy faster</a> &mdash; a new Terraform policy agent converts existing policies automatically.</li>
-<li><a href="https://www.hashicorp.com/blog/from-insight-to-action-improving-infrastructure-risk-posture-with-terraform-and-c">Terraform + IBM Concert for infrastructure risk posture</a> &mdash; connects Terraform context to policy-driven governance and vulnerability management.</li>
-</ul>
-<h3>Dependabot and supply chain</h3>
-<ul>
-<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/security-hub-sbom-inventory/">Security Hub now provides an SBOM inventory</a> &mdash; a continuously updated, org-wide view of software packages on your compute.</li>
-</ul>
-<h3>MCP</h3>
-<ul>
-<li><a href="https://blog.modelcontextprotocol.io/posts/mcp-release-cycle/">A more predictable release cycle for MCP</a> &mdash; the spec is moving to a steadier cadence after two years of rapid iteration.</li>
-<li><a href="https://blog.modelcontextprotocol.io/posts/exploring-file-uploads-and-downloads-in-mcp/">Exploring file uploads and downloads in MCP</a> &mdash; extends MCP beyond tool calls to handle binary file transfer.</li>
-</ul>
-<h3>Claude</h3>
-<ul>
-<li><a href="https://platform.claude.com/docs/en/release-notes/overview#dreams-claude-fable-5-2">Claude Platform release notes &mdash; November 9, 2026</a> &mdash; Dreams (research preview) now supports Claude Fable 5.2.</li>
-</ul>
-<h3>AI-DLC and AI-assisted development practices</h3>
-<ul>
-<li><a href="https://www.allthingsdistributed.com/2026/11/aws-emulator-and-the-engineers-job-when-agents-write-the-code.html">AWS Emulator and the engineer's job when agents write the code</a> &mdash; Werner Vogels on a local AWS emulator written and tested entirely by agents.</li>
-<li><a href="https://aws.amazon.com/blogs/machine-learning/accelerating-product-development-with-ai-driven-lifecycle-management-ai-pdlc-in-aws-quick/">AI-driven lifecycle management (AI-PDLC) in AWS Quick</a> &mdash; six AWS Quick agents take you from scattered customer signals to a validated prototype.</li>
-<li><a href="https://martinfowler.com/articles/tests-as-data.html">Tests as data: ensuring AI-generated code does what we want</a> &mdash; Martin Fowler on why tests lose assurance once agents write both production and test code.</li>
-</ul>
-<h3>Security (AI and cloud)</h3>
-<ul>
-<li><a href="https://aws.amazon.com/security/security-bulletins/rss/2026-179-aws/">Two CVEs in Amazon mcp-gateway-registry</a> &mdash; missing authorization allows privilege escalation to admin, plus a separate SSRF in the registration API; patch if you run the registry.</li>
-<li><a href="https://thehackernews.com/2026/11/we-built-agent-that-broke-all-of-our.html">We Built an Agent That Broke All of Our Security Rules</a> &mdash; why agents need their own identities, scoped access, and traceability separate from any human's.</li>
-<li><a href="https://thehackernews.com/2026/11/antifox-ai-pentesting-platform-linked.html">AntiFox AI pentesting platform linked to AWS secrets theft</a> &mdash; an agentic pentesting tool was used to exfiltrate AWS production credentials.</li>
-<li><a href="https://thehackernews.com/2026/11/microsoft-researchers-show-ai-agents.html">AI agents can be backdoored by editing fewer than 10 neurons</a> &mdash; Microsoft researchers show a hidden trigger works with no retraining required.</li>
-</ul>
-<h2>JavaScript and TypeScript</h2>
-<ul>
-<li><a href="https://nodejs.org/en/blog/vulnerability/november-2026-security-releases">Node.js security releases &mdash; November 11, 2026</a> &mdash; coordinated fixes across the 22, 24, and 26 LTS lines.</li>
-</ul>
-<h2>Java</h2>
-<ul>
-<li><a href="https://inside.java/2026/11/11/withdraw-primitive-patterns-preview/">Withdrawing the Primitive Patterns Preview Feature</a> &mdash; OpenJDK has stopped work on primitive types in patterns/instanceof/switch rather than ship a sixth preview.</li>
-</ul>
-<h2>IaC and DevOps</h2>
-<ul>
-<li><a href="https://www.hashicorp.com/blog/consul-210-advancing-secure-resilient-connectivity-for-modern-and-agentic-applica">Consul 2.1.0</a> &mdash; strengthens networking resilience and security, and extends trusted connectivity for agentic applications.</li>
-<li><a href="https://www.hashicorp.com/blog/secure-ai-credentials-from-discovery-to-remediation-with-vault-radar-and-vault">Secure AI credentials from discovery to remediation with Vault Radar and Vault</a> &mdash; targets the sprawl of AI provider keys across dev workflows.</li>
-</ul>
-<h2>Source control and GitHub</h2>
-<ul>
-<li><a href="https://github.blog/changelog/2026-11-11-issue-types-and-fields-are-available-for-personal-accounts">Issue types and fields now available for personal accounts</a> &mdash; brings planning capabilities previously limited to orgs to individual developer repos.</li>
-</ul>
-<h2>AWS</h2>
-<ul>
-<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cognito-session-management/">Cognito now supports user pool session management</a> &mdash; visibility into and control over user sign-in sessions, useful for SSO/MFA enforcement.</li>
-<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/network-security-mgr-eu-sovereign-cloud/">AWS Network Security Manager now GA in the EU Sovereign Cloud and 31 more regions</a>.</li>
-<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-eks-auto-mode-security-groups-for-pods/">EKS Auto Mode now supports security groups for Pods</a> &mdash; different workloads on the same node can carry different EC2 security group rules.</li>
-<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/aws-cloud-wan-flow-logs/">AWS Cloud WAN now supports Flow Logs</a> &mdash; central visibility into IP traffic across your global network.</li>
-<li><a href="https://aws.amazon.com/blogs/machine-learning/detecting-and-recovering-from-silent-data-corruption-on-amazon-sagemaker-hyperpod/">Detecting silent data corruption on SageMaker HyperPod</a> &mdash; three checks added to a PyTorch DDP loop catch GPU faults that quietly poison distributed training.</li>
-</ul>
-<h2>AI and agents</h2>
-<ul>
-<li><a href="https://simonwillison.net/2026/Nov/11/gemini-decisions-api/">Gemini Decisions API</a> &mdash; Google joins OpenAI and Jev in the "decision model" category.</li>
-<li><a href="https://simonwillison.net/2026/Nov/11/llm/">llm 0.37.2</a> &mdash; Simon Willison's LLM CLI fixes a security issue in how it handles extra-openai-models.yaml.</li>
-<li><a href="https://realpython.com/gemini-4-carbon/">Gemini 4 Carbon explained</a> &mdash; Google's new reasoning model: what it is, what it costs, and how to call it from Python.</li>
-</ul>
-<h2>Security</h2>
-<ul>
-<li><a href="https://thehackernews.com/2026/11/critical-apache-http2-flaw-could-let.html">Critical Apache HTTP/2 flaw (CVE-2026-119618) allows RCE</a> &mdash; affects mod_http2 in 2.4.55&ndash;2.4.70; Wiz says 64% of cloud environments have vulnerable resources.</li>
-<li><a href="https://thehackernews.com/2026/11/microsoft-patches-1259-flaws-including.html">Microsoft patches 1,259 flaws, including an exploited Outlook bug</a> &mdash; the Outlook bug may expose NTLMv2 hashes and is already under active exploitation.</li>
-<li><a href="https://securitylabs.datadoghq.com/articles/cve-2026-118383-mongodb-server-use-after-free/">CVE-2026-118383: use-after-free in MongoDB Server</a> &mdash; unauthenticated clients can trigger it via the primary catch-up process; Datadog has detection guidance.</li>
-<li><a href="https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/">Who runs the ransomware group Qilin?</a> &mdash; now the most active ransomware affiliate program, 365+ victims claimed in three months.</li>
-</ul>
-<h2>AI security</h2>
-<ul>
-<li><a href="https://danielmiessler.com/blog/bitter-wall">The Bitter Wall</a> &mdash; output quality is flattening against model intelligence, a brick wall away from what you actually want.</li>
-<li><a href="https://thehackernews.com/2026/11/over-35000-grok-built-apps-exposed.html">Over 35,000 Grok-built apps exposed online</a> &mdash; most had no sign-in at all, some leaking confidential data and passwords.</li>
-<li><a href="https://thehackernews.com/2026/11/railway-says-stolen-customer-ai-keys.html">Railway: stolen customer AI keys led to $740,000 in unauthorized usage</a> &mdash; keys stored on the platform were taken in an October breach.</li>
-</ul>
-<h2>Feeds that failed</h2>
-<ul>
-<li>CISA advisories (https://www.cisa.gov/cybersecurity-advisories/all.xml): malformed XML (mismatched tag)</li>
-</ul>]]></description>
 </item>
 </channel>
 </rss>

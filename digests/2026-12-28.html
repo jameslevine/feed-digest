@@ -1,0 +1,74 @@
+<h2>Your stack</h2>
+<h3>Claude</h3>
+<ul>
+<li><a href="https://simonwillison.net/2026/Dec/26/sholto-douglas/">Quoting Sholto Douglas, Anthropic</a> &mdash; Douglas says Opus 5.6 is "spiky": the smartest model available, but so cautious about self-imposed rules that it's holding back internal productivity until those rules get regularly cleaned out.</li>
+<li><a href="https://simonwillison.net/2026/Dec/25/pelican-brass-band/">Pelican brass band Christmas carols</a> &mdash; Simon Willison had Opus 5.6 build an animated SVG scene of a pelican brass band from scratch, a lighthearted but real demo of its current generative-coding range.</li>
+</ul>
+<h3>Claude Code</h3>
+<ul>
+<li><a href="https://simonwillison.net/2026/Dec/25/building-datasette-plugins/">How I build and release Datasette plugins</a> &mdash; Willison's full plugin release process, using a cookiecutter template, GitHub Actions, and Claude Code to handle the busywork.</li>
+</ul>
+<h3>FastAPI</h3>
+<ul>
+<li><a href="https://pypi.org/project/fastapi/0.169.1/">0.168.5, 0.169.0, 0.169.1</a> &mdash; three small point releases landed this week; PyPI's release feed carries no changelog, so there's nothing specific to flag.</li>
+</ul>
+<h3>Checkmarx</h3>
+<ul>
+<li><a href="https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/">Secret scanning adds Anthropic and Baseten detectors</a> &mdash; GitHub's secret scanning can now flag leaked Anthropic and Baseten API keys automatically, worth knowing if any repos here ever touch those keys.</li>
+</ul>
+<h3>Source control practices</h3>
+<ul>
+<li><a href="https://spring.io/blog/2026/12/25/a-bootiful-podcast-randy-shoup">A Bootiful Podcast: Circle CI SVP Randy Shoup</a> &mdash; Shoup argues trunk-based development and continuous-delivery basics matter more, not less, now that AI-assisted coding has sped everything else up.</li>
+<li><a href="https://simonwillison.net/2026/Dec/27/git-repos-static/">Publishing Git repos with a static site generator</a> &mdash; Alex Chan's write-up of moving their public projects off GitHub to self-hosted static Git, a look at source control without a platform.</li>
+</ul>
+<h3>AI-DLC and AI-assisted development practices</h3>
+<ul>
+<li><a href="https://simonwillison.net/2026/Dec/27/hn-51072289/">You Can't Force People to Fix Things: An Interview with Colin Percival</a> &mdash; Willison says leaning hard into coding agents has sharply lowered his tolerance for technical debt, since restructuring code is now cheap enough to do immediately instead of deferring it.</li>
+<li><a href="https://latent.space/p/goodfire-2/">Do AI Models Know When They're Cheating?</a> &mdash; Goodfire's Daniel Balsam on whether coding agents recognize when they're reward-hacking a task, relevant if you're trusting an agent's self-reported success.</li>
+</ul>
+<h3>Security (AI and cloud)</h3>
+<ul>
+<li><a href="https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html">Intruder Breached Mistral AI's Vibe Sandboxes</a> &mdash; Mistral disclosed that an intruder accessed a limited number of its Vibe coding-assistant sandboxes in early November, exposing some customers' code and secrets, with the full scope still unresolved.</li>
+</ul>
+<h2>Python</h2>
+<ul>
+<li><a href="https://blog.python.org/2026/12/spe-refresh/">Modernising speed.python.org</a> &mdash; the CPython team is rebuilding the Python Speed Center benchmark site after losing its old results history.</li>
+<li><a href="https://realpython.com/python-https/">Exploring HTTPS With Python</a> &mdash; a from-scratch walkthrough of building your own certificate authority and HTTPS client/server.</li>
+<li><a href="https://realpython.com/polars-python/">Python Polars: A Lightning-Fast DataFrame Library</a> &mdash; an intro to Polars' expressions, contexts, and lazy query model for large datasets.</li>
+<li><a href="https://realpython.com/flask-project/">Flask Project Structure: Build a Scalable Web App</a> &mdash; a guide to structuring a growing Flask app with packages, an application factory, and blueprints.</li>
+<li><a href="https://realpython.com/python-ai-neural-network/">Python AI: How to Build a Neural Network & Make Predictions</a> &mdash; a from-scratch neural network tutorial for the fundamentals, no framework required.</li>
+<li><a href="https://realpython.com/generative-adversarial-networks/">Generative Adversarial Networks: Build Your First Models</a> &mdash; a hands-on intro to building GAN models in PyTorch, from a toy example to handwritten digits.</li>
+</ul>
+<h2>Rust</h2>
+<ul>
+<li><a href="https://users.rust-lang.org/t/teatro-virtual-actor-framework-for-rust-from-a-cloud-cluster-to-a-microcontroller/144750">Teatro: virtual actor framework for Rust</a> &mdash; a new actor framework aimed at running the same code from a cloud cluster down to a microcontroller.</li>
+<li><a href="https://users.rust-lang.org/t/gekkzero-a-no-std-zero-allocation-positioning-engine-for-gnss-integrity-and-inertial-navigation/144784">GekkZero: a no_std positioning engine for GNSS and inertial navigation</a> &mdash; hit its first crates.io release; the author is now looking for help benchmarking IMU processing cost.</li>
+</ul>
+<h2>Java</h2>
+<ul>
+<li><a href="https://inside.java/2026/12/26/project-amber-whats-happening/">What's happening with Project Amber?</a> &mdash; a status check on five experimental Java language features covering deconstruction, reconstruction, pattern matching, and conversion.</li>
+</ul>
+<h2>AI and agents</h2>
+<ul>
+<li><a href="https://simonwillison.net/2026/Dec/27/endings-and-beginnings/">Endings and Beginnings</a> &mdash; Armin Ronacher's end-of-year review of agentic engineering: where the field has gotten stuck, and what he thinks needs to change next.</li>
+</ul>
+<h2>Security</h2>
+<ul>
+<li><a href="https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html">Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE</a> &mdash; any broker left with WebSockets enabled is at risk; fixed in 5.19.13 and 6.4.1.</li>
+<li><a href="https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html">Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In</a> &mdash; affects setups where nginx hands requests to PHP a certain way.</li>
+<li><a href="https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html">Halo Takes Its Entire Hosted PSA Platform Offline</a> &mdash; after a public, no-login exploit chain for HaloPSA surfaced with working proof-of-concept code.</li>
+<li><a href="https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html">Lazarus Deploys Rewritten BLINDINGCAN</a> &mdash; the North Korea-linked group's backdoor now bundles tools to decrypt saved Chrome and Edge passwords.</li>
+<li><a href="https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html">Adminer Fixes Critical Pre-Auth RCE Flaw</a> &mdash; version 6.3.4 closes it, but the official Docker image still ships the vulnerable version.</li>
+<li><a href="https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html">Vim Flaw Can Run Commands When Users Open a Text File</a> &mdash; a crafted file can run OS commands even with strict modeline checking turned on.</li>
+</ul>
+<h2>AI security</h2>
+<ul>
+<li><a href="https://www.wiz.io/blog/ai-cyber-incident-trends-data">Cyber Incident Velocity in the Age of AI-Enabled Attackers</a> &mdash; Wiz Research matches rising incident rates against AI capability release timelines.</li>
+<li><a href="https://danielmiessler.com/blog/two-ai-rules-for-2027?utm_source=rss&utm_medium=feed&utm_campaign=website">Two AI Rules for 2027</a> &mdash; Daniel Miessler's working rules for where to lean on AI and where to hold the line.</li>
+<li><a href="https://danielmiessler.com/blog/directly-responsible-agents?utm_source=rss&utm_medium=feed&utm_campaign=website">Directly Responsible Agents</a> &mdash; an argument for giving agents clear, singular ownership of outcomes instead of diffuse responsibility.</li>
+</ul>
+<h2>Feeds that failed</h2>
+<ul>
+<li>Platform Engineering (IaC and DevOps): HTTP 404 Not Found.</li>
+<li>Microsoft Teams Blog (Microsoft (Azure DevOps, Teams, WSL)): feed did not parse as well-formed XML.</li>
+</ul>

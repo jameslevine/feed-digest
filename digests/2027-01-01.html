@@ -1,0 +1,71 @@
+<h2>Your stack</h2>
+
+<h3>Amazon Bedrock</h3>
+<p><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/kimi-k3-2-flash-available-amazon-bedrock/">Kimi K3.2 Flash from Moonshot AI is now on Bedrock</a> &mdash; a fast, cost-efficient open-weight model aimed at high-volume jobs like document processing and parallel agentic coding, another option alongside whatever you're already running there.</p>
+
+<h3>GitHub Actions</h3>
+<p><a href="https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html">GitHub rushed out a fix for a flaw that could let an attacker compromise Actions workflows</a>, temporarily disrupting Actions while they patched it &mdash; worth a look at your workflow runs from that window if you lean on Actions for CI/CD.</p>
+
+<h3>Claude</h3>
+<p><a href="https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html">Anthropic says it detected and blocked an attempted breach</a> similar to the one that hit Google's Gemini 4 this week, with no evidence source code or customer data was accessed.</p>
+
+<h3>Security (AI and cloud)</h3>
+<ul>
+<li>CISA added <a href="https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html">an actively-exploited HaloPSA auth-bypass flaw</a> (CVE-2026-160777, CVSS 9.3) to its Known Exploited Vulnerabilities catalog and is giving federal agencies until January 3 to patch.</li>
+<li>CISA also flagged <a href="https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html">eight actively-exploited flaws in Trellix HX, VMware vCenter, and PaperCut</a> as known-exploited.</li>
+<li><a href="https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html">ZeroTier disclosed a breach via a suspected zero-day</a> in its legacy Central platform, touching internal databases and possibly code repos; it's urging users to recreate their networks.</li>
+</ul>
+
+<h2>Python</h2>
+<ul>
+<li><a href="https://realpython.com/ollama-python/">Integrating local LLMs into Python projects with Ollama</a> for cheaper, more private inference than calling a hosted API.</li>
+<li><a href="https://realpython.com/python-parallel-processing/">Sidestepping the GIL</a> for CPU-bound Python work, from multiprocessing to NumPy, Cython, and ctypes.</li>
+<li><a href="https://realpython.com/python-all-attribute/">How Python's <code>__all__</code> controls wildcard imports</a> and shapes a package's public API.</li>
+<li><a href="https://realpython.com/creating-modifying-pdf/">Creating and modifying PDFs in Python</a>: extracting text, merging, cropping/rotating, and encrypting documents.</li>
+<li><a href="https://realpython.com/lego-model-view-controller-python/">MVC explained with Lego</a>, then mapped onto real Flask code.</li>
+</ul>
+
+<h2>Rust</h2>
+<ul>
+<li><a href="https://users.rust-lang.org/t/quartile-0-6-0-a-data-science-programming-language-with-a-compiler-written-in-rust/144907">Quartile 0.6.0</a>, a new data-science language with a Rust/Cranelift compiler that catches bad column names and type mismatches before running.</li>
+<li><a href="https://users.rust-lang.org/t/introducing-kawim-behavioral-contract-diffing-for-binary-libraries/144881">kawim</a>, a new Rust tool for diffing the behavioral contracts of precompiled binary libraries across versions.</li>
+<li><a href="https://users.rust-lang.org/t/macromag-os-linux-in-rust/144897">MacroMag OS</a> hit v3.3.5, a systemd-free Linux distro with Rust-based core tooling.</li>
+</ul>
+
+<h2>Java</h2>
+<ul>
+<li><a href="https://spring.io/blog/2026/12/31/a-bootiful-podcast-sebastian-aignar">A Bootiful Podcast talks Kotlin Multiplatform and Compose Multiplatform</a> with JetBrains' Sebastian Aigner.</li>
+<li><a href="https://spring.io/blog/2026/12/29/this-year-in-spring-december-29th-2026">Spring's year-in-review roundup</a> for 2026, with AI as the dominant theme.</li>
+</ul>
+
+<h2>AWS</h2>
+<ul>
+<li><a href="https://aws.amazon.com/blogs/database/query-apache-iceberg-and-parquet-data-from-amazon-aurora-postgresql/">Aurora PostgreSQL can now query Iceberg and Parquet data in place</a> in S3/Glue and join it with live Aurora data, no ETL needed.</li>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/">EBS Adaptive Volumes bill migrated volumes by data stored, not provisioned capacity</a>, with AWS Transform picking the right volume type during migration.</li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-proficiency-0-to-10/">Amazon Connect's agent-proficiency routing now supports 0&ndash;10 levels</a> (up from 1&ndash;5) for finer-grained contact routing.</li>
+</ul>
+
+<h2>AI and agents</h2>
+<ul>
+<li><a href="https://simonwillison.net/2026/Dec/31/unkernel/">unkernel</a>: a real Linux kernel compiled to WebAssembly, handling syscalls natively instead of emulating a whole machine.</li>
+<li><a href="https://simonwillison.net/2026/Dec/31/grok-5-river-1/">xAI shipped Grok 5</a> on the year's last day, claiming top marks on its own benchmarks and rough parity with Gemini 4 on independent ones.</li>
+<li><a href="https://pypi.org/project/strands-agents/1.72.0/">Strands Agents 1.72.0</a> released.</li>
+</ul>
+
+<h2>Security</h2>
+<ul>
+<li><a href="https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html">A Dutch court banned Meta's smart glasses</a> in the Netherlands on privacy grounds.</li>
+<li><a href="https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html">Google is rolling out quantum-resistant TLS</a> (hybrid X25519MLKEM768) as the preferred key exchange on Android 12+.</li>
+<li><a href="https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html">This week's ThreatsDay roundup</a>: an FBI data breach, a record batch of OpenSSH fixes, and AI-run ransomware, among 17 other stories.</li>
+</ul>
+
+<h2>AI security</h2>
+<ul>
+<li><a href="https://embracethered.com/blog/posts/2026/becoming-an-ai-hacker-and-breaking-the-frontier/">Johann Rehberger's Prompt2Pwn keynote</a> on getting into AI hacking and what he's learned breaking agents built on frontier models.</li>
+</ul>
+
+<h2>Feeds that failed</h2>
+<ul>
+<li>Platform Engineering (IaC and DevOps): HTTP 404 Not Found.</li>
+<li>Microsoft Teams Blog (what's new) (Microsoft (Azure DevOps, Teams, WSL)): feed did not parse as well-formed XML.</li>
+</ul>
